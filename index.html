@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OMNIUM — Omnium Gatherum Open Research Commons</title>
+  <meta name="description" content="An open-access interdisciplinary and intradisciplinary research commons for philosophy, theology, ontology, systems architecture, guides, books, and empirical inquiry — free of paywalls." />
+  <meta property="og:title" content="OMNIUM — Omnium Gatherum Open Research Commons" />
+  <meta property="og:description" content="Collect knowledge. Connect ideas. Cultivate discovery. Open-access essays, guides, programs, books, and papers shared directly in the open." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Local Steward Bar (only visible in local personal mode) -->
+    <div class="steward-bar" id="localTools" hidden>
+      <div class="steward-bar-inner">
+        <div class="steward-bar-left">
+          <span class="steward-kicker">Local Steward Mode</span>
+          <span class="vetting-pill" id="vettingStatusPill" title="Unvetted NotebookLM media are stripped from public builds"></span>
+        </div>
+        <div class="steward-bar-right">
+          <label class="private-toggle" title="Include private working drafts in search, archive, and atlas">
+            <input type="checkbox" id="togglePrivate" />
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span class="toggle-label" id="privateToggleLabel">Include Private</span>
+          </label>
+          <button class="btn btn-outline btn-xs" id="openComposerBtn" type="button">+ Draft Entry</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Editorial Masthead -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#explore" class="brand" id="brandHome" aria-label="Omnium Gatherum Home">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.45">
+              <circle cx="32" cy="32" r="27" stroke-width="1.6"/>
+              <circle cx="32" cy="32" r="22.5" stroke-dasharray="1.5 2"/>
+              <ellipse cx="32" cy="32" rx="26" ry="10.5" transform="rotate(-26 32 32)"/>
+              <ellipse cx="32" cy="32" rx="26" ry="10.5" transform="rotate(26 32 32)"/>
+              <ellipse cx="32" cy="32" rx="11" ry="26"/>
+              <line x1="5" y1="32" x2="59" y2="32" stroke-width="1.1"/>
+              <line x1="32" y1="5" x2="32" y2="59" stroke-width="1.1"/>
+              <circle cx="32" cy="32" r="3.6" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-wordmark">
+            <span class="brand-name">OMNIUM</span>
+            <span class="brand-sub">OMNIUM GATHERUM</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-tab is-active" data-view="explore" type="button">Explore</button>
+          <button class="nav-tab" data-view="archive" type="button">Archive</button>
+          <button class="nav-tab" data-view="atlas" type="button">Idea Atlas</button>
+          <button class="nav-tab" data-view="paths" type="button">Reading Paths</button>
+          <button class="nav-tab" data-view="about" type="button">About</button>
+          <span class="nav-divider" aria-hidden="true"></span>
+          <button class="nav-search-btn" id="openSearchBtn" type="button" aria-label="Search the commons">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <span>Search</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- VIEW 1: EXPLORE (EDITORIAL FRONT PAGE) -->
+      <section class="view is-active" id="view-explore" aria-label="Featured works and archive shelves">
+        <!-- 1. Featured Archival Plate Hero (Mockup 1) -->
+        <div class="editorial-hero" id="editorialHero"></div>
+
+        <!-- 2. Dark Blueprint Interactive Stage (Mockup 2) -->
+        <div class="blueprint-stage" id="blueprintStage"></div>
+
+        <!-- 3. Follow a Question + Surprise Me -->
+        <section class="folio-shelf" aria-labelledby="questions-heading">
+          <div class="shelf-head">
+            <h2 id="questions-heading" class="shelf-title">Follow a question</h2>
+            <button type="button" class="shelf-action" id="surpriseQuestionsBtn">
+              <span aria-hidden="true">&#8644;</span> Surprise me
+            </button>
+          </div>
+          <div class="question-strip" id="questionStrip"></div>
+        </section>
+
+        <!-- 4. From the Archive + Browse All -->
+        <section class="folio-shelf" aria-labelledby="archive-shelf-heading">
+          <div class="shelf-head">
+            <h2 id="archive-shelf-heading" class="shelf-title">From the archive</h2>
+            <button type="button" class="shelf-action shelf-action-underline" id="browseAllArchiveBtn">
+              Browse all <span aria-hidden="true">&#8599;</span>
+            </button>
+          </div>
+          <div class="archive-strip" id="archiveStrip"></div>
+        </section>
+
+        <!-- Commons Vital Strip -->
+        <div class="commons-colophon-strip" id="heroStats" aria-label="Commons overview"></div>
+      </section>
+
+      <!-- VIEW 2: ARCHIVE (COMPLETE RESEARCH LAYOUT & ASSOCIATED PAPERS) -->
+      <section class="view" id="view-archive" aria-labelledby="archive-heading" hidden>
+        <div class="folio-page-head">
+          <div>
+            <div class="kicker-vermilion">COMPLETE RESEARCH LAYOUT &amp; INDEX</div>
+            <h1 id="archive-heading" class="page-serif-title">The Open Archive</h1>
+            <p class="page-serif-lead">Every active research program and associated paper grouped by stream—open for direct reading, download, and dialogue without paywalls.</p>
+          </div>
+        </div>
+
+        <div class="archive-controls-bar">
+          <div class="archive-search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              class="archive-search-input"
+              placeholder="Filter streams, works, papers, questions, or concepts…"
+              autocomplete="off"
+              aria-label="Filter the archive"
+            />
+          </div>
+
+          <div class="archive-filter-selects">
+            <label class="sr-only" for="disciplineSelect">Discipline</label>
+            <select id="disciplineSelect" class="filter-select">
+              <option value="all">All disciplines</option>
+            </select>
+
+            <label class="sr-only" for="stageSelect">Stage</label>
+            <select id="stageSelect" class="filter-select">
+              <option value="all">All stages</option>
+            </select>
+
+            <label class="sr-only" for="formatSelect">Format</label>
+            <select id="formatSelect" class="filter-select">
+              <option value="all">All formats</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="archive-mode-bar">
+          <div class="mode-pills" id="modeFilterPills" role="group" aria-label="Filter by mode of inquiry"></div>
+          <div class="results-meta">
+            <span id="resultsCount" class="results-count">Loading…</span>
+            <button id="resetFiltersBtn" class="btn-link" type="button" hidden>Reset filters</button>
+          </div>
+        </div>
+
+        <div class="stream-jump-bar" id="streamJumpBar" role="navigation" aria-label="Jump to research stream"></div>
+        <div class="research-streams-list" id="researchStreamsContainer" aria-live="polite"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No matching research suites or papers</h3>
+          <p>Try broadening your search terms or clearing one of the active filters.</p>
+          <button class="btn btn-outline" id="emptyResetBtn" type="button">Show all entries</button>
+        </div>
+      </section>
+
+      <!-- VIEW 3: IDEA ATLAS (DARK CELESTIAL BLUEPRINT CONNECTION MAP) -->
+      <section class="view" id="view-atlas" aria-labelledby="atlas-heading" hidden>
+        <div class="folio-page-head">
+          <div>
+            <div class="kicker-vermilion">CONSTELLATION VIEW</div>
+            <h1 id="atlas-heading" class="page-serif-title">The Idea Atlas</h1>
+            <p class="page-serif-lead">Click any node to trace how ideas bridge across fields (solid gold) or deepen within a discipline (dashed slate). Hover any arc to read why they connect.</p>
+          </div>
+          <div class="map-controls">
+            <div class="segmented" id="edgeTypeFilter" role="group" aria-label="Connection type filter">
+              <button class="seg-btn is-active" data-edge="all" type="button">All Arcs</button>
+              <button class="seg-btn" data-edge="interdisciplinary" type="button">
+                <span class="line-sample line-inter"></span>Interdisciplinary
+              </button>
+              <button class="seg-btn" data-edge="intradisciplinary" type="button">
+                <span class="line-sample line-intra"></span>Intradisciplinary
+              </button>
+            </div>
+            <button class="btn btn-outline btn-sm" id="clearMapSelectionBtn" type="button" hidden>Clear Focus</button>
+          </div>
+        </div>
+
+        <div class="map-mode-bar" id="mapModeFilterPills" role="group" aria-label="Filter constellation by mode of inquiry"></div>
+
+        <div class="map-workspace">
+          <div class="map-stage map-stage-blueprint">
+            <svg id="constellationSvg" class="constellation-svg" viewBox="0 0 920 600" role="img" aria-label="Interactive research connection atlas"></svg>
+            <div class="map-legend" id="mapLegend"></div>
+            <div class="edge-tooltip" id="edgeTooltip" hidden></div>
+          </div>
+
+          <aside class="map-inspector" id="mapInspector" aria-live="polite"></aside>
+        </div>
+      </section>
+
+      <!-- VIEW 4: READING PATHS -->
+      <section class="view" id="view-paths" aria-labelledby="paths-heading" hidden>
+        <div class="folio-page-head">
+          <div>
+            <div class="kicker-vermilion">CURATED STUDY SEQUENCES</div>
+            <h1 id="paths-heading" class="page-serif-title">Reading Paths</h1>
+            <p class="page-serif-lead">Guided trajectories across disciplines—designed for readers who want to trace a single question through architecture, philosophy, empirical testing, and lived practice.</p>
+          </div>
+        </div>
+        <div class="reading-paths-grid" id="readingPathsContainer"></div>
+      </section>
+
+      <!-- VIEW 5: ABOUT (ETHOS & GROUNDING) -->
+      <section class="view" id="view-about" aria-labelledby="ethos-heading" hidden>
+        <div class="ethos-layout" id="ethosContainer"></div>
+      </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong class="footer-brand">OMNIUM GATHERUM</strong> · <span id="footerSteward"></span>
+        </div>
+        <div class="footer-note">
+          Open-access intellectual commons · Free of paywalls · Collect knowledge. Connect ideas. Cultivate discovery.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Editorial Search Overlay -->
+  <div class="drawer-backdrop search-backdrop" id="searchBackdrop" hidden>
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Search Omnium Gatherum">
+      <div class="search-modal-head">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="search"
+          id="overlaySearchInput"
+          class="overlay-search-input"
+          placeholder="Search essays, papers, questions, concepts, or streams…"
+          autocomplete="off"
+        />
+        <button class="icon-close" id="closeSearchBtn" type="button" aria-label="Close search">&times;</button>
+      </div>
+      <div class="search-modal-results" id="overlaySearchResults"></div>
+    </div>
+  </div>
+
+  <!-- Archival Plates Gallery Lightbox -->
+  <div class="drawer-backdrop plates-backdrop" id="platesBackdrop" hidden>
+    <div class="plates-modal" role="dialog" aria-modal="true" aria-labelledby="platesModalTitle">
+      <div class="digest-topbar">
+        <div>
+          <div class="kicker-vermilion" style="margin-bottom:2px;">VISUAL CONCEPT PLATES</div>
+          <h2 id="platesModalTitle" class="plates-modal-title"></h2>
+        </div>
+        <button class="icon-close" id="closePlatesBtn" type="button" aria-label="Close plates">&times;</button>
+      </div>
+      <div class="plates-modal-body" id="platesModalBody"></div>
+    </div>
+  </div>
+
+  <!-- 2-Minute Visual Digest Drawer -->
+  <div class="drawer-backdrop" id="digestBackdrop" hidden>
+    <article class="digest-drawer" id="digestDrawer" role="dialog" aria-modal="true" aria-labelledby="digestTitle">
+      <div class="digest-topbar">
+        <div class="digest-topbar-left" id="digestTopMeta"></div>
+        <div class="digest-topbar-actions">
+          <button class="btn btn-outline btn-sm" id="digestCopyLinkBtn" type="button">Copy Link</button>
+          <button class="btn btn-outline btn-sm" id="digestViewMapBtn" type="button">Idea Atlas</button>
+          <button class="icon-close" id="closeDigestBtn" type="button" aria-label="Close digest">&times;</button>
+        </div>
+      </div>
+      <div class="digest-body" id="digestBody"></div>
+    </article>
+  </div>
+
+  <!-- Built-in Open Reader Overlay -->
+  <div class="drawer-backdrop reader-backdrop" id="readerBackdrop" hidden>
+    <article class="reader-modal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+      <div class="digest-topbar reader-topbar">
+        <div class="reader-topbar-left">
+          <button class="btn btn-outline btn-sm" id="readerBackBtn" type="button">&larr; Back</button>
+          <div class="reader-meta">
+            <h2 id="readerTitle" class="reader-title"></h2>
+            <span id="readerSubtitle" class="reader-subtitle"></span>
+          </div>
+        </div>
+        <div class="digest-topbar-actions reader-actions">
+          <div class="font-controls" id="readerFontControls" hidden>
+            <button class="btn btn-outline btn-sm" id="readerFontDownBtn" type="button" title="Decrease text size">A&minus;</button>
+            <button class="btn btn-outline btn-sm" id="readerFontUpBtn" type="button" title="Increase text size">A+</button>
+            <button class="btn btn-outline btn-sm" id="readerPrintBtn" type="button" title="Print or Save as PDF">Print</button>
+          </div>
+          <button class="btn btn-outline btn-sm" id="readerCopyLinkBtn" type="button">Copy Link</button>
+          <a class="btn btn-outline btn-sm" id="readerOpenTabBtn" href="#" target="_blank" rel="noopener noreferrer">Open File &#8599;</a>
+          <a class="btn btn-ink btn-sm" id="readerDownloadBtn" href="#" download>Download</a>
+          <button class="icon-close" id="closeReaderBtn" type="button" aria-label="Close reader">&times;</button>
+        </div>
+      </div>
+      <div class="reader-layout" id="readerLayout">
+        <aside class="reader-toc" id="readerToc" hidden aria-label="Document outline"></aside>
+        <div class="reader-body" id="readerBody"></div>
+      </div>
+    </article>
+  </div>
+
+  <!-- Local-Only Entry Composer Modal -->
+  <div class="drawer-backdrop" id="composerBackdrop" hidden>
+    <div class="composer-modal" role="dialog" aria-modal="true" aria-labelledby="composerTitle">
+      <div class="digest-topbar">
+        <h2 id="composerTitle" class="composer-heading">Draft a New Entry</h2>
+        <button class="icon-close" id="closeComposerBtn" type="button" aria-label="Close composer">&times;</button>
+      </div>
+      <form id="composerForm" class="composer-form">
+        <div class="form-grid-2">
+          <label class="field">
+            <span>ID</span>
+            <input type="text" name="id" required placeholder="OG-024" />
+          </label>
+          <label class="field">
+            <span>Year</span>
+            <input type="text" name="year" value="2026" required />
+          </label>
+        </div>
+        <label class="field">
+          <span>Title</span>
+          <input type="text" name="title" required placeholder="Working title of the idea or research" />
+        </label>
+        <label class="field">
+          <span>Subtitle</span>
+          <input type="text" name="subtitle" placeholder="Concise clarifying subtitle" />
+        </label>
+        <div class="form-grid-3">
+          <label class="field">
+            <span>Mode of Inquiry</span>
+            <select name="inquiryMode" id="composerModeSelect"></select>
+          </label>
+          <label class="field">
+            <span>Stage</span>
+            <select name="stage" id="composerStageSelect"></select>
+          </label>
+          <label class="field">
+            <span>Visibility</span>
+            <select name="visibility">
+              <option value="public">Public (open access)</option>
+              <option value="private">Private (personal only)</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">
+          <span>Disciplines (comma-separated)</span>
+          <input type="text" name="disciplines" placeholder="Philosophy &amp; Ontology, Systems &amp; Complexity" />
+        </label>
+        <label class="field">
+          <span>Central Question</span>
+          <textarea name="question" rows="2" required placeholder="What core question does this work explore?"></textarea>
+        </label>
+        <label class="field">
+          <span>Quick Summary / Core Thesis</span>
+          <textarea name="summary" rows="3" required placeholder="2-3 clear sentences explaining the core idea."></textarea>
+        </label>
+        <label class="field">
+          <span>Philosophical / Methodological Grounding</span>
+          <textarea name="grounding" rows="2" placeholder="What philosophical, theological, ethical, or methodological ground anchors this?"></textarea>
+        </label>
+        <div class="form-grid-2">
+          <label class="field">
+            <span>Key Concepts / Motifs (one per line)</span>
+            <textarea name="motifs" rows="3" placeholder="Construct A&#10;Construct B"></textarea>
+          </label>
+          <label class="field">
+            <span>Further Study Avenues (one per line)</span>
+            <textarea name="furtherStudy" rows="3" placeholder="Topic or tradition 1&#10;Topic or tradition 2"></textarea>
+          </label>
+        </div>
+        <label class="field">
+          <span>Where It Stands</span>
+          <textarea name="standing" rows="2" placeholder="Honest note on current status, boundaries, or open questions."></textarea>
+        </label>
+        <div class="composer-actions">
+          <button type="submit" class="btn btn-ink">Preview in Session</button>
+          <button type="button" class="btn btn-outline" id="downloadJsonBtn">Download Updated commons.json</button>
+        </div>
+        <p class="composer-hint">Preview adds the entry immediately; download replaces <code>data/commons.json</code> in your private repo.</p>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
