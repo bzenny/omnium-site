@@ -22,9 +22,10 @@
       <div class="steward-bar-inner">
         <div class="steward-bar-left">
           <span class="steward-kicker">Local Steward Mode</span>
-          <span class="vetting-pill" id="vettingStatusPill" title="Unvetted NotebookLM media are stripped from public builds"></span>
+          <button class="vetting-pill vetting-pill-btn" id="vettingStatusPill" type="button" title="Open the Publishing & Media Queue"></button>
         </div>
         <div class="steward-bar-right">
+          <button class="btn btn-ink btn-xs" id="openQueueBtn" type="button">Publishing Queue</button>
           <label class="private-toggle" title="Include private working drafts in search, archive, and atlas">
             <input type="checkbox" id="togglePrivate" />
             <span class="toggle-track" aria-hidden="true"></span>
@@ -442,6 +443,32 @@
         </div>
         <p class="composer-hint">Preview adds the entry immediately; download replaces <code>data/commons.json</code> in your private repo.</p>
       </form>
+    </div>
+  </div>
+
+  <!-- Local-Only Steward Publishing & Media Queue Modal -->
+  <div class="drawer-backdrop" id="queueBackdrop" hidden>
+    <div class="queue-modal" role="dialog" aria-modal="true" aria-labelledby="queueTitle">
+      <div class="digest-topbar">
+        <div>
+          <div class="kicker-vermilion" style="margin-bottom:2px;">LOCAL STEWARD MODE · AUTO-SAVES TO DATA/COMMONS.JSON</div>
+          <h2 id="queueTitle" class="composer-heading">Publishing &amp; Media Queue</h2>
+        </div>
+        <div class="digest-topbar-actions">
+          <button class="btn btn-outline btn-sm" id="queueBuildPublicBtn" type="button">Build &amp; Verify dist/</button>
+          <button class="icon-close" id="closeQueueBtn" type="button" aria-label="Close publishing queue">&times;</button>
+        </div>
+      </div>
+      <div class="queue-controls">
+        <div class="queue-tabs" id="queueTabs">
+          <button type="button" class="queue-tab is-active" data-queue-tab="works">Works (Make Public)</button>
+          <button type="button" class="queue-tab" data-queue-tab="media">NotebookLM Media (Vet)</button>
+        </div>
+        <input type="search" id="queueSearchInput" class="queue-search" placeholder="Filter by title, ID, stream, or artifact type…" autocomplete="off" />
+        <div class="queue-filters" id="queueFilters"></div>
+      </div>
+      <div class="queue-build-banner" id="queueBuildBanner" hidden></div>
+      <div class="queue-body" id="queueBody"></div>
     </div>
   </div>
 

@@ -47,7 +47,8 @@
         "OG-023",
         "OG-016",
         "OG-017"
-      ]
+      ],
+      "order": 1
     },
     {
       "id": "sovereignty-economics",
@@ -57,7 +58,8 @@
       "entries": [
         "OG-021",
         "OG-022"
-      ]
+      ],
+      "order": 2
     },
     {
       "id": "emergence-epistemology",
@@ -68,7 +70,8 @@
         "OG-007",
         "OG-008",
         "OG-011"
-      ]
+      ],
+      "order": 3
     },
     {
       "id": "leadership-organizations",
@@ -79,7 +82,8 @@
         "OG-019",
         "OG-001",
         "OG-003"
-      ]
+      ],
+      "order": 4
     },
     {
       "id": "theology-formation",
@@ -90,7 +94,8 @@
         "OG-005",
         "OG-010",
         "OG-018"
-      ]
+      ],
+      "order": 6
     },
     {
       "id": "culture-resilience",
@@ -100,7 +105,8 @@
       "entries": [
         "OG-002",
         "OG-020"
-      ]
+      ],
+      "order": 7
     }
   ],
   "readingPaths": [
@@ -1460,7 +1466,7 @@
         "ierc",
         "cybernetics"
       ],
-      "stream": "intelligence-systems",
+      "stream": "intelligence-ecology",
       "kicker": "FOUNDATIONAL MONOGRAPH / SYSTEMS ECOLOGY",
       "shortQuestion": "How can intelligence serve life without ruling it?",
       "readMins": 18,
@@ -1484,7 +1490,7 @@
       "format": "Paper Series & Lab Proposal",
       "year": "2026",
       "visibility": "public",
-      "stream": "intelligence-systems",
+      "stream": "intelligence-ecology",
       "inquiryMode": "systems-conceptual",
       "stage": "developing",
       "disciplines": [
@@ -1865,8 +1871,8 @@
     {
       "id": "OG-016",
       "title": "Technological Covenant Theory (TCT)",
-      "subtitle": "Moral Architecture, Computational Sovereignty, Ethical Stack, and Teleological Grounding",
-      "format": "Paper Series",
+      "subtitle": "Compositional Normative-Architectural Standard: Moral Architecture, Computational Sovereignty, Proportional Ethical Stack & Non-Compensable Flourishing",
+      "format": "5s Research Suite & Four-Paper Canon",
       "year": "2026",
       "visibility": "public",
       "inquiryMode": "philosophical-ontological",
@@ -1874,54 +1880,105 @@
       "disciplines": [
         "Philosophy & Ontology",
         "Intelligence & Technology",
-        "Theology & Formation"
+        "Theology & Formation",
+        "Systems & Complexity"
       ],
-      "question": "Toward what ultimate end must converging intelligent systems (AI, blockchain, quantum) be governed so that governance does not collapse into morally empty compliance theater?",
-      "summary": "A four-paper theoretical compendium uniting four interdependent requirements: Moral Architecture (P1: Insight–Integrity–Intention Triad), Material Substrate (P2: Computational Sovereignty & Quantum Stewardship), Operational Mechanisms (P3: Ethical Stack + Layer 5 Human-in-the-Loop of Meaning), and Teleological Grounding (P4: Human Flourishing, Virtue-Telos Framework, and Compassionate Innovation).",
-      "grounding": "Draws on Aristotelian eudaimonia, capability ethics (Sen, Nussbaum), virtue ethics (MacIntyre, Vallor), and covenantal moral theology — arguing that architecture + institutions + culture are required together because governance without telos optimizes the wrong proxies.",
+      "question": "Toward what ultimate end must converging intelligent systems (AI, cryptographic verification, quantum-era compute) be governed so that governance does not collapse into morally empty compliance theater?",
+      "summary": "Uniting the preserved four-paper canonical compendium (P1–P4 + Unified Canon Glossary) with a complete 5s-research v1.2 compositional suite (TCT-CNS), Technological Covenant Theory bridges four interdependent strata under one formula—Architecture + Institutions + Culture: Moral Architecture (Insight–Integrity–Intention Triad and three collapse pathologies), Sovereign & Post-Quantum Substrate (NIST FIPS 203–205 & HQC hygiene + Five Pillars of Quantum Stewardship), a Proportional Ethical Stack crowned by non-automatable Layer 5 Human Meaning (with a Four-Rung Verifiability Ladder and Minimum Viable Covenant for smaller institutions), and a Non-Compensable Partial-Order Flourishing Profile grounded in Virtue-Telos and Compassionate Innovation.",
+      "grounding": "Built across the complete four-paper theoretical canon (P1–P4) and audited via 5s-research v1.2 (Gates G1–G4; 37+ web-verified scholarly/statutory references including NIST AI RMF 1.0, EU AI Act 2024/1689, ISO/IEC 42001:2023, IEEE 7000-2021, NIST FIPS 203–205/HQC, and empirical cases from Obermeyer et al., SyRI, and Toeslagenaffaire). Enforces strict epistemic hygiene: prunes infeasible frontier ZK Proof-of-Training, token-weighted Level 4 Empathy, and scalar Flourishing Index averaging in favor of a Four-Rung Verifiability Ladder, lexicographic Dignity/Safety hard floors, six rendered Category 1 Visual Concept Plates, three Category 2 Technical Figures, explicit segregation of P1–P4 illustrative scenarios, and four pre-registered empirical field disconfirmation protocols (F1–F4).",
       "motifs": [
-        "Insight–Integrity–Intention Triad (P1)",
-        "Computational Sovereignty (P2)",
-        "Ethical Stack & Layer 5 of Meaning (P3)",
-        "Five Dimensions of Flourishing: Agency · Dignity · Growth · Belonging · Purpose (P4)",
-        "Virtue-Telos & Compassionate Innovation"
+        "Insight–Integrity–Intention Triad & Three Collapse Modes (P1)",
+        "Computational Sovereignty & Post-Quantum Hygiene (P2 · FIPS 203–205)",
+        "Four-Rung Compositional Verifiability Ladder (Rung 1–3 + ZKML Horizon)",
+        "Proportional Ethical Stack, Minimum Viable Covenant & Layer 5 of Meaning (P3)",
+        "Non-Compensable Dignity Floor & Partial-Order Flourishing Profile (P4)",
+        "Virtue-Telos, Compassionate Innovation & Architecture + Institutions + Culture"
       ],
-      "standing": "Complete four-paper theoretical canon (P1–P4) plus Unified Canon Glossary (v1.0) cross-referencing every construct — all five open editions readable directly here.",
+      "standing": "Complete 5s-research v1.2 Working Edition + Preserved Four-Paper Canon (December 2026): Flagship Summation Paper (Stage 5A), four Core Idea & Expansion Papers, Verified Standards Crosswalk & Practitioner Field Guide (Stage 4), Flagship Peer Defense Paper with three Category 2 Technical Figures (Stage 5B), Verified Literature & Evidence Notebook (Stage 3A), and six rendered Category 1 Visual Concept Plates open in full alongside the untouched original four-paper canon (P1–P4) and Unified Canon Glossary (v1.0). Live field trials (F1–F4) remain explicitly pending prior to Anchor certification.",
       "furtherStudy": [
-        "Teleological ethics and philosophy of technology",
-        "Technomoral virtues and institutional ethics boards",
-        "Limits of procedural and compliance-only AI frameworks"
+        "Teleological ethics, capability theory (Sen, Nussbaum), and technomoral virtues (Vallor)",
+        "Algorithmic accountability (Kroll et al., Mitchell et al., Gebru et al., Obermeyer et al.)",
+        "Post-quantum migration (NIST FIPS 203/204/205, HQC, CNSA 2.0, Gidney 2025) and confidential TEE attestation",
+        "Limits of procedural compliance theater (EU AI Act 2024/1689, ISO/IEC 42001:2023, NIST AI RMF 1.0)"
       ],
       "publicFiles": [
         {
-          "label": "Paper 1 — The Moral Architecture of TCT",
+          "label": "5s Summation — The Technological Covenant (Stage 5A Flagship)",
+          "path": "./public-works/tct/5s-00-summation-paper.md",
+          "kind": "md",
+          "note": "Start here · 5s-research v1.2 Flagship Synthesis + Plates 1–6"
+        },
+        {
+          "label": "5s Seed Paper 1 — Beyond Compliance Theater & The Triad",
+          "path": "./public-works/tct/5s-01-seed-paper-1-covenantal-architecture.md",
+          "kind": "md",
+          "note": "Stage 1A · Insight–Integrity–Intention Triad, 3 collapse modes & Plate 1"
+        },
+        {
+          "label": "5s Seed Paper 2 — Governance With a Telos (Ethical Stack & Flourishing)",
+          "path": "./public-works/tct/5s-02-seed-paper-2-ethical-stack-and-telos.md",
+          "kind": "md",
+          "note": "Stage 1A · Five-Layer Ethical Stack, Layer 5 of Meaning & Plate 2"
+        },
+        {
+          "label": "5s Expansion Paper 3 — Compute as Moral Terrain & Quantum Stewardship",
+          "path": "./public-works/tct/5s-03-expansion-paper-3-computational-sovereignty-and-quantum-stewardship.md",
+          "kind": "md",
+          "note": "Stage 1B · Computational Sovereignty, FIPS 203–205 PQC hygiene & Plate 3"
+        },
+        {
+          "label": "5s Expansion Paper 4 — Proportional Ethical Stacks & Non-Compensable Flourishing",
+          "path": "./public-works/tct/5s-04-expansion-paper-4-operational-governance-and-flourishing.md",
+          "kind": "md",
+          "note": "Stage 1B · Verifiability Ladder, partial-order flourishing & Plates 4–5"
+        },
+        {
+          "label": "5s Field Guide — Verified Standards Crosswalk, MVC Gradient & ESRI-v2",
+          "path": "./public-works/tct/5s-05-practitioner-field-guide-and-crosswalk.md",
+          "kind": "md",
+          "note": "Stage 4 · NIST/EU AI Act/ISO 42001 crosswalk, Tier 1–3 gradient & triage card"
+        },
+        {
+          "label": "5s Peer Defense — TCT-CNS Architecture, Technical Figures & Falsification (Stage 5B)",
+          "path": "./public-works/tct/5s-06-peer-defense-paper.md",
+          "kind": "md",
+          "note": "Stage 5B · 6 invariants, 3 Category 2 figures, 8 VCP gaps, 5 rebuttals & F1–F4"
+        },
+        {
+          "label": "5s Literature & Evidence Notebook — Verified Standards, Cases & Canon Reconciliation",
+          "path": "./public-works/tct/5s-07-literature-and-evidence-notebook.md",
+          "kind": "md",
+          "note": "Stage 3A · 37+ verified citations, empirical dossiers & P1–P4 reconciliation log"
+        },
+        {
+          "label": "Canon Paper 1 — The Moral Architecture of TCT (Preserved Canon)",
           "path": "./public-works/tct/tct-p1-moral-architecture.md",
           "kind": "md",
-          "note": "Insight–Integrity–Intention Triad"
+          "note": "Original P1 monograph · Insight–Integrity–Intention Triad"
         },
         {
-          "label": "Paper 2 — Computational Sovereignty and the Quantum Divide",
+          "label": "Canon Paper 2 — Computational Sovereignty and the Quantum Divide (Preserved Canon)",
           "path": "./public-works/tct/tct-p2-computational-sovereignty.md",
           "kind": "md",
-          "note": "Material substrate & quantum stewardship"
+          "note": "Original P2 monograph · Material substrate & quantum stewardship"
         },
         {
-          "label": "Paper 3 — Operational Governance Architecture: The Ethical Stack",
+          "label": "Canon Paper 3 — Operational Governance Architecture: The Ethical Stack (Preserved Canon)",
           "path": "./public-works/tct/tct-p3-operationalizing-governance.md",
           "kind": "md",
-          "note": "Operational mechanisms & Layer 5 Human-in-the-Loop of Meaning"
+          "note": "Original P3 monograph · Ethical Stack & Layer 5 Human-in-the-Loop of Meaning"
         },
         {
-          "label": "Paper 4 — Teleological Grounding: Governing for Human Flourishing",
+          "label": "Canon Paper 4 — Teleological Grounding: Governing for Human Flourishing (Preserved Canon)",
           "path": "./public-works/tct/tct-p4-teleological-grounding.md",
           "kind": "md",
-          "note": "Virtue-Telos & Compassionate Innovation"
+          "note": "Original P4 monograph · Virtue-Telos & Compassionate Innovation"
         },
         {
-          "label": "TCT Unified Canon Glossary (v1.0)",
+          "label": "Canon Reference — TCT Unified Canon Glossary v1.0 (Preserved Canon)",
           "path": "./public-works/tct/tct-unified-canon-glossary.md",
           "kind": "md",
-          "note": "Cross-reference across P1–P4"
+          "note": "Original cross-reference across P1–P4"
         }
       ],
       "tags": [
@@ -1930,19 +1987,52 @@
         "teleology",
         "flourishing",
         "tct",
-        "virtue"
+        "virtue",
+        "5s-research",
+        "pqc",
+        "ethical-stack"
       ],
-      "stream": "intelligence-systems",
-      "kicker": "PHILOSOPHICAL CANON / TECH ETHICS",
+      "stream": "intelligence-ecology",
+      "kicker": "5S WORKING EDITION + CANON / TECH ETHICS",
       "shortQuestion": "What keeps technological power faithful to human ends?",
       "readMins": 20,
       "coverPlate": "./assets/plate-tct-covenant.jpg",
       "plateFig": "Fig. 01 / Five-layer ethical stack & covenantal telos",
       "plates": [
         {
+          "src": "./assets/tct-plate-6-signature-synthesis.jpg",
+          "fig": "Plate 6",
+          "caption": "Signature Synthesis — The Technological Covenant: Sovereign Substrate, Architectural Verifiability, Ethical Stack & Layer 5 Flourishing."
+        },
+        {
+          "src": "./assets/tct-plate-1-triad-and-collapse.jpg",
+          "fig": "Plate 1",
+          "caption": "The Insight–Integrity–Intention Triad & Three Missing-Pillar Collapse Modes."
+        },
+        {
+          "src": "./assets/tct-plate-2-five-layer-ethical-stack.jpg",
+          "fig": "Plate 2",
+          "caption": "The Five-Layer Ethical Stack & Non-Automatable Layer 5 Human-in-the-Loop of Meaning."
+        },
+        {
+          "src": "./assets/tct-plate-3-substrate-and-quantum-horizon.jpg",
+          "fig": "Plate 3",
+          "caption": "Computational Sovereignty, Post-Quantum Bridge & Sovereign Commons Access."
+        },
+        {
+          "src": "./assets/tct-plate-4-verifiability-ladder.jpg",
+          "fig": "Plate 4",
+          "caption": "The Four-Rung Compositional Verifiability Ladder (Ready-Today Provenance & TEEs vs. Unverified ZKML Horizon)."
+        },
+        {
+          "src": "./assets/tct-plate-5-non-compensable-flourishing.jpg",
+          "fig": "Plate 5",
+          "caption": "Non-Compensable Dignity Floor, Unmerged Flourishing Streams & Qualitative Layer 5 Calibration."
+        },
+        {
           "src": "./assets/plate-tct-covenant.jpg",
-          "fig": "Fig. 01",
-          "caption": "Technological Covenant Theory — Moral Architecture, Sovereignty, Ethical Stack & Teleological Grounding."
+          "fig": "Canon Cover",
+          "caption": "Original Archival Blueprint — Technological Covenant Theory Four-Paper Canon."
         }
       ],
       "branch": "Academic Research & Systems"
@@ -2066,7 +2156,7 @@
         "human-guided-ai",
         "systems"
       ],
-      "stream": "intelligence-systems",
+      "stream": "emergence-epistemology",
       "kicker": "5S WORKING EDITION / DISCOVERY SCIENCE",
       "shortQuestion": "When is a distant leap insight—and when is it a mirage?",
       "readMins": 14,
@@ -2161,7 +2251,7 @@
         "history",
         "systems"
       ],
-      "stream": "sovereignty-economics",
+      "stream": "intelligence-ecology",
       "kicker": "PAPER SERIES / SYSTEMS & HISTORY",
       "shortQuestion": "Why does old control persist long after formal power ends?",
       "readMins": 14,
@@ -2266,7 +2356,7 @@
         "human-actuality",
         "essays"
       ],
-      "stream": "ontology-philosophy",
+      "stream": "emergence-epistemology",
       "kicker": "ESSAY SERIES / PRACTICAL PHILOSOPHY",
       "shortQuestion": "Why do we keep mistaking intelligence for wisdom?",
       "readMins": 10,
@@ -2362,7 +2452,7 @@
         "null-nox",
         "apriori-infinitude"
       ],
-      "stream": "ontology-philosophy",
+      "stream": "emergence-epistemology",
       "kicker": "INTERACTIVE ESSAY / 01 — 05",
       "shortQuestion": "How do bounded systems adapt without collapsing?",
       "readMins": 14,
@@ -2624,7 +2714,7 @@
         "moral-authority",
         "essays"
       ],
-      "stream": "ontology-philosophy",
+      "stream": "culture-resilience",
       "kicker": "COMPANION PAPERS / CULTURAL ETHICS",
       "shortQuestion": "How do communities heal injury without losing agency?",
       "readMins": 16,
@@ -2705,7 +2795,7 @@
         "motivos",
         "book"
       ],
-      "stream": "organizations-culture",
+      "stream": "leadership-organizations",
       "kicker": "BOOK ARCHITECTURE / LEADERSHIP",
       "shortQuestion": "Where does human motivation actually come from?",
       "readMins": 11,
@@ -2762,7 +2852,7 @@
         "caa",
         "program"
       ],
-      "stream": "organizations-culture",
+      "stream": "leadership-organizations",
       "kicker": "DIAGNOSTIC PROGRAM / ORGANIZATIONS",
       "shortQuestion": "What blocks capable people from turning skill into contribution?",
       "readMins": 15,
@@ -2830,7 +2920,7 @@
         "resilience",
         "continuity"
       ],
-      "stream": "organizations-culture",
+      "stream": "culture-resilience",
       "kicker": "SOCIOLINGUISTIC MONOGRAPH / CULTURE",
       "shortQuestion": "How does a language survive centuries without everyday speech?",
       "readMins": 18,
@@ -2889,7 +2979,7 @@
         "lesp",
         "philippines"
       ],
-      "stream": "organizations-culture",
+      "stream": "leadership-organizations",
       "kicker": "DOCTORAL STUDY / NONPROFIT LEADERSHIP",
       "shortQuestion": "When does servant leadership unintentionally bottleneck a mission?",
       "readMins": 30,

@@ -1,0 +1,89 @@
+> **Epistemic Status:** *Stage 3A Verified Literature, Standards & Evidence Notebook (`Working Edition`). Every primary standard, scholarly citation, and empirical case dossier below has been externally verified; all stylized scenarios from original canon papers `P1`–`P4` are explicitly segregated as non-empirical design vignettes.*
+
+# Technological Covenant Theory — Verified Literature, Standards, Empirical Case Dossiers & Canon Reconciliation Notebook
+
+*Author: Thomas James Hogan · Series: Technological Covenant Theory (TCT · `OG-016`) — `5s-research v1.2` Stage 3 Evidence Compendium*
+
+---
+
+## 1. Verified Regulatory, Policy & Engineering Standards
+
+| Standard / Statute | Verified Authority & Date | Core Scope & Verified Articles / Clauses | Verified Governance Gap Addressed by `TCT-CNS` |
+|---|---|---|---|
+| **NIST AI RMF 1.0** | U.S. National Institute of Standards and Technology (Jan 2023) | Voluntary framework organized into four core functions: **Govern, Map, Measure, Manage** (*Note: `GOVERN 4` covers organizational safety culture; `MAP 3` covers AI capabilities, targeted usage, and benefits/costs*). | Rich taxonomy and risk culture guidance, yet non-binding and silent on cryptographic verification, post-quantum integrity, and non-compensable flourishing floors. |
+| **EU AI Act** | Regulation (EU) 2024/1689 (Entered into force Aug 1, 2024; prohibitions & AI literacy Feb 2, 2025; GPAI rules Aug 2, 2025; general application Aug 2, 2026; Annex III high-risk Dec 2, 2027; Annex I product-embedded high-risk Aug 2, 2028) | Legally binding risk-tier framework. Verified key high-risk articles: **Art. 5** (prohibited practices), **Art. 9** (risk management), **Art. 12** (record-keeping/logging), **Art. 13** (transparency), **Art. 14** (human oversight), **Art. 15** (accuracy, robustness, cybersecurity), **Art. 43** (conformity assessment), **Art. 72** (post-market monitoring), **Art. 73** (reporting of serious incidents). | Relies heavily on provider self-assessed conformity documentation (Art. 43) and lacks mandatory cryptographic runtime attestation, post-quantum log longevity, or cultural calibration beyond procedural compliance. |
+| **ISO/IEC 42001:2023** | ISO / IEC (Published Dec 2023) | First international **certifiable** Artificial Intelligence Management System (AIMS) standard using Clauses 4–10 + **Annex A** controls (*Note: Clause `6.1.2` covers AI risk assessment; `6.3` is planning of changes; `7.2` is competence; `7.4` is communication; data governance lives in `Annex A.7`*). | Establishes auditable management processes, yet certifies organizational procedures rather than cryptographic system properties, compute sovereignty, or human-flourishing teleology. |
+| **IEEE Std 7000™-2021** | IEEE Computer Society (Sept 2021) | Value-Based Engineering (VBE) lifecycle standard: eliciting stakeholder values, prioritizing ethical concerns, translating into Ethical Value Requirements (EVRs), and architectural traceability. | Strong participatory value-elicitation process, yet lacks post-quantum verification infrastructure, compute-sovereignty framing, and SME-proportional quick-start gradients. |
+| **OECD AI Principles** | OECD (Adopted May 2019; updated May 2024) | Five values-based principles + five policy recommendations; May 2024 revision explicitly added **information integrity** and **technical override/repair/decommissioning** capabilities for advanced AI. | High-level intergovernmental consensus; non-binding and relies on domestic legal and technical translation layers. |
+| **NIST Post-Quantum Cryptography Standards** | NIST (`FIPS 203`, `FIPS 204`, `FIPS 205` finalized Aug 13, 2024; `HQC` selected Mar 2025) | **FIPS 203 (ML-KEM / Kyber)** lattice key encapsulation; **FIPS 204 (ML-DSA / Dilithium)** lattice digital signatures; **FIPS 205 (SLH-DSA / SPHINCS+)** stateless hash-based signatures; **HQC** code-based backup KEM for mathematical diversity. | Supplies the cryptographic primitives required for TCT's Integrity pillar; migration requires active organizational cryptographic agility and procurement governance. |
+| **NSA CNSA 2.0 (CNSSP 15)** | U.S. National Security Agency (Timeline 2027–2035) | Mandates `ML-KEM-1024`, `ML-DSA-87`, `LMS/XMSS` firmware signing, and `AES-256 / SHA-384+`. Key gates: **Jan 1, 2027** (new NSS acquisitions), **Dec 31, 2030** (legacy networking/signing phase-out), **Dec 31, 2031** (full operational NSS use), **2033** (OS/cloud/PKI), **2035** (NSM-10 ceiling). | Confirms that PQC migration is an active multi-year institutional mandate driven by **Mosca's Theorem** ($X + Y > Z$) and **Harvest Now, Decrypt Later (HNDL)** exposure, independent of exact CRQC arrival dates. |
+
+---
+
+## 2. Verified Scholarly Literature (Grouped by TCT Pillar)
+
+### 2.1 Algorithmic Accountability, Documentation & Cryptographic Verification (`P1` / Stage 3)
+- **Kroll, J. A., Huey, J., Barocas, S., Felten, E. W., Reidenberg, J. R., Robinson, D. G., & Yu, H. (2017).** *Accountable Algorithms.* University of Pennsylvania Law Review, 165(3), 633–705. *(Demonstrates why source-code transparency alone fails legal accountability and motivates cryptographic commitments for procedural regularity.)*
+- **Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I. D., & Gebru, T. (2019).** *Model Cards for Model Reporting.* Proc. ACM FAT\* '19, 220–229. *(Standardized disaggregated model documentation across demographic groups.)*
+- **Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2021).** *Datasheets for Datasets.* Communications of the ACM, 64(12), 86–92. *(Dataset provenance, composition, and limitation reporting.)*
+- **Raji, I. D., Smart, A., White, R. N., Mitchell, M., Gebru, T., Hutchinson, B., Smith-Loud, J., Theron, D., & Barnes, P. (2020).** *Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing.* Proc. ACM FAccT '20. *(Internal audit lifecycle bridging design intent to deployment.)*
+- **Jia, H., Yaghini, M., Choquette-Choo, C. A., Dullerud, N., Thudi, A., Chandrasekaran, V., & Papernot, N. (2021).** *Proof-of-Learning: Definitions and Practice.* IEEE Symposium on Security and Privacy (S&P). *(Proposed non-cryptographic training checkpoint verification.)*
+- **Fang, C., Jia, H., Thudi, A., Yaghini, M., Choquette-Choo, C. A., Dullerud, N., Chandrasekaran, V., & Papernot, N. (2022/2023).** *Proof-of-Learning is Currently More Broken Than You Think.* IEEE EuroS&P 2023 (arXiv:2208.03567). *(Demonstrated adversarial spoofing of heuristic Proof-of-Learning trajectories—directly motivating TCT's Gate G3 pruning of heuristic PoL claims.)*
+- **Kang, D., Hashimoto, T., Stoica, I., & Sun, Y. (2022).** *Scaling up Trustless DNN Inference with Zero-Knowledge Proofs.* arXiv:2210.08674. *(Verified exact title: addresses **inference**, not training—correcting a citation misattribution in original `P1`.)*
+- **NVIDIA Confidential Computing / Hopper H100 TEE Benchmarks (2024–2025).** Hardware root-of-trust, measured boot, encrypted PCIe bounce buffers, and remote attestation pairing CPU TEEs (`AMD SEV-SNP` / `Intel TDX`) with GPU TEEs (`NVIDIA H100 CC-On`), demonstrating <5–7% inference performance overhead for verifiable execution—grounding Rung 2 of `TCT-CNS`'s Verifiability Ladder.
+- **Barbereau, T., Smethurst, R., Papageorgiou, O., Sedlmeir, J., & Fridgen, G. (2023); Feichtinger, R., Fritsch, R., Vonlanthen, Y., & Wattenhofer, R. (2023).** Empirical analyses of DAO and DeFi on-chain governance documenting extreme token-voting concentration (plutocracy), low retail turnout, and off-chain oracle/discretion bottlenecks—grounding Gate G3's pruning of token-weighted Level 4 Empathy.
+
+### 2.2 Computational Sovereignty & Quantum Cryptanalysis (`P2` / Stage 3)
+- **Shor, P. W. (1994).** *Algorithms for Quantum Computation: Discrete Logarithms and Factoring.* Proc. IEEE FOCS. *(Polynomial-time break of RSA and ECC.)*
+- **Mosca, M. (2018).** *Cybersecurity in an Era with Quantum Computers: Will We Be Ready?* IEEE Security & Privacy. *(Formalized Mosca's Theorem: if $X + Y > Z$, migration is already overdue.)*
+- **Gidney, C., & Ekerå, M. (2021).** *How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits.* Quantum, 5, 433.
+- **Gidney, C. (May 2025).** *How to factor 2048 bit RSA integers with less than a million noisy qubits.* arXiv:2505.15917. *(20× reduction in physical qubit requirements under a week-long runtime using approximate residue arithmetic, yoked surface codes, and magic state cultivation—sharpening immediate PQC urgency.)*
+- **Preskill, J. (2018).** *Quantum Computing in the NISQ Era and Beyond.* Quantum, 2, 79. *(Establishes honest limits of near-term noisy quantum devices.)*
+- **Couldry, N., & Mejias, U. A. (2019).** *The Costs of Connection: How Data Is Colonizing Human Life and Appropriating It for Capitalism.* Stanford University Press. *(Data colonialism foundation extended in `P2` to compute dependency.)*
+- **Pohle, J., & Thiel, T. (2020).** *Digital Sovereignty.* Internet Policy Review, 9(4). *(Relational governance-capacity framing of sovereignty rather than technological autarky.)*
+- **Rockström, J., et al. (2009).** *A Safe Operating Space for Humanity.* Nature, 461, 472–475. *(Planetary boundaries grounding ecological compute budgets.)*
+
+### 2.3 Teleology, Capability Ethics, Virtue Ethics & Social-Choice Constraints (`P3`–`P4` / Stage 3)
+- **Sen, A. (1999; 2009).** *Development as Freedom* (Oxford UP); *The Idea of Justice* (Harvard UP). *(Capabilities approach and formal defense of partial orderings over forced scalar collapse.)*
+- **Nussbaum, M. C. (2011).** *Creating Capabilities: The Human Development Approach.* Harvard UP. *(Non-compensable threshold floors across distinct human capabilities.)*
+- **Vallor, S. (2016).** *Technology and the Virtues: A Philosophical Guide to a Future Worth Wanting.* Oxford UP. *(Cross-tradition technomoral virtues—humility, courage, justice, empathy, perspective, wisdom.)*
+- **MacIntyre, A. (1981).** *After Virtue.* University of Notre Dame Press. *(Practices, internal goods vs. external institutional metrics, and moral community.)*
+- **Ostrom, E. (1990).** *Governing the Commons.* Cambridge UP. *(Polycentric institutional governance without centralized monopoly or privatized capture.)*
+- **Arrow, K. J. (1951); Anderson, E. (1993).** *Social Choice and Individual Values*; *Value in Ethics and Economics* (Harvard UP). *(Formal and philosophical proofs against collapsing plural, incommensurable human goods into a single scalar score.)*
+- **Goodhart, C. A. E. (1975); Campbell, D. T. (1979); Strathern, M. (1997).** *(Metric displacement and target gaming laws directly explaining why automated Flourishing Index gates fail and why Layer 5 moral calibration is structurally mandatory.)*
+- **Barocas, S., & Selbst, A. D. (2016); Eubanks, V. (2018); Mittelstadt, B. (2019).** *Big Data's Disparate Impact* (Calif. L. Rev.); *Automating Inequality*; *Principles Alone Cannot Guarantee Ethical AI* (Nature Machine Intelligence). *(Documented empirical and theoretical failure of procedural compliance theater.)*
+
+---
+
+## 3. Verified Empirical Historical Case Dossiers (Segregated From Illustrative Vignettes)
+
+1. **Dossier E1 — U.S. Healthcare Cost-Proxy Bias (*Obermeyer et al., Science, 2019*):** A commercial risk-prediction algorithm guiding care allocation for tens of millions of U.S. patients omitted "race" as an input feature yet systematically under-referred sicker Black patients because it predicted *healthcare expenditure* as a proxy for *clinical need*. **TCT Diagnostic:** Classic **Accountable Injustice** (Insight + institutional approval, missing disaggregated Integrity verification and Layer 5 proxy calibration)—and empirical disproof of `P1`'s earlier claim that excluding protected columns guarantees fairness.
+2. **Dossier E2 — Dutch SyRI Judicial Prohibition (*Hague District Court, Feb 2020*):** The Dutch *Systeem Risico Indicatie* welfare-fraud risk engine cross-referenced citizen databases disproportionately in low-income, immigrant-heavy neighborhoods without transparent disclosure. The Hague District Court struck it down under Article 8 ECHR for violating privacy and failing proportionality/transparency. **TCT Diagnostic:** **Benevolent Opacity / Accountable Injustice** hybrid demonstrating why Layer 1 Transparency and enforceable judicial/institutional power (`Architecture + Institutions`) are indispensable.
+3. **Dossier E3 — Dutch *Toeslagenaffaire* Childcare Benefits Collapse (*Parliamentary Inquiry 2020; Cabinet Resignation Jan 2021*):** The Dutch Tax and Customs Administration (*Belastingdienst*) used risk-classification heuristics heavily weighting dual nationality to flag childcare-benefit fraud, falsely accusing >26,000 parents and inflicting bankruptcies and severe family trauma. **TCT Diagnostic:** Demonstrates both **proxy discrimination** and **Verified Incompetence / Institutional Rigidity**—where administrative rules ran without empathetic appeal pathways, human override, or non-compensable dignity floors.
+4. **Dossier E4 — Post-Quantum Cryptographic Migration Reality (*NIST FIPS 203–205, 2024; NSA CNSA 2.0; Gidney, 2025*):** Verified institutional mobilization showing that even without a deployed CRQC today, Mosca's Theorem ($X + Y > Z$) and HNDL collection already create present cryptographic debt, while algorithmic error-correction compression (`20M → <1M` noisy qubits for RSA-2048) validates cryptographic agility as an immediate Integrity requirement.
+5. **Dossier E5 — Empirical DAO Token-Governance Plutocracy (*Barbereau et al., 2023; Feichtinger, Fritsch et al., 2023*):** Cross-protocol analyses of major on-chain DAOs reveal high Gini/low Nakamoto concentration, rational voter apathy among small holders, and off-chain committee/oracle centralization—providing direct empirical falsification of token-weighted voting as an equitable Empathy mechanism.
+
+---
+
+## 4. Explicit Epistemic Segregation of Original Canon (`P1`–`P4`) Illustrative Scenarios
+
+To maintain strict `5s-research v1.2` honesty without removing the original canon files, all stylized implementation vignettes appearing in `tct-p1`, `tct-p2`, `tct-p3`, and `tct-p4` are formally classified as **non-empirical illustrative design scenarios**—*never* cited as demonstrated field outcomes:
+- `P1` Sec. II.D (Regional Hospital Cancer AI: 6 mos → 48 hrs; 18% → 6% FNR; ~$180K), Sec. IV (Quant Hedge Fund RL Trading: 3–4/qtr → 0; −40% audit cost), Sec. VII (Municipal Infrastructure: 47% → 12% disparity; 34% → 71% trust) — **Illustrative Design Scenarios (Non-Empirical).**
+- `P2` Sec. VIII (2028 RSA-2048 Break; 2030 1M-Logical-Qubit Monopoly) — **Extreme Stress-Test Thought Experiments (Non-Empirical; 2028/2030 timelines outside mainstream empirical consensus).**
+- `P3` Sec. IX (ED Triage AI; $40B AUM Firm ESRI 21 → 39/48; Municipal Infrastructure duplicating `P1` Case 3) — **Illustrative Design Scenarios (Non-Empirical).**
+- `P4` Sec. IX (2.5M-Refugee Humanitarian Aid; 15-Org Mutual Aid Network; 4,800-Artist Platform Co-op) — **Illustrative Design Scenarios (Non-Empirical).**
+
+---
+
+## 5. Canon Reconciliation Log (`P1`–`P4` + Unified Glossary v1.0 → `5s-research v1.2` Lock)
+
+| Drift / Error Found in Original Canon | Location | `5s-research v1.2` Reconciled Canonical Lock |
+|---|---|---|
+| Triad Collapse Modes (3 named in `P1` vs. 7 different terms in `Glossary`; `P2` Sec. IV calls missing Integrity *"benevolent opacity"*) | `P1` Table 1; `P2` Sec. IV; `Glossary` | Lock `P1`'s **three canonical collapse modes**: Missing Intention = *Benevolent Opacity*; Missing Integrity = *Accountable Injustice*; Missing Insight = *Verified Incompetence*. Secondary pathologies (`Governance Theater`, `Instrumental Drift`) classify as institutional symptoms. |
+| Flourishing Dimensions (4 in `P1` Fig. 1 / `P4` Do-on-Monday #9 vs. 5 in `P4` body) | `P1` Fig. 1; `P4` Sec. II & Do-on-Monday | Lock `P4`'s **five canonical dimensions** structured hierarchically: **Dignity** (+ Safety) as non-compensable hard floor, paired with **Agency, Growth, Belonging, Purpose** as four unmerged partial-order bands. |
+| Computational Sovereignty Dimensions (`Resilience/Governance` in `P2` vs. `Control/Sustainability` in `Glossary`) | `P2` Sec. II vs. `Glossary` | Lock **four core dimensions** (**Access, Security, Governance Autonomy, Resilience**) bounded externally by **Ecological Sustainability** (`P2` Pillar 3). |
+| Weighted-Average `Flourishing Index` & `1/CV` Justice Score | `P4` Sec. VII; `Glossary` | **Pruned** under Gate G3: replaced with lexicographic Dignity/Safety floors, non-collapsing partial-order bands, and bounded worst-off group disparity floors. |
+| Pre-Finalization Regulatory Articles & Clauses (`EU AI Act` draft numbers in `P3` Table 2; `ISO 42001` 6.3/7.2/7.4 in `P1`; `NIST` mappings in `P3`) | `P1` Sec. III/VI; `P3` Sec. VII | Reconciled in `5s-05-practitioner-field-guide-and-crosswalk.md` to verified final **Regulation (EU) 2024/1689** (`Art. 12, 13, 14, 15, 43, 72, 73`), **ISO/IEC 42001:2023** (`6.1.2, Annex A.7`), and **NIST AI RMF 1.0**. |
+| `Kang et al. (2022)` misattributed to *"training"* | `P1` Sec. IV & Refs | Corrected to exact title: *Scaling up Trustless DNN **Inference** with Zero-Knowledge Proofs* (`arXiv:2210.08674`). |
+| `P3` Missing `MVS` & Tier 1/2/3 Definitions + Case 2 Band Score (`39/48` labeled "Established") | `P3` Sec. II, V, IX, X | Formally defined Tier 1 (`MVC`), Tier 2, and Tier 3 in `5s-05`; noted `39/48` falls in P3's `37–48 Mature` band. |
+| `P3` Level 4 Empathy requiring "token-based on-chain participation" | `P3` Sec. II & V | **Pruned** under Gate G3; replaced with non-plutocratic binding participatory co-governance. |

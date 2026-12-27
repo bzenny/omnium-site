@@ -2403,6 +2403,265 @@ function switchView(viewName) {
   }
 }
 
+const queueState = {
+  tab: "works",
+  worksFilter: "private",
+  mediaFilter: "pending",
+  search: ""
+};
+
+function openPublishingQueue(initialTab = null) {
+  if (!state.data?._localDev) return;
+  if (initialTab) queueState.tab = initialTab;
+  renderPublishingQueue();
+  el("queueBackdrop").hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closePublishingQueue() {
+  el("queueBackdrop").hidden = true;
+  if (el("digestBackdrop").hidden && el("readerBackdrop").hidden && el("platesBackdrop").hidden && el("searchBackdrop").hidden) {
+    document.body.style.overflow = "";
+  }
+}
+
+function renderPublishingQueue() {
+  if (!state.data?._localDev) return;
+  const q = queueState.search.trim().toLowerCase();
+
+  document.querySelectorAll("[data-queue-tab]").forEach((btn) => {
+    btn.classList.toggle("is-active", btn.dataset.queueTab === queueState.tab);
+  });
+
+  const filtersEl = el("queueFilters");
+  const bodyEl = el("queueBody");
+
+  if (queueState.tab === "works") {
+    const privCount = state.data.entries.filter((e) => e.visibility === "private").length;
+    const pubCount = state.data.entries.length - privCount;
+    const filterDefs = [
+      { id: "private", label: `Private Only (${privCount})` },
+      { id: "public", label: `Public Only (${pubCount})` },
+      { id: "all", label: `All Works (${state.data.entries.length})` }
+    ];
+    filtersEl.innerHTML = filterDefs
+      .map((f) => `<button type="button" class="queue-filter-pill ${queueState.worksFilter === f.id ? "is-active" : ""}" data-wf="${f.id}">${f.label}</button>`)
+      .join("");
+    filtersEl.querySelectorAll("[data-wf]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        queueState.worksFilter = btn.dataset.wf;
+        renderPublishingQueue();
+      });
+    });
+
+    const streamLookup = new Map((state.data.researchStreams || []).map((s) => [s.id, s]));
+    const streams = [...(state.data.researchStreams || [])].sort((a, b) => (a.order || 99) - (b.order || 99));
+    const filtered = state.data.entries.filter((e) => {
+      if (queueState.worksFilter === "private" && e.visibility !== "private") return false;
+      if (queueState.worksFilter === "public" && e.visibility !== "public") return false;
+      if (!q) return true;
+      const st = streamLookup.get(e.stream)?.title || "";
+      return `${e.id} ${e.title} ${e.subtitle || ""} ${e.branch || ""} ${st}`.toLowerCase().includes(q);
+    });
+
+    if (!filtered.length) {
+      bodyEl.innerHTML = `<div class="empty-state"><h3>No matching works</h3><p>Try switching the filter pill above or clearing the search box.</p></div>`;
+      return;
+    }
+
+    const groups = new Map();
+    for (const s of streams) groups.set(s.id, { title: s.title, items: [] });
+    groups.set("other", { title: "Other Works", items: [] });
+    for (const e of filtered) {
+      const key = e.stream && groups.has(e.stream) ? e.stream : "other";
+      groups.get(key).items.push(e);
+    }
+
+    bodyEl.innerHTML = [...groups.values()]
+      .filter((g) => g.items.length > 0)
+      .map((g) => {
+        const rows = g.items
+          .map((e) => {
+            const filesCount = (e.publicFiles || []).length;
+            const m = getVettedMediaSummary(e);
+            const totalMedia = (e.notebookMedia || []).reduce((acc, nb) => acc + (nb.artifacts || []).length, 0);
+            const isPub = e.visibility === "public";
+            return `
+              <div class="queue-row">
+                <div class="queue-row-main">
+                  <div class="queue-row-title">
+                    <span class="id-tag">${escapeHtml(e.id)}</span>
+                    <span>${escapeHtml(e.title)}</span>
+                    ${isPub ? `<span class="stage-badge">Public</span>` : `<span class="private-badge">Private</span>`}
+                  </div>
+                  <div class="queue-row-sub">
+                    ${filesCount} readable text(s) · ${totalMedia} NotebookLM artifact(s) (${m.vettedCount} vetted) · ${escapeHtml(e.stage || "")}
+                  </div>
+                </div>
+                <div class="queue-row-actions">
+                  <button type="button" class="btn btn-outline btn-xs" data-q-open-digest="${escapeHtml(e.id)}">Inspect</button>
+                  <button type="button" class="btn btn-xs ${isPub ? "btn-ink" : "btn-outline"}" data-q-toggle-vis="${escapeHtml(e.id)}">
+                    ${isPub ? "Public ✓" : "Make Public"}
+                  </button>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+        return `
+          <section class="queue-group">
+            <div class="queue-group-head">
+              <h3 class="queue-group-title">${escapeHtml(g.title)}</h3>
+              <span class="queue-group-meta">${g.items.length} work(s)</span>
+            </div>
+            ${rows}
+          </section>
+        `;
+      })
+      .join("");
+
+    bodyEl.querySelectorAll("[data-q-open-digest]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        closePublishingQueue();
+        openDigest(btn.dataset.qOpenDigest);
+      });
+    });
+
+    bodyEl.querySelectorAll("[data-q-toggle-vis]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const entry = state.data.entries.find((x) => x.id === btn.dataset.qToggleVis);
+        if (!entry) return;
+        entry.visibility = entry.visibility === "public" ? "private" : "public";
+        updateLocalVettingPill();
+        persistCommonsLocal();
+        renderExplore();
+        if (state.view === "archive") renderArchive();
+        if (state.view === "atlas") renderConnectionMap();
+        renderPublishingQueue();
+      });
+    });
+    return;
+  }
+
+  // Tab 2: Self-hosted NotebookLM Media Vetting Queue
+  const allArtifacts = [];
+  for (const e of state.data.entries) {
+    (e.notebookMedia || []).forEach((nb, nbIdx) => {
+      (nb.artifacts || []).forEach((art, artIdx) => {
+        allArtifacts.push({ entry: e, nb, nbIdx, art, artIdx });
+      });
+    });
+  }
+  const pendingCount = allArtifacts.filter((x) => !x.art.vetted).length;
+  const vettedCount = allArtifacts.length - pendingCount;
+  const pagesCount = allArtifacts.filter((x) => !x.art.needsR2).length;
+  const r2Count = allArtifacts.filter((x) => x.art.needsR2).length;
+
+  const mediaDefs = [
+    { id: "pending", label: `Pending Vet (${pendingCount})` },
+    { id: "vetted", label: `Vetted (${vettedCount})` },
+    { id: "pages", label: `Pages <5 MB (${pagesCount})` },
+    { id: "r2", label: `R2 >5 MB (${r2Count})` },
+    { id: "all", label: `All (${allArtifacts.length})` }
+  ];
+  filtersEl.innerHTML = mediaDefs
+    .map((f) => `<button type="button" class="queue-filter-pill ${queueState.mediaFilter === f.id ? "is-active" : ""}" data-mf="${f.id}">${f.label}</button>`)
+    .join("");
+  filtersEl.querySelectorAll("[data-mf]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      queueState.mediaFilter = btn.dataset.mf;
+      renderPublishingQueue();
+    });
+  });
+
+  const filteredArt = allArtifacts.filter((x) => {
+    if (queueState.mediaFilter === "pending" && x.art.vetted) return false;
+    if (queueState.mediaFilter === "vetted" && !x.art.vetted) return false;
+    if (queueState.mediaFilter === "pages" && x.art.needsR2) return false;
+    if (queueState.mediaFilter === "r2" && !x.art.needsR2) return false;
+    if (!q) return true;
+    return `${x.entry.id} ${x.entry.title} ${x.nb.notebookTitle} ${x.art.title} ${x.art.type}`.toLowerCase().includes(q);
+  });
+
+  if (!filteredArt.length) {
+    bodyEl.innerHTML = `<div class="empty-state"><h3>No matching NotebookLM artifacts</h3><p>Try another filter pill or clear the search box.</p></div>`;
+    return;
+  }
+
+  const byEntry = new Map();
+  for (const x of filteredArt) {
+    if (!byEntry.has(x.entry.id)) byEntry.set(x.entry.id, { entry: x.entry, items: [] });
+    byEntry.get(x.entry.id).items.push(x);
+  }
+
+  bodyEl.innerHTML = [...byEntry.values()]
+    .map(({ entry, items }) => {
+      const rows = items
+        .map(({ nb, nbIdx, art, artIdx }) => `
+          <div class="queue-row">
+            <div class="queue-row-main">
+              <div class="queue-row-title">
+                <span class="media-type-chip">${escapeHtml(MEDIA_TYPE_LABELS[art.type] || art.type)}</span>
+                <span>${escapeHtml(art.title)}</span>
+              </div>
+              <div class="queue-row-sub">
+                ${escapeHtml(nb.notebookTitle)}${art.sizeBytes ? ` · ${(art.sizeBytes / 1048576).toFixed(1)} MB` : ""}${art.needsR2 ? " · Cloudflare R2" : " · Fits Pages"}
+              </div>
+            </div>
+            <div class="queue-row-actions">
+              ${art.publicPath ? `<button type="button" class="btn btn-outline btn-xs" data-q-preview="${escapeHtml(entry.id)}:${nbIdx}:${artIdx}">Preview</button>` : ""}
+              <button type="button" class="btn btn-xs ${art.vetted ? "btn-ink" : "btn-outline"}" data-q-vet="${escapeHtml(entry.id)}:${nbIdx}:${artIdx}">
+                ${art.vetted ? "Vetted ✓" : "Vet ✓"}
+              </button>
+            </div>
+          </div>
+        `)
+        .join("");
+      return `
+        <section class="queue-group">
+          <div class="queue-group-head">
+            <h3 class="queue-group-title">${escapeHtml(entry.id)} · ${escapeHtml(entry.title)}</h3>
+            <span class="queue-group-meta">${entry.visibility === "public" ? "Public work" : "Private work"} · ${items.length} artifact(s)</span>
+          </div>
+          ${rows}
+        </section>
+      `;
+    })
+    .join("");
+
+  bodyEl.querySelectorAll("[data-q-preview]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const [id, nbI, artI] = btn.dataset.qPreview.split(":");
+      const entry = state.data.entries.find((e) => e.id === id);
+      const nb = entry?.notebookMedia?.[Number(nbI)];
+      const art = nb?.artifacts?.[Number(artI)];
+      if (entry && art?.publicPath) {
+        openReader(entry, {
+          label: art.title,
+          path: art.publicPath,
+          kind: art.type,
+          note: `${MEDIA_TYPE_LABELS[art.type] || art.type} · ${nb.notebookTitle}`
+        }, `q-preview-${nbI}-${artI}`);
+      }
+    });
+  });
+
+  bodyEl.querySelectorAll("[data-q-vet]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const [id, nbI, artI] = btn.dataset.qVet.split(":");
+      const entry = state.data.entries.find((e) => e.id === id);
+      const art = entry?.notebookMedia?.[Number(nbI)]?.artifacts?.[Number(artI)];
+      if (!art) return;
+      art.vetted = !art.vetted;
+      updateLocalVettingPill();
+      persistCommonsLocal();
+      renderExplore();
+      if (state.view === "archive") renderArchive();
+      renderPublishingQueue();
+    });
+  });
+}
+
 function setupLocalTools() {
   if (!state.data._localDev) return;
 
@@ -2439,6 +2698,43 @@ function setupLocalTools() {
   });
 
   el("openComposerBtn").addEventListener("click", () => { el("composerBackdrop").hidden = false; });
+  if (el("openQueueBtn")) el("openQueueBtn").addEventListener("click", () => openPublishingQueue("works"));
+  if (el("vettingStatusPill")) el("vettingStatusPill").addEventListener("click", () => openPublishingQueue("media"));
+  if (el("closeQueueBtn")) el("closeQueueBtn").addEventListener("click", closePublishingQueue);
+  if (el("queueBackdrop")) {
+    el("queueBackdrop").addEventListener("click", (e) => {
+      if (e.target === el("queueBackdrop")) closePublishingQueue();
+    });
+  }
+  document.querySelectorAll("[data-queue-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      queueState.tab = btn.dataset.queueTab;
+      renderPublishingQueue();
+    });
+  });
+  if (el("queueSearchInput")) {
+    el("queueSearchInput").addEventListener("input", (e) => {
+      queueState.search = e.target.value;
+      renderPublishingQueue();
+    });
+  }
+  if (el("queueBuildPublicBtn")) {
+    el("queueBuildPublicBtn").addEventListener("click", async () => {
+      const banner = el("queueBuildBanner");
+      banner.hidden = false;
+      banner.classList.remove("is-error");
+      banner.textContent = "Building sanitized dist/…";
+      try {
+        const res = await fetch("/api/build-public", { method: "POST" });
+        const out = await res.json();
+        if (!out.ok) throw new Error(out.error || "Build failed");
+        banner.textContent = out.output;
+      } catch (err) {
+        banner.classList.add("is-error");
+        banner.textContent = `Build error: ${err.message}`;
+      }
+    });
+  }
   el("closeComposerBtn").addEventListener("click", () => { el("composerBackdrop").hidden = true; });
   el("composerBackdrop").addEventListener("click", (e) => {
     if (e.target === el("composerBackdrop")) el("composerBackdrop").hidden = true;
@@ -2646,6 +2942,7 @@ function bindGlobalEvents() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       if (!el("readerBackdrop").hidden) closeReader();
+      else if (!el("queueBackdrop").hidden) closePublishingQueue();
       else if (!el("platesBackdrop").hidden) closePlatesGallery();
       else if (!el("searchBackdrop").hidden) closeSearchOverlay();
       else if (!el("digestBackdrop").hidden) closeDigest();
