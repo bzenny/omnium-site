@@ -1356,6 +1356,155 @@ button, input, select, textarea {
   background: var(--paper-light);
 }
 
+/* Archive Sub-Tabs & Dispatches Chronological Index */
+.archive-subtabs {
+  display: inline-flex;
+  border: 1px solid var(--rule-strong);
+  background: var(--paper-light);
+}
+
+.archive-subtab {
+  border: 0;
+  border-right: 1px solid var(--rule);
+  background: transparent;
+  padding: 8px 16px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+
+.archive-subtab:last-child {
+  border-right: 0;
+}
+
+.archive-subtab:hover {
+  color: var(--ink);
+}
+
+.archive-subtab.is-active {
+  background: var(--ink);
+  color: var(--paper-light);
+}
+
+.dispatches-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.dispatch-year-group {
+  border-top: 2px solid var(--rule-strong);
+  padding-top: 16px;
+}
+
+.dispatch-year-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.dispatch-year-title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--ink);
+}
+
+.dispatch-year-count {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--vermilion);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.dispatch-rows {
+  border-top: 1px solid var(--rule);
+}
+
+.dispatch-row {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: baseline;
+  padding: 13px 6px;
+  border-bottom: 1px solid rgba(201, 191, 169, 0.65);
+}
+
+.dispatch-row:hover {
+  background: rgba(250, 247, 239, 0.72);
+}
+
+.dispatch-date {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.dispatch-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ink);
+  display: inline-block;
+}
+
+.dispatch-title:hover {
+  color: var(--vermilion);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dispatch-sub {
+  font-size: 14px;
+  color: var(--ink-muted);
+  margin: 4px 0 6px;
+}
+
+.dispatch-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.dispatch-theme-tag {
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--vermilion);
+}
+
+.dispatch-suite-pill {
+  border: 1px solid var(--rule);
+  background: var(--paper-light);
+  padding: 1px 8px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+
+.dispatch-suite-pill:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+@media (max-width: 720px) {
+  .dispatch-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
+
 /* ================================================================
    VIEW 3: IDEA ATLAS (DARK CELESTIAL BLUEPRINT CONNECTION MAP)
    ================================================================ */

@@ -1,9 +1,13 @@
 const state = {
   data: null,
   view: "explore",
+  archiveTab: "suites",
   heroIdx: 0,
   questionIds: [],
   search: "",
+  dispatchSearch: "",
+  dispatchYear: "all",
+  dispatchTheme: "all",
   mode: "all",
   discipline: "all",
   stage: "all",
@@ -454,11 +458,13 @@ function renderHeroStats() {
   const openFiles = visible.reduce((sum, e) => sum + (e.publicFiles || []).length, 0);
   const platesTotal = visible.reduce((sum, e) => sum + (e.plates || []).length, 0);
   const streamsCount = (state.data.researchStreams || []).length;
+  const dispatchesCount = (state.data.dispatches || []).length;
 
   statsEl.innerHTML = `
     <span><strong>${visible.length}</strong> ${state.includePrivate ? "suites in view" : "open research suites"}</span>
     <span>·</span>
     <span><strong>${openFiles}</strong> readable papers &amp; texts</span>
+    ${dispatchesCount ? `<span>·</span><span><strong>${dispatchesCount}</strong> published dispatches (2023–2026)</span>` : ""}
     <span>·</span>
     <span><strong>${streamsCount}</strong> research streams</span>
     <span>·</span>
@@ -776,6 +782,159 @@ function renderArchive() {
         openReader(entry, entry.publicFiles[idx], idx);
       }
     });
+  });
+}
+
+function setArchiveTab(tabName) {
+  state.archiveTab = tabName === "dispatches" ? "dispatches" : "suites";
+  const suitesPanel = el("archiveSuitesPanel");
+  const dispPanel = el("archiveDispatchesPanel");
+  if (suitesPanel) suitesPanel.hidden = state.archiveTab !== "suites";
+  if (dispPanel) dispPanel.hidden = state.archiveTab !== "dispatches";
+
+  document.querySelectorAll("[data-archive-tab]").forEach((btn) => {
+    const active = btn.dataset.archiveTab === state.archiveTab;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-selected", active ? "true" : "false");
+  });
+
+  if (state.archiveTab === "dispatches") {
+    renderDispatchesArchive();
+  } else {
+    renderFilters();
+    renderArchive();
+  }
+}
+
+function formatDispatchDate(iso) {
+  if (!iso) return "";
+  const [y, m, d] = iso.split("-");
+  const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const mon = months[Number(m) - 1] || m;
+  return `${mon} ${Number(d)}, ${y}`;
+}
+
+function renderDispatchesArchive() {
+  const container = el("dispatchesContainer");
+  const yearPills = el("dispatchYearPills");
+  const themeSelect = el("dispatchThemeSelect");
+  const countEl = el("dispatchResultsCount");
+  const resetBtn = el("resetDispatchFiltersBtn");
+  if (!container) return;
+
+  const all = state.data.dispatches || [];
+  const visibleMap = new Map(getVisibleEntries().map((e) => [e.id, e]));
+
+  // Populate themes once
+  if (themeSelect && themeSelect.options.length <= 1) {
+    const themes = Array.from(new Set(all.map((d) => d.theme).filter(Boolean))).sort();
+    themes.forEach((t) => {
+      const opt = document.createElement("option");
+      opt.value = t;
+      opt.textContent = t;
+      themeSelect.appendChild(opt);
+    });
+  }
+  if (themeSelect) themeSelect.value = state.dispatchTheme;
+
+  // Render year pills
+  if (yearPills) {
+    const years = Array.from(new Set(all.map((d) => d.year).filter(Boolean))).sort().reverse();
+    yearPills.innerHTML = [
+      `<button type="button" class="mode-pill ${state.dispatchYear === "all" ? "is-active" : ""}" data-dispatch-year="all">All Years (${all.length})</button>`,
+      ...years.map((yr) => {
+        const n = all.filter((d) => d.year === yr).length;
+        return `<button type="button" class="mode-pill ${state.dispatchYear === yr ? "is-active" : ""}" data-dispatch-year="${yr}">${yr} (${n})</button>`;
+      })
+    ].join("");
+    yearPills.querySelectorAll("[data-dispatch-year]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.dispatchYear = btn.dataset.dispatchYear;
+        renderDispatchesArchive();
+      });
+    });
+  }
+
+  const q = state.dispatchSearch.trim().toLowerCase();
+  const filtered = all.filter((d) => {
+    if (state.dispatchYear !== "all" && d.year !== state.dispatchYear) return false;
+    if (state.dispatchTheme !== "all" && d.theme !== state.dispatchTheme) return false;
+    if (!q) return true;
+    const relTitles = (d.relatedEntries || [])
+      .map((id) => visibleMap.get(id)?.title || id)
+      .join(" ");
+    const hay = `${d.title} ${d.subtitle || ""} ${d.theme || ""} ${d.date} ${relTitles}`.toLowerCase();
+    return q.split(/\s+/).every((t) => hay.includes(t));
+  });
+
+  const hasFilters = q !== "" || state.dispatchYear !== "all" || state.dispatchTheme !== "all";
+  if (resetBtn) resetBtn.hidden = !hasFilters;
+  if (countEl) {
+    countEl.textContent =
+      filtered.length === all.length
+        ? `${all.length} published essays on Medium`
+        : `Showing ${filtered.length} of ${all.length} dispatches`;
+  }
+
+  if (!filtered.length) {
+    container.innerHTML = `<div class="empty-state"><h3>No matching dispatches</h3><p>Try broadening your search or clearing a year/theme filter.</p></div>`;
+    return;
+  }
+
+  const byYear = new Map();
+  filtered.forEach((d) => {
+    const list = byYear.get(d.year) || [];
+    list.push(d);
+    byYear.set(d.year, list);
+  });
+  const yearsSorted = Array.from(byYear.keys()).sort().reverse();
+
+  container.innerHTML = yearsSorted
+    .map((yr) => {
+      const items = byYear.get(yr);
+      return `
+        <section class="dispatch-year-group">
+          <div class="dispatch-year-head">
+            <h2 class="dispatch-year-title">${escapeHtml(yr)}</h2>
+            <span class="dispatch-year-count">${items.length} ${items.length === 1 ? "essay" : "essays"}</span>
+          </div>
+          <div class="dispatch-rows">
+            ${items
+              .map((d) => {
+                const relBadges = (d.relatedEntries || [])
+                  .map((id) => visibleMap.get(id))
+                  .filter(Boolean)
+                  .map(
+                    (e) =>
+                      `<button type="button" class="dispatch-suite-pill" data-dispatch-suite="${escapeHtml(e.id)}" title="Open ${escapeHtml(e.title)} digest">${escapeHtml(e.id)} · ${escapeHtml(e.title.split("(")[0].trim())}</button>`
+                  )
+                  .join("");
+                return `
+                  <article class="dispatch-row">
+                    <span class="dispatch-date">${escapeHtml(formatDispatchDate(d.date))}</span>
+                    <div>
+                      <a class="dispatch-title" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(d.title)}</a>
+                      ${d.subtitle ? `<p class="dispatch-sub">${escapeHtml(d.subtitle)}</p>` : ""}
+                      <div class="dispatch-meta-row">
+                        <span class="dispatch-theme-tag">${escapeHtml(d.theme)}</span>
+                        ${relBadges}
+                      </div>
+                    </div>
+                    <div>
+                      <a class="btn btn-outline btn-sm" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">Read &#8599;</a>
+                    </div>
+                  </article>
+                `;
+              })
+              .join("")}
+          </div>
+        </section>
+      `;
+    })
+    .join("");
+
+  container.querySelectorAll("[data-dispatch-suite]").forEach((btn) => {
+    btn.addEventListener("click", () => openDigest(btn.dataset.dispatchSuite));
   });
 }
 
@@ -1267,13 +1426,20 @@ function renderOverlaySearchResults(query) {
         return q.split(/\s+/).every((t) => hay.includes(t));
       });
 
-  if (!matches.length) {
-    out.innerHTML = `<p style="padding:18px 4px; color:var(--ink-soft);">No entries match “${escapeHtml(query)}”.</p>`;
+  const dispMatches = !q
+    ? []
+    : (state.data.dispatches || []).filter((d) => {
+        const hay = `${d.title} ${d.subtitle || ""} ${d.theme || ""} ${d.year}`.toLowerCase();
+        return q.split(/\s+/).every((t) => hay.includes(t));
+      });
+
+  if (!matches.length && !dispMatches.length) {
+    out.innerHTML = `<p style="padding:18px 4px; color:var(--ink-soft);">No entries or dispatches match “${escapeHtml(query)}”.</p>`;
     return;
   }
 
-  out.innerHTML = matches
-    .slice(0, 14)
+  const suiteHtml = matches
+    .slice(0, 10)
     .map(
       (e) => `
       <button type="button" class="search-hit-row" data-search-open="${escapeHtml(e.id)}">
@@ -1286,6 +1452,28 @@ function renderOverlaySearchResults(query) {
     `
     )
     .join("");
+
+  const dispHtml = dispMatches.length
+    ? `
+      <div class="kicker-vermilion" style="padding:14px 4px 6px;">PUBLISHED DISPATCHES · MEDIUM (${dispMatches.length})</div>
+      ${dispMatches
+        .slice(0, 8)
+        .map(
+          (d) => `
+        <a class="search-hit-row" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="search-hit-title" style="font-size:19px;">${escapeHtml(d.title)}</div>
+            <div class="search-hit-sub">${escapeHtml(d.subtitle || d.theme)}</div>
+          </div>
+          <span class="id-tag">${escapeHtml(d.year)} · Medium &#8599;</span>
+        </a>
+      `
+        )
+        .join("")}
+    `
+    : "";
+
+  out.innerHTML = suiteHtml + dispHtml;
 
   out.querySelectorAll("[data-search-open]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -1457,6 +1645,34 @@ function openDigest(entryId) {
     `
       : "";
 
+  const relatedDispatches = (state.data.dispatches || []).filter((d) =>
+    (d.relatedEntries || []).includes(entry.id)
+  );
+  const dispatchesHtml = relatedDispatches.length
+    ? `
+      <div class="digest-section">
+        <h3>Published Dispatches &amp; Lineage on Medium (${relatedDispatches.length})</h3>
+        <div class="open-files-list">
+          ${relatedDispatches
+            .map(
+              (d) => `
+            <div class="open-file-card">
+              <div class="open-file-info">
+                <span class="open-file-title">${escapeHtml(d.title)}</span>
+                <span class="open-file-meta">${escapeHtml(formatDispatchDate(d.date))} · ${escapeHtml(d.theme)}</span>
+              </div>
+              <div class="open-file-actions">
+                <a class="btn btn-outline btn-sm" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">Read &#8599;</a>
+              </div>
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      </div>
+    `
+    : "";
+
   el("digestBody").innerHTML = `
     ${
       entry.coverPlate
@@ -1546,6 +1762,7 @@ function openDigest(entryId) {
         : ""
     }
 
+    ${dispatchesHtml}
     ${vettedMediaHtml}
     ${localVettingHtml}
 
@@ -2037,7 +2254,7 @@ function switchView(viewName) {
   });
 
   if (resolved === "explore") renderExplore();
-  else if (resolved === "archive") { renderFilters(); renderArchive(); }
+  else if (resolved === "archive") { setArchiveTab(state.archiveTab); }
   else if (resolved === "atlas") renderConnectionMap();
   else if (resolved === "paths") renderReadingPaths();
   else if (resolved === "about") renderEthos();
@@ -2154,6 +2371,32 @@ function bindGlobalEvents() {
 
   el("surpriseQuestionsBtn").addEventListener("click", shuffleQuestions);
   el("browseAllArchiveBtn").addEventListener("click", () => switchView("archive"));
+
+  document.querySelectorAll("[data-archive-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => setArchiveTab(btn.dataset.archiveTab));
+  });
+
+  if (el("dispatchSearchInput")) {
+    el("dispatchSearchInput").addEventListener("input", (e) => {
+      state.dispatchSearch = e.target.value;
+      renderDispatchesArchive();
+    });
+  }
+  if (el("dispatchThemeSelect")) {
+    el("dispatchThemeSelect").addEventListener("change", (e) => {
+      state.dispatchTheme = e.target.value;
+      renderDispatchesArchive();
+    });
+  }
+  if (el("resetDispatchFiltersBtn")) {
+    el("resetDispatchFiltersBtn").addEventListener("click", () => {
+      state.dispatchSearch = "";
+      state.dispatchYear = "all";
+      state.dispatchTheme = "all";
+      if (el("dispatchSearchInput")) el("dispatchSearchInput").value = "";
+      renderDispatchesArchive();
+    });
+  }
 
   el("searchInput").addEventListener("input", (e) => {
     state.search = e.target.value;
@@ -2287,6 +2530,9 @@ function handleInitialHash() {
     }
   } else if (hash.startsWith("#entry/")) {
     openDigest(hash.replace("#entry/", ""));
+  } else if (hash === "#dispatches") {
+    state.archiveTab = "dispatches";
+    switchView("archive");
   } else if (hash === "#archive" || hash === "#layout") {
     switchView("archive");
   } else if (hash === "#atlas" || hash === "#map") {

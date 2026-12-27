@@ -112,65 +112,108 @@
         <div class="commons-colophon-strip" id="heroStats" aria-label="Commons overview"></div>
       </section>
 
-      <!-- VIEW 2: ARCHIVE (COMPLETE RESEARCH LAYOUT & ASSOCIATED PAPERS) -->
+      <!-- VIEW 2: ARCHIVE (COMPLETE RESEARCH LAYOUT & DISPATCHES) -->
       <section class="view" id="view-archive" aria-labelledby="archive-heading" hidden>
         <div class="folio-page-head">
           <div>
             <div class="kicker-vermilion">COMPLETE RESEARCH LAYOUT &amp; INDEX</div>
             <h1 id="archive-heading" class="page-serif-title">The Open Archive</h1>
-            <p class="page-serif-lead">Every active research program and associated paper grouped by stream—open for direct reading, download, and dialogue without paywalls.</p>
+            <p class="page-serif-lead">Every active research program, associated paper, and published Medium dispatch (2023–2026)—open for direct reading, download, and dialogue without paywalls.</p>
+          </div>
+          <div class="archive-subtabs" id="archiveSubtabs" role="tablist" aria-label="Archive sections">
+            <button type="button" class="archive-subtab is-active" data-archive-tab="suites" role="tab" aria-selected="true" id="tabSuitesBtn">Research Suites &amp; Papers</button>
+            <button type="button" class="archive-subtab" data-archive-tab="dispatches" role="tab" aria-selected="false" id="tabDispatchesBtn">Dispatches · Medium (2023–2026)</button>
           </div>
         </div>
 
-        <div class="archive-controls-bar">
-          <div class="archive-search-wrap">
-            <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="11" cy="11" r="7"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input
-              type="search"
-              id="searchInput"
-              class="archive-search-input"
-              placeholder="Filter streams, works, papers, questions, or concepts…"
-              autocomplete="off"
-              aria-label="Filter the archive"
-            />
+        <div id="archiveSuitesPanel">
+          <div class="archive-controls-bar">
+            <div class="archive-search-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                class="archive-search-input"
+                placeholder="Filter streams, works, papers, questions, or concepts…"
+                autocomplete="off"
+                aria-label="Filter the archive"
+              />
+            </div>
+
+            <div class="archive-filter-selects">
+              <label class="sr-only" for="disciplineSelect">Discipline</label>
+              <select id="disciplineSelect" class="filter-select">
+                <option value="all">All disciplines</option>
+              </select>
+
+              <label class="sr-only" for="stageSelect">Stage</label>
+              <select id="stageSelect" class="filter-select">
+                <option value="all">All stages</option>
+              </select>
+
+              <label class="sr-only" for="formatSelect">Format</label>
+              <select id="formatSelect" class="filter-select">
+                <option value="all">All formats</option>
+              </select>
+            </div>
           </div>
 
-          <div class="archive-filter-selects">
-            <label class="sr-only" for="disciplineSelect">Discipline</label>
-            <select id="disciplineSelect" class="filter-select">
-              <option value="all">All disciplines</option>
-            </select>
+          <div class="archive-mode-bar">
+            <div class="mode-pills" id="modeFilterPills" role="group" aria-label="Filter by mode of inquiry"></div>
+            <div class="results-meta">
+              <span id="resultsCount" class="results-count">Loading…</span>
+              <button id="resetFiltersBtn" class="btn-link" type="button" hidden>Reset filters</button>
+            </div>
+          </div>
 
-            <label class="sr-only" for="stageSelect">Stage</label>
-            <select id="stageSelect" class="filter-select">
-              <option value="all">All stages</option>
-            </select>
+          <div class="stream-jump-bar" id="streamJumpBar" role="navigation" aria-label="Jump to research stream"></div>
+          <div class="research-streams-list" id="researchStreamsContainer" aria-live="polite"></div>
 
-            <label class="sr-only" for="formatSelect">Format</label>
-            <select id="formatSelect" class="filter-select">
-              <option value="all">All formats</option>
-            </select>
+          <div class="empty-state" id="emptyState" hidden>
+            <h3>No matching research suites or papers</h3>
+            <p>Try broadening your search terms or clearing one of the active filters.</p>
+            <button class="btn btn-outline" id="emptyResetBtn" type="button">Show all entries</button>
           </div>
         </div>
 
-        <div class="archive-mode-bar">
-          <div class="mode-pills" id="modeFilterPills" role="group" aria-label="Filter by mode of inquiry"></div>
-          <div class="results-meta">
-            <span id="resultsCount" class="results-count">Loading…</span>
-            <button id="resetFiltersBtn" class="btn-link" type="button" hidden>Reset filters</button>
+        <div id="archiveDispatchesPanel" hidden>
+          <div class="archive-controls-bar">
+            <div class="archive-search-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="dispatchSearchInput"
+                class="archive-search-input"
+                placeholder="Search 80 published Medium essays by title, topic, or theme…"
+                autocomplete="off"
+                aria-label="Search Medium dispatches"
+              />
+            </div>
+
+            <div class="archive-filter-selects">
+              <label class="sr-only" for="dispatchThemeSelect">Theme</label>
+              <select id="dispatchThemeSelect" class="filter-select">
+                <option value="all">All themes</option>
+              </select>
+              <a class="btn btn-outline btn-sm" href="https://medium.com/@chaplainhogan" target="_blank" rel="noopener noreferrer">Medium Profile &#8599;</a>
+            </div>
           </div>
-        </div>
 
-        <div class="stream-jump-bar" id="streamJumpBar" role="navigation" aria-label="Jump to research stream"></div>
-        <div class="research-streams-list" id="researchStreamsContainer" aria-live="polite"></div>
+          <div class="archive-mode-bar">
+            <div class="mode-pills" id="dispatchYearPills" role="group" aria-label="Filter dispatches by year"></div>
+            <div class="results-meta">
+              <span id="dispatchResultsCount" class="results-count"></span>
+              <button id="resetDispatchFiltersBtn" class="btn-link" type="button" hidden>Reset filters</button>
+            </div>
+          </div>
 
-        <div class="empty-state" id="emptyState" hidden>
-          <h3>No matching research suites or papers</h3>
-          <p>Try broadening your search terms or clearing one of the active filters.</p>
-          <button class="btn btn-outline" id="emptyResetBtn" type="button">Show all entries</button>
+          <div class="dispatches-timeline" id="dispatchesContainer" aria-live="polite"></div>
         </div>
       </section>
 

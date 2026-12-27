@@ -6,7 +6,7 @@
     "steward": "Dr. Thomas James Hogan",
     "openAccessTagline": "Open-access essays, guides, programs, books, and research papers — shared directly in the open, free of paywalls.",
     "northStarQuestion": "How can the latent potential within human, cultural, philosophical, technological, and organizational systems be discovered, grounded, and responsibly actualized?",
-    "updated": "2026-12-26"
+    "updated": "2026-12-27"
   },
   "ethos": {
     "headline": "Intelligence belongs in the open, not behind paywalls.",
@@ -1835,6 +1835,1049 @@
       "to": "OG-017",
       "type": "interdisciplinary",
       "note": "Enduring Control's Origin Test and post-authority persistence analysis inform MFL-G1's critique of opaque source-file lock-in when builders depart."
+    }
+  ],
+  "dispatches": [
+    {
+      "id": "MED-001",
+      "title": "What Must Survive the Move?",
+      "subtitle": "The Ethical Machine · Foundations of Machine-First Languaging · Paper 2 of 2",
+      "date": "2026-12-19",
+      "year": "2026",
+      "theme": "Machine Ethics & MFL",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/what-must-survive-the-move-68d4111f9f5b",
+      "relatedEntries": [
+        "OG-023"
+      ]
+    },
+    {
+      "id": "MED-002",
+      "title": "What a Program Needs to Remember",
+      "subtitle": "The Ethical Machine · Foundations of Machine-First Languaging · Paper 1 of 2",
+      "date": "2026-12-19",
+      "year": "2026",
+      "theme": "Machine Ethics & MFL",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/what-a-program-needs-to-remember-e5f06d37adf6",
+      "relatedEntries": [
+        "OG-023"
+      ]
+    },
+    {
+      "id": "MED-003",
+      "title": "Everyone Is Worried About Quantum Computers Breaking Bitcoin. What About Your Bank?",
+      "subtitle": "Why we are asking the wrong question about quantum computing and financial infrastructure.",
+      "date": "2026-12-11",
+      "year": "2026",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/everyone-is-worried-about-quantum-computers-breaking-bitcoin-what-about-your-bank-8f2af488b19d",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-004",
+      "title": "Beyond Artificial Intelligence",
+      "subtitle": "Why the future of intelligence looks less like a smarter machine and more like a healthier ecology.",
+      "date": "2026-12-10",
+      "year": "2026",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/beyond-artificial-intelligence-7c3e890e77a5",
+      "relatedEntries": [
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-005",
+      "title": "The Next Great Race Isn't the Smartest AI. It's the Wisest AI Ecosystem.",
+      "subtitle": "An open letter to the builders of artificial intelligence.",
+      "date": "2026-07-26",
+      "year": "2026",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-next-great-race-isnt-the-smartest-ai-it-s-the-wisest-ai-ecosystem-3c980f7cb9a7",
+      "relatedEntries": [
+        "OG-009",
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-006",
+      "title": "Web 5.α and the Transition from Browsing Information to Delegating Outcomes",
+      "subtitle": "Architectural shift from web browsing to continuity-anchored agentic delegation.",
+      "date": "2026-07-18",
+      "year": "2026",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/web-5-%CE%B1-and-the-transition-from-browsing-information-to-delegating-outcomes-07f51448217e",
+      "relatedEntries": [
+        "OG-021",
+        "OG-023"
+      ]
+    },
+    {
+      "id": "MED-007",
+      "title": "The Volatility You Can't Hedge: Why DeFi Founders Need Stoicism More Than Alpha",
+      "subtitle": "Emotional resilience, conviction, and leadership composure under relentless market turbulence.",
+      "date": "2026-01-19",
+      "year": "2026",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-volatility-you-cant-hedge-why-defi-founders-need-stoicism-more-than-alpha-7e01f6d44f9a",
+      "relatedEntries": [
+        "OG-019"
+      ]
+    },
+    {
+      "id": "MED-008",
+      "title": "Who Controls the Compute?",
+      "subtitle": "Computational sovereignty and material governance in the AI age.",
+      "date": "2025-11-24",
+      "year": "2025",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/who-controls-the-compute-06c7361de32d",
+      "relatedEntries": [
+        "OG-016",
+        "OG-022"
+      ]
+    },
+    {
+      "id": "MED-009",
+      "title": "The Three Pillars of Trustworthy AI Systems",
+      "subtitle": "When raw capability isn't enough: Insight, Integrity, and Intention.",
+      "date": "2025-11-23",
+      "year": "2025",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-three-pillars-of-trustworthy-ai-systems-31f246ae4776",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-010",
+      "title": "Why AI Ethics Keeps Failing (And What Actually Works)",
+      "subtitle": "Why compliance theater collapses without covenantal telos and structural governance.",
+      "date": "2025-11-23",
+      "year": "2025",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/why-ai-ethics-keeps-failing-and-what-actually-works-c38ba5af0f8e",
+      "relatedEntries": [
+        "OG-016",
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-011",
+      "title": "Programmed Artificial Superintelligence",
+      "subtitle": "How unexpected intersections between unrelated domains reshape AI discovery.",
+      "date": "2025-07-02",
+      "year": "2025",
+      "theme": "Simil-Rarities & Emergence",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/programmed-artificial-superintelligence-921630802c40",
+      "relatedEntries": [
+        "OG-007"
+      ]
+    },
+    {
+      "id": "MED-012",
+      "title": "Simil-Rarities as Programmable Emergence",
+      "subtitle": "From conceptual planes to code-based cross-domain innovation.",
+      "date": "2025-05-03",
+      "year": "2025",
+      "theme": "Simil-Rarities & Emergence",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/simil-rarities-as-programmable-emergence-a8db28eae438",
+      "relatedEntries": [
+        "OG-007"
+      ]
+    },
+    {
+      "id": "MED-013",
+      "title": "The Academic Shift: How AI is Reshaping Discovery, Validation, and the Future of Knowledge",
+      "subtitle": "Emergent intelligence, opaque reasoning, and how recursive thought challenges traditional academia.",
+      "date": "2025-04-27",
+      "year": "2025",
+      "theme": "Simil-Rarities & Emergence",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-academic-shift-how-ai-is-reshaping-discovery-validation-and-the-future-of-knowledge-2521d79baa44",
+      "relatedEntries": [
+        "OG-007",
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-014",
+      "title": "Echoes of Complexity: What Simil-Rarities Reveal Across All Systems",
+      "subtitle": "Tracing structural resonance across biological, technical, and conceptual systems.",
+      "date": "2025-04-25",
+      "year": "2025",
+      "theme": "Simil-Rarities & Emergence",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/echoes-of-complexity-what-simil-rarities-reveal-across-all-systems-9050ae2885e1",
+      "relatedEntries": [
+        "OG-007"
+      ]
+    },
+    {
+      "id": "MED-015",
+      "title": "The OpenAI User/Creator Dilemma: Why Custom GPTs Stalled (And What Needs to Happen Next)",
+      "subtitle": "Platform incentives, creator sustainability, and agent ecosystem lessons.",
+      "date": "2025-04-23",
+      "year": "2025",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-openai-user-creator-dilemma-why-custom-gpts-stalled-and-what-needs-to-happen-next-0c32d9f9cfcb",
+      "relatedEntries": [
+        "OG-021"
+      ]
+    },
+    {
+      "id": "MED-016",
+      "title": "Theoretical Implications of Simil-Rarities: Bridging AI, Ethics, and Emergent Systems",
+      "subtitle": "Examining epistemic rigor and ethical guardrails for cross-domain synthesis.",
+      "date": "2025-04-20",
+      "year": "2025",
+      "theme": "Simil-Rarities & Emergence",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/theoretical-implications-of-simil-rarities-bridging-ai-ethics-and-emergent-systems-f5e90cdfe29e",
+      "relatedEntries": [
+        "OG-007"
+      ]
+    },
+    {
+      "id": "MED-017",
+      "title": "The Hidden Logic of Simil-Rarities: Unveiling the Layers of AI's Black Box",
+      "subtitle": "How distant structural associations surface inside neural representations.",
+      "date": "2025-04-20",
+      "year": "2025",
+      "theme": "Simil-Rarities & Emergence",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-hidden-logic-of-simil-rarities-unveiling-the-layers-of-ais-black-box-eb8eb45786ba",
+      "relatedEntries": [
+        "OG-007"
+      ]
+    },
+    {
+      "id": "MED-018",
+      "title": "Discovering Simil-Rarities: From Teaching Data Science to Navigating AI's Uncharted Territories",
+      "subtitle": "Origin narrative of the Simil-Rarities framework.",
+      "date": "2025-04-20",
+      "year": "2025",
+      "theme": "Simil-Rarities & Emergence",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/discovering-simil-rarities-from-teaching-data-science-to-navigating-ais-uncharted-territories-331a191d2feb",
+      "relatedEntries": [
+        "OG-007"
+      ]
+    },
+    {
+      "id": "MED-019",
+      "title": "The Dawn of Limitless AI: A Glimpse into the Future",
+      "subtitle": "Reflections on accelerating computational capability and human stewardship.",
+      "date": "2025-02-02",
+      "year": "2025",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-dawn-of-limitless-ai-a-glimpse-into-the-future-a109dd1bdc7f",
+      "relatedEntries": [
+        "OG-009",
+        "OG-011"
+      ]
+    },
+    {
+      "id": "MED-020",
+      "title": "Strategic Leadership for Solopreneurs: Why Flying Solo Still Requires a Plan",
+      "subtitle": "Applying strategic planning discipline to independent builders and founders.",
+      "date": "2025-01-29",
+      "year": "2025",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/strategic-leadership-for-solopreneurs-why-flying-solo-still-requires-a-plan-c648a20b9b41",
+      "relatedEntries": [
+        "OG-001",
+        "OG-019"
+      ]
+    },
+    {
+      "id": "MED-021",
+      "title": "Burnout in the Age of AI",
+      "subtitle": "Your productivity wingman or just another source of human exhaustion?",
+      "date": "2025-01-27",
+      "year": "2025",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/burnout-in-the-age-of-ai-1daf0edfad05",
+      "relatedEntries": [
+        "OG-011",
+        "OG-003"
+      ]
+    },
+    {
+      "id": "MED-022",
+      "title": "LLMs: They're Not Wizards, Just Really Smart Robots",
+      "subtitle": "Demystifying probabilistic language models and grounding human judgment.",
+      "date": "2025-01-26",
+      "year": "2025",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/llms-theyre-not-wizards-just-really-smart-robots-9cea759d3946",
+      "relatedEntries": [
+        "OG-009",
+        "OG-011"
+      ]
+    },
+    {
+      "id": "MED-023",
+      "title": "AI Translators: Key to Unlocking the Next Wave of AI Integration",
+      "subtitle": "Why bridging domain wisdom and machine systems matters more than raw prompting.",
+      "date": "2024-10-15",
+      "year": "2024",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/ai-translators-key-to-unlocking-the-next-wave-of-ai-integration-470424bb8f3a",
+      "relatedEntries": [
+        "OG-009",
+        "OG-003"
+      ]
+    },
+    {
+      "id": "MED-024",
+      "title": "Prompt Engineering is Not AI Translation: The Rise of True AI Translators",
+      "subtitle": "Distinguishing tactical syntax tricks from genuine human-to-system semantic translation.",
+      "date": "2024-10-15",
+      "year": "2024",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/prompt-engineering-is-not-ai-translation-the-rise-of-true-ai-translators-6b902d4d67ae",
+      "relatedEntries": [
+        "OG-009",
+        "OG-023"
+      ]
+    },
+    {
+      "id": "MED-025",
+      "title": "Modern AI: Advanced Automation, Not True Intelligence",
+      "subtitle": "Separating automated pattern synthesis from living operational and moral intelligence.",
+      "date": "2024-10-14",
+      "year": "2024",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/modern-ai-advanced-automation-not-true-intelligence-5aec7a84c4f8",
+      "relatedEntries": [
+        "OG-009",
+        "OG-011"
+      ]
+    },
+    {
+      "id": "MED-026",
+      "title": "The Next Smartphone/APU Revolution: Your Future All-in-One Devices",
+      "subtitle": "Edge compute convergence and the coming shift in personal local inference.",
+      "date": "2024-09-22",
+      "year": "2024",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-next-smartphone-apu-revolution-your-future-all-in-one-devices-3c648a4893ec",
+      "relatedEntries": [
+        "OG-022"
+      ]
+    },
+    {
+      "id": "MED-027",
+      "title": "Unleashing AI's Greater Potential: The Breakthrough of Conceptual Minimalist Language (CMiL)",
+      "subtitle": "Early 2024 precursor exploring compact semantic languages designed for machine reasoning.",
+      "date": "2024-08-23",
+      "year": "2024",
+      "theme": "Machine Ethics & MFL",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/unleashing-ais-greater-potential-the-breakthrough-of-conceptual-minimalist-language-cmil-72eeb8f22376",
+      "relatedEntries": [
+        "OG-023"
+      ]
+    },
+    {
+      "id": "MED-028",
+      "title": "What Are the Architectures and Unique Ideas Driving the Edge of AI?",
+      "subtitle": "Surveying emerging model architectures beyond standard transformer scaling.",
+      "date": "2024-08-23",
+      "year": "2024",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/what-are-the-architectures-and-unique-ideas-driving-the-edge-of-ai-d11a6335d551",
+      "relatedEntries": [
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-029",
+      "title": "Adventures in WebApp Culture, SaaS Development, and AI Shenanigans",
+      "subtitle": "Field notes from building software products alongside generative AI tools.",
+      "date": "2024-08-23",
+      "year": "2024",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/adventures-in-webapp-culture-saas-development-and-ai-shenanigans-9e1ab9ea4f0b",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-030",
+      "title": "Transformative AI: Advancements in Data Analysis and Human Development",
+      "subtitle": "Connecting data science capability with measurable human capability growth.",
+      "date": "2024-06-11",
+      "year": "2024",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/transformative-ai-advancements-in-data-analysis-and-human-development-f60315e25a54",
+      "relatedEntries": [
+        "OG-003"
+      ]
+    },
+    {
+      "id": "MED-031",
+      "title": "Dynamic Markets for Seismic Shifts: Embracing Flexible Capitalism for a Modern Economy",
+      "subtitle": "Adapting economic institutions for rapid technological dislocation.",
+      "date": "2024-05-23",
+      "year": "2024",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/dynamic-markets-for-siezmic-shifts-575c4aa9975b",
+      "relatedEntries": [
+        "OG-022"
+      ]
+    },
+    {
+      "id": "MED-032",
+      "title": "Empowering the Next Generation of AI Translators: Shaping the Future of Intelligent Systems",
+      "subtitle": "Founding essay on the emerging discipline of human-AI domain translators.",
+      "date": "2024-04-12",
+      "year": "2024",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/empowering-the-next-generation-of-ai-translators-shaping-the-future-of-intelligent-systems-2b670a11c87f",
+      "relatedEntries": [
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-033",
+      "title": "Unleashing Creativity Within Bounds: Balancing Innovation and Safety in AI's Next Leap",
+      "subtitle": "Why bounded constraints enable rather than stifle durable creative systems.",
+      "date": "2024-03-19",
+      "year": "2024",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/unleashing-creativity-within-bounds-balancing-innovation-and-safety-in-ais-next-leap-46649179f64d",
+      "relatedEntries": [
+        "OG-008",
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-034",
+      "title": "A Glimpse into the Future: Pioneering AI Integration in Operating Systems",
+      "subtitle": "Reimagining the operating system layer around semantic tasks rather than static apps.",
+      "date": "2024-03-03",
+      "year": "2024",
+      "theme": "Machine Ethics & MFL",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/a-glimpse-into-the-future-pioneering-ai-integration-in-operating-systems-9982d6b997ea",
+      "relatedEntries": [
+        "OG-023"
+      ]
+    },
+    {
+      "id": "MED-035",
+      "title": "Navigating the Unknown: Handling Missing Data Ethically in AI",
+      "subtitle": "Epistemic honesty and responsible modeling when real-world data is incomplete.",
+      "date": "2024-02-29",
+      "year": "2024",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/navigating-the-unknown-handling-missing-data-ethically-in-ai-1fe90392a0a9",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-036",
+      "title": "A Philosophy of Ethical Data Integration in ML/AI",
+      "subtitle": "Grounding machine-learning data pipelines in dignity, provenance, and accountability.",
+      "date": "2024-02-29",
+      "year": "2024",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/a-philosophy-of-ethical-data-integration-in-ml-ai-73623db17c1a",
+      "relatedEntries": [
+        "OG-016",
+        "OG-022"
+      ]
+    },
+    {
+      "id": "MED-037",
+      "title": "Artistry, Creativity, and AI's Democratizing Influence",
+      "subtitle": "\"...but is it ART?\" — examining creative agency and access in the generative era.",
+      "date": "2024-02-18",
+      "year": "2024",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/artistry-creativity-and-ais-democratizing-influence-b7e81e1858cd",
+      "relatedEntries": [
+        "OG-011"
+      ]
+    },
+    {
+      "id": "MED-038",
+      "title": "Breaking Open the Semiconductor Bottleneck: Ethical Hardware Solutions for an Interconnected World",
+      "subtitle": "Hardware sovereignty, supply concentration, and equitable compute access.",
+      "date": "2024-02-14",
+      "year": "2024",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/breaking-open-the-semiconductor-bottleneck-ethical-hardware-solutions-for-an-interconnected-world-7e9eae3a6b8b",
+      "relatedEntries": [
+        "OG-016",
+        "OG-022"
+      ]
+    },
+    {
+      "id": "MED-039",
+      "title": "AI as a Catalyst for Semiconductor Innovation (Part 3 of 3)",
+      "subtitle": "How computational design accelerates next-generation silicon architecture.",
+      "date": "2024-02-05",
+      "year": "2024",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/ai-as-a-catalyst-for-semiconductor-innovation-f9e5d71d5726",
+      "relatedEntries": [
+        "OG-022"
+      ]
+    },
+    {
+      "id": "MED-040",
+      "title": "Imagining Alternative Paths: The Next Frontier in Semiconductors (Part 2 of 3)",
+      "subtitle": "Exploring post-scaling hardware paradigms and energy efficiency.",
+      "date": "2024-02-05",
+      "year": "2024",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/imagining-alternative-paths-the-next-frontier-in-semiconductors-b7d2aa0db628",
+      "relatedEntries": [
+        "OG-022"
+      ]
+    },
+    {
+      "id": "MED-041",
+      "title": "The Evolution and Impact of Semiconductor Technology (Part 1 of 3)",
+      "subtitle": "Historical foundations of modern compute infrastructure.",
+      "date": "2024-02-05",
+      "year": "2024",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-evolution-and-impact-of-semiconductor-technology-6c51555daee2",
+      "relatedEntries": [
+        "OG-022"
+      ]
+    },
+    {
+      "id": "MED-042",
+      "title": "Writing for Digital Ecosystem Workflow",
+      "subtitle": "Practical craft notes on building connected writing systems.",
+      "date": "2024-01-24",
+      "year": "2024",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/writing-for-digital-ecosystem-workflow-2bb23c01bfdf",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-043",
+      "title": "Navigating the AI-Education Frontier: A Blueprint for Progress",
+      "subtitle": "Lessons from 17 years across military training, higher education, and doctoral inquiry.",
+      "date": "2024-01-22",
+      "year": "2024",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/navigating-the-ai-education-frontier-a-blueprint-for-progress-723343ec9a33",
+      "relatedEntries": [
+        "OG-003"
+      ]
+    },
+    {
+      "id": "MED-044",
+      "title": "The Outlook for an AI-Powered Fair and Freedom-Focused Crypto Future (Part 7 of 7)",
+      "subtitle": "Smart Contracts, Smarter Systems: AI & Crypto Symbiosis (published in Coinmonks).",
+      "date": "2024-01-22",
+      "year": "2024",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/coinmonks/the-outlook-for-an-ai-powered-fair-and-freedom-focused-crypto-future-how-ai-and-blockchain-are-a1a865eafdad",
+      "relatedEntries": [
+        "OG-021"
+      ]
+    },
+    {
+      "id": "MED-045",
+      "title": "Unleashing Automation: How Next-Gen LLMs Power Your Digital Success",
+      "subtitle": "Practical workflow leverage for small teams and independent creators.",
+      "date": "2023-12-31",
+      "year": "2023",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/unleashing-automation-how-next-gen-llms-power-your-digital-success-40bc68ddd97f",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-046",
+      "title": "From Theory to Practice: Real-World AI in Crypto (Part 6 of 7)",
+      "subtitle": "Smart Contracts, Smarter Systems: AI and Crypto Symbiosis.",
+      "date": "2023-12-30",
+      "year": "2023",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/from-theory-to-practice-real-world-ai-in-crypto-01ee21997763",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-047",
+      "title": "The Rise of AI Crypto: Brave New World or Ethical Maze? (Part 5 of 7)",
+      "subtitle": "Smart Contracts, Smarter Systems: governance and ethical tradeoffs.",
+      "date": "2023-12-26",
+      "year": "2023",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-rise-of-ai-crypto-brave-new-world-or-ethical-maze-82d055ca7804",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-048",
+      "title": "Navigating AI Ethics & Governance: Why Ethos Protocols Matter",
+      "subtitle": "Early articulation of ethos-anchored governance protocols prior to TCT.",
+      "date": "2023-12-23",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/navigating-ai-ethics-governance-why-ethos-protocols-matter-38c80467aaf7",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-049",
+      "title": "AI Assisted Article and Content Writing",
+      "subtitle": "Early transparency manifesto on ethical human-directed AI-assisted authorship.",
+      "date": "2023-12-22",
+      "year": "2023",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/ai-assisted-article-and-content-writing-4634dda79255",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-050",
+      "title": "Navigating the Coding Journey While Sustaining Your Lifestyle",
+      "subtitle": "Sustainable learning habits for adult learners entering software development.",
+      "date": "2023-12-22",
+      "year": "2023",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/navigating-the-coding-journey-while-sustaining-your-lifestyle-tips-and-resources-f8a81d886231",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-051",
+      "title": "AI-Driven DeFi: Building the Financial Systems of Tomorrow (Part 4 of 7)",
+      "subtitle": "Smart Contracts, Smarter Systems: AI and Crypto Symbiosis.",
+      "date": "2023-12-21",
+      "year": "2023",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/ai-driven-defi-building-the-financial-systems-of-tomorrow-0fbd7958540a",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-052",
+      "title": "Unlocking Web3's Secrets: How AI Democratizes Crypto and Interoperability Data (Part 3 of 7)",
+      "subtitle": "Smart Contracts, Smarter Systems: AI and blockchain convergence.",
+      "date": "2023-12-18",
+      "year": "2023",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/unlocking-web3s-secrets-how-ai-democratizes-crypto-metaverse-and-interoperability-data-7958c17a95e2",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-053",
+      "title": "AI-Driven Innovation Across Cryptocurrencies and Decentralized Finance (Part 2 of 7)",
+      "subtitle": "Smart Contracts, Smarter Systems series.",
+      "date": "2023-12-17",
+      "year": "2023",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/ai-driven-innovation-across-cryptocurrencies-and-decentralized-finance-be92f5994005",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-054",
+      "title": "The Convergence of Artificial Intelligence and Blockchain: A Technological Symbiosis (Part 1 of 7)",
+      "subtitle": "Opening exploration of converging intelligent and decentralized systems.",
+      "date": "2023-12-16",
+      "year": "2023",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-convergence-of-artificial-intelligence-and-blockchain-a-technological-symbiosis-b5dc9701a14a",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-055",
+      "title": "The Delicate Art of Governance: Crafting the Code for Optimal Societal Function",
+      "subtitle": "Understanding foundational governance design for sociotechnical institutions.",
+      "date": "2023-12-11",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-delicate-art-of-governance-crafting-the-code-for-optimal-societal-function-49c6ff422e06",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-056",
+      "title": "Navigating the Ethical and Governance Challenges of Rapid Technological Advances",
+      "subtitle": "Institutional velocity gaps and accountability under accelerating automation.",
+      "date": "2023-12-09",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/navigating-the-ethical-and-governance-challenges-of-rapid-technological-advances-8a51ce9f7b01",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-057",
+      "title": "Emerging Technologies Outpacing Outdated Oversight: Building Trust Through Conscientious Governance",
+      "subtitle": "Rising public demands for transparent, accountable technical oversight.",
+      "date": "2023-12-06",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/emerging-technologies-outpacing-outdated-oversight-building-trust-through-conscientious-ba03475d771f",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-058",
+      "title": "The Co-Evolution of Humans and Technology: Understanding Interdependence and Emergent Autonomy",
+      "subtitle": "How successive waves of technology reshape human constraints and agency.",
+      "date": "2023-12-06",
+      "year": "2023",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-co-evolution-of-humans-and-technology-understanding-interdependence-and-emergent-autonomy-1e0c0f8741ea",
+      "relatedEntries": [
+        "OG-009",
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-059",
+      "title": "Blueprints for a Compassionate Technocracy",
+      "subtitle": "Governing emergent technologies through conscientious systems design (TCT precursor).",
+      "date": "2023-12-05",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/blueprints-for-a-compassionate-technocracy-2b1f7f07acd8",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-060",
+      "title": "Beyond Good and Evil: Charting Society's Next Horizon Through Principled Innovation Governance",
+      "subtitle": "Poetic and philosophical argument for principled governance of frontier tech.",
+      "date": "2023-12-05",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/beyond-good-and-evil-charting-societys-next-horizon-through-principled-innovation-governance-e7bc3ccfa93c",
+      "relatedEntries": [
+        "OG-016",
+        "OG-011"
+      ]
+    },
+    {
+      "id": "MED-061",
+      "title": "Spiritual Considerations in a Growing Technocracy",
+      "subtitle": "Theological and moral reflection on human dignity in an automated age.",
+      "date": "2023-12-04",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/spiritual-considerations-in-a-growing-technocracy-0958410738da",
+      "relatedEntries": [
+        "OG-016",
+        "OG-010"
+      ]
+    },
+    {
+      "id": "MED-062",
+      "title": "The Evolving Role of AI Infrastructure",
+      "subtitle": "From isolated models to persistent, customizable computational substrates.",
+      "date": "2023-12-01",
+      "year": "2023",
+      "theme": "Machine Ethics & MFL",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-evolving-role-of-ai-infrastructure-ee3dbe0b15cb",
+      "relatedEntries": [
+        "OG-023",
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-063",
+      "title": "AI: The Next Operating System?",
+      "subtitle": "Early thesis on intelligent layers mediating software and human intent.",
+      "date": "2023-12-01",
+      "year": "2023",
+      "theme": "Machine Ethics & MFL",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/ai-the-next-operating-system-117f17678f7c",
+      "relatedEntries": [
+        "OG-023"
+      ]
+    },
+    {
+      "id": "MED-064",
+      "title": "What Are Digital Twins and Why Are They Important?",
+      "subtitle": "Bridging physical machinery and dynamic digital representations.",
+      "date": "2023-11-26",
+      "year": "2023",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/what-are-digital-twins-and-why-are-they-important-570671c09e33",
+      "relatedEntries": [
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-065",
+      "title": "Bridging the AI Divide: Policies for Ethical Assistance",
+      "subtitle": "Equitable access and policy guardrails against technological stratification.",
+      "date": "2023-11-23",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/bridging-the-ai-divide-410aa629dd0f",
+      "relatedEntries": [
+        "OG-022",
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-066",
+      "title": "The Rise of AI — Growing Pains for Academia",
+      "subtitle": "How ubiquitous generative tools challenge higher-education assessment and scholarship.",
+      "date": "2023-11-23",
+      "year": "2023",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-rise-of-ai-growing-pains-for-academia-ce1ed7db3944",
+      "relatedEntries": [
+        "OG-007"
+      ]
+    },
+    {
+      "id": "MED-067",
+      "title": "Weighing in on OpenAI's Governance Crisis and the Next 'Fallout GPT'",
+      "subtitle": "Governance concentration risks when critical AI institutions hinge on single leaders.",
+      "date": "2023-11-21",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/weighing-in-on-sam-bankman-fired-and-the-next-fallout-gpt-3c0b41fa9c65",
+      "relatedEntries": [
+        "OG-016",
+        "OG-017"
+      ]
+    },
+    {
+      "id": "MED-068",
+      "title": "The Future is Here: Let's Build AI Assistants, Not Servants",
+      "subtitle": "Framing human-AI partnership with clarity, agency, and ethical restraint.",
+      "date": "2023-11-19",
+      "year": "2023",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-future-is-here-lets-build-ai-assistants-not-servants-65c81337e872",
+      "relatedEntries": [
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-069",
+      "title": "12 Days of AI Exploration: Insights into Custom AI Assistant Development",
+      "subtitle": "Hands-on lessons from early custom assistant prototyping.",
+      "date": "2023-11-18",
+      "year": "2023",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/12-days-of-ai-exploration-insights-into-custom-ai-assistant-development-b574633ff1d7",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-070",
+      "title": "Why AI Needs to Follow in the Footsteps of Humble Servants",
+      "subtitle": "Servant-oriented design posture for autonomous systems.",
+      "date": "2023-11-16",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/why-ai-needs-to-follow-in-the-footsteps-of-humble-servants-ea1b4233d402",
+      "relatedEntries": [
+        "OG-016",
+        "OG-001"
+      ]
+    },
+    {
+      "id": "MED-071",
+      "title": "The Potential of Customizable GPTs and Swarm Intelligence",
+      "subtitle": "Early observations on specialized multi-agent coordination.",
+      "date": "2023-11-13",
+      "year": "2023",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-potential-of-customizable-gpts-and-swarm-intelligence-66b5e0160c83",
+      "relatedEntries": [
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-072",
+      "title": "The Great CBDC Delusion: A DeFi Maximalist's Perspective",
+      "subtitle": "Monetary control vs. decentralized financial sovereignty.",
+      "date": "2023-11-12",
+      "year": "2023",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-great-cbdc-delusion-a-defi-maximists-perspective-e41182c81217",
+      "relatedEntries": [
+        "OG-017",
+        "OG-021"
+      ]
+    },
+    {
+      "id": "MED-073",
+      "title": "Unlocking the Future: The Synergy of Crypto Development and Data Science",
+      "subtitle": "Analytical tooling at the intersection of on-chain systems and data science.",
+      "date": "2023-11-12",
+      "year": "2023",
+      "theme": "Sovereignty, Compute & Economics",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/unlocking-the-future-the-synergy-of-crypto-development-data-science-and-the-next-bull-run-537e0fb459d3",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-074",
+      "title": "The Rise of Cooperative Problem-Solving in AI",
+      "subtitle": "Human-machine collaboration on complex real-world problems.",
+      "date": "2023-11-11",
+      "year": "2023",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-rise-of-cooperative-problem-solving-in-ai-d11c6c67f7f0",
+      "relatedEntries": [
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-075",
+      "title": "The Evolution of a Moral Compass in Artificial Intelligence",
+      "subtitle": "First explorations of normative alignment and moral grounding in AI.",
+      "date": "2023-11-10",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-evolution-of-a-moral-compass-in-artificial-intelligence-87db3f73d765",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-076",
+      "title": "World Without End: Boundless AI",
+      "subtitle": "Exploring runaway capability scenarios and the necessity of boundaries.",
+      "date": "2023-11-09",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/world-without-end-boundless-ai-13efca93c2a6",
+      "relatedEntries": [
+        "OG-008",
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-077",
+      "title": "AI and Ethical Constraints",
+      "subtitle": "Why purposeful ethical boundaries must accompany expanding machine capability.",
+      "date": "2023-11-09",
+      "year": "2023",
+      "theme": "Technological Covenant & Governance",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/ai-and-ethical-constraints-59cd2c416887",
+      "relatedEntries": [
+        "OG-016"
+      ]
+    },
+    {
+      "id": "MED-078",
+      "title": "The Brief History of an AI Revolution",
+      "subtitle": "Key historical milestones leading to modern AI democratization.",
+      "date": "2023-11-09",
+      "year": "2023",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-brief-history-of-an-ai-revolution-key-milestones-in-ai-history-leading-up-to-the-current-e887718411ca",
+      "relatedEntries": [
+        "OG-009"
+      ]
+    },
+    {
+      "id": "MED-079",
+      "title": "The AI Launchpad: A Practical Guide to Leveling Up Your Data Skills",
+      "subtitle": "Accessible entry ramp for practitioners building data literacy.",
+      "date": "2023-11-09",
+      "year": "2023",
+      "theme": "Leadership, Craft & Academia",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-ai-launchpad-a-practical-guide-to-leveling-up-your-data-skills-for-the-next-tech-wave-in-2024-8735c900b5c5",
+      "relatedEntries": []
+    },
+    {
+      "id": "MED-080",
+      "title": "The Rise of AI Democratization",
+      "subtitle": "Opening dispatch on broadening access to computational tools beyond tech incumbents.",
+      "date": "2023-11-09",
+      "year": "2023",
+      "theme": "Intelligence Ecology & AI",
+      "platform": "Medium",
+      "url": "https://medium.com/@chaplainhogan/the-rise-of-ai-democratization-b4483b8cf423",
+      "relatedEntries": [
+        "OG-009",
+        "OG-022"
+      ]
     }
   ]
 }
