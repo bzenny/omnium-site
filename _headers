@@ -1,0 +1,9 @@
+/public-works/*
+  Accept-Ranges: bytes
+  Cache-Control: public, max-age=3600
+
+/assets/*
+  Cache-Control: public, max-age=86400
+
+/data/commons.json
+  Cache-Control: public, max-age=300

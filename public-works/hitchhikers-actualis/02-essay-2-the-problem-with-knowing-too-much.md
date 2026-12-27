@@ -2,41 +2,41 @@
 
 Nov 3, 2026 · @Thomas Hogan
 
-42, the Question of Everything, and the Unreasonable Expectation That Intelligence Should Make Us Wise
+*42, the Question of Everything, and the Unreasonable Expectation That Intelligence Should Make Us Wise*
 
-Essay 2 of The Hitchhiker’s Guide to Human Actuality
+*Essay 2 of The Hitchhiker's Guide to Human Actuality*
 
 ## I. An Answer in Search of a Question
 
-One of Douglas Adams’s more remarkable achievements was to make the ultimate answer to life, the universe, and everything into a joke that has somehow become more interesting with age.
+One of Douglas Adams's more remarkable achievements was to make the ultimate answer to life, the universe, and everything into a joke that has somehow become more interesting with age.
 
 Forty-two.
 
 Seven and a half million years of computational effort, the construction of an extraordinary machine, and generations waiting for something of supposedly unimaginable significance. And then, forty-two.
 
-The problem, naturally, wasn’t the answer. Deep Thought had performed its assigned task. The difficulty was that nobody quite understood the question.
+The problem, naturally, wasn't the answer. Deep Thought had performed its assigned task. The difficulty was that nobody quite understood the question.
 
-There is something deeply human about this arrangement. We invest enormous energy into discovering answers, constructing explanations, improving our technology, and generally becoming more capable. And when we finally achieve something remarkable, we occasionally discover that it doesn’t accomplish what we thought it would.
+There is something deeply human about this arrangement. We invest enormous energy into discovering answers, constructing explanations, improving our technology, and generally becoming more capable. And when we finally achieve something remarkable, we occasionally discover that it doesn't accomplish what we thought it would.
 
-Perhaps we’ve misunderstood the problem. Perhaps we haven’t agreed on what the problem actually is. Or perhaps we’ve simply become so fascinated by the machinery of discovery that we’ve neglected to consider what we intended to discover.
+Perhaps we've misunderstood the problem. Perhaps we haven't agreed on what the problem actually is. Or perhaps we've simply become so fascinated by the machinery of discovery that we've neglected to consider what we intended to discover.
 
-Adams doesn’t particularly trouble himself with resolving these matters. He leaves us with forty-two and the rather absurd business of constructing an even more elaborate computer.
+Adams doesn't particularly trouble himself with resolving these matters. He leaves us with forty-two and the rather absurd business of constructing an even more elaborate computer.
 
 I find that response increasingly familiar.
 
 ## II. Intelligence and Wisdom
 
-I’ve been considering whether our modern understanding of intelligence has become too closely associated with the ability to produce answers.
+I've been considering whether our modern understanding of intelligence has become too closely associated with the ability to produce answers.
 
-We measure intelligence through reasoning, knowledge, problem-solving, calculation, and increasingly through the performance of machines. All worthwhile pursuits. But I’m not convinced that greater intelligence necessarily produces greater wisdom.
+We measure intelligence through reasoning, knowledge, problem-solving, calculation, and increasingly through the performance of machines. All worthwhile pursuits. But I'm not convinced that greater intelligence necessarily produces greater wisdom.
 
 An intelligent person may know how to accomplish something without considering whether it ought to be accomplished. An intelligent institution may become remarkably efficient while losing sight of the people it was established to serve. And an intelligent machine may provide a technically accurate answer to a question that should probably have been reconsidered before anyone bothered asking it.
 
 Wisdom seems to require something additional. Judgment, certainly. Experience. Humility. An awareness of consequences. Perhaps even an appreciation for the possibility that our assumptions are incomplete.
 
-Yet I don’t think wisdom is simply a higher form of intelligence, as though enough intelligence, stacked high enough, eventually becomes wise. Wisdom is its own category of intelligence. It has both an experiential component and an internalized one. It isn’t fundamentally apart from intelligence, but it is separable from it.
+Yet I don't think wisdom is simply a higher form of intelligence, as though enough intelligence, stacked high enough, eventually becomes wise. Wisdom is its own category of intelligence. It has both an experiential component and an internalized one. It isn't fundamentally apart from intelligence, but it is separable from it.
 
-What separates it is a combination of qualities. Clarity. Predictiveness. Awareness, particularly of outside inputs that seem inconsequential, and of the way several converging lanes of input bear on the matter under consideration. And intuition.
+What separates it is a combination of qualities. **Clarity.** **Predictiveness.** **Awareness**, particularly of outside inputs that seem inconsequential, and of the way several converging lanes of input bear on the matter under consideration. And **intuition**.
 
 But these qualities alone are not enough, and here I want to state something outright. Wisdom and good are intrinsically united. Not as abstract concepts, but as something solidified: actualized, active intent. Some might even call it principle.
 
@@ -44,7 +44,7 @@ And therein lies the rub. Intelligence, or informative decision analysis, is nei
 
 So wisdom and intrinsic good are symbiotic. This essay makes no definitive statement about what that good is, or whose.
 
-This is hardly a new philosophical concern. Aristotle distinguished theoretical wisdom from practical wisdom, or phronesis, which concerns deliberation about living and acting well.
+This is hardly a new philosophical concern. Aristotle distinguished theoretical wisdom from practical wisdom, or *phronesis*, which concerns deliberation about living and acting well.
 
 But technological civilization introduces an interesting complication. We are becoming increasingly capable of separating intelligence from the human experiences through which wisdom has traditionally developed.
 
@@ -60,11 +60,11 @@ This seems worth exploring alongside contemporary artificial intelligence.
 
 We have developed systems capable of processing extraordinary quantities of information, identifying patterns, producing explanations, and helping solve problems that previously required considerable human effort. These are genuine accomplishments.
 
-But the ability to produce information isn’t necessarily the ability to understand its significance.
+But the ability to produce information isn't necessarily the ability to understand its significance.
 
-A sufficiently capable system might tell us how to increase agricultural production, reorganize economic activity, automate employment, or improve the efficiency of a government. Whether those changes result in human flourishing is another matter. It depends upon what we’re optimizing, whose interests are represented, what consequences we consider acceptable, and what we mean by improvement in the first place.
+A sufficiently capable system might tell us how to increase agricultural production, reorganize economic activity, automate employment, or improve the efficiency of a government. Whether those changes result in human flourishing is another matter. It depends upon what we're optimizing, whose interests are represented, what consequences we consider acceptable, and what we mean by improvement in the first place.
 
-The danger isn’t simply that machines might become more intelligent than people. Perhaps it’s that we will become increasingly willing to mistake their capabilities for our own judgment.
+The danger isn't simply that machines might become more intelligent than people. Perhaps it's that we will become increasingly willing to mistake their capabilities for our own judgment.
 
 There is a further pattern worth noticing. On the surface, our social structures are rushing both to enact intelligent technology and to caution against it. Beneath that, I suspect a paradox: a civilization may become increasingly capable of improving human life while leaving individual human beings less involved in shaping that improvement.
 
@@ -94,7 +94,7 @@ We can continue that conversation for quite some time. Eventually we arrive at q
 
 They also become more difficult to settle through agreement. Two people may accept the same information and reach quite different conclusions about what ought to be done with it. Two societies may possess similar technological capabilities while holding radically different ideas about the good life.
 
-Perhaps the difficulty isn’t a shortage of intelligence. Perhaps it’s the absence of a sufficiently shared understanding of what intelligence is supposed to serve.
+Perhaps the difficulty isn't a shortage of intelligence. Perhaps it's the absence of a sufficiently shared understanding of what intelligence is supposed to serve.
 
 Or perhaps expecting universal agreement on such matters is itself another variation of the forty-two problem.
 
@@ -122,9 +122,9 @@ This brings me back to human actuality.
 
 If actualization concerns moving possibilities into lived reality, then intelligence is potentially one of our more important instruments. It allows us to imagine, plan, discover, create, and address problems that might otherwise remain beyond our capacities.
 
-But what becomes actual through intelligence isn’t necessarily good. We are capable of extraordinary acts of compassion and extraordinary acts of destruction. We construct institutions that protect people and institutions that oppress them. We develop technologies that improve lives and technologies that introduce entirely new varieties of suffering.
+But what becomes actual through intelligence isn't necessarily good. We are capable of extraordinary acts of compassion and extraordinary acts of destruction. We construct institutions that protect people and institutions that oppress them. We develop technologies that improve lives and technologies that introduce entirely new varieties of suffering.
 
-The presence of intelligence doesn’t settle which outcomes we pursue. And neither does the existence of technological progress.
+The presence of intelligence doesn't settle which outcomes we pursue. And neither does the existence of technological progress.
 
 Meaningful progress requires both a desirable outcome, one that is positive, lasting, and formative, and a means of achieving it that does not destroy the conditions necessary to enjoy, sustain, or extend that outcome.
 
@@ -132,15 +132,11 @@ Both conditions matter. Theoretically, one could accomplish the goal publicly an
 
 I would suggest that human flourishing requires us to examine the relationship between our growing capabilities and the actual conditions of human life.
 
-Are people becoming more capable of meaningful participation?
-
-Are communities becoming more resilient?
-
-Are we cultivating wisdom alongside knowledge?
-
-Are our technologies extending human agency, or making us increasingly dependent on systems we no longer understand?
-
-Are we improving the human condition, or merely becoming better at measuring and managing it?
+- Are people becoming more capable of meaningful participation?
+- Are communities becoming more resilient?
+- Are we cultivating wisdom alongside knowledge?
+- Are our technologies extending human agency, or making us increasingly dependent on systems we no longer understand?
+- Are we improving the human condition, or merely becoming better at measuring and managing it?
 
 These questions are much less convenient than forty-two. They may also be rather more useful.
 
@@ -148,15 +144,15 @@ These questions are much less convenient than forty-two. They may also be rather
 
 There is another possibility worth considering. Perhaps uncertainty is not merely an unfortunate condition we hope eventually to eliminate. Perhaps some measure of uncertainty is intrinsic to human discovery, creativity, relationships, and even hope.
 
-We investigate because we don’t fully understand. We create because something does not yet exist. We make commitments without possessing complete knowledge of their consequences. We build communities and relationships with people whose thoughts and experiences we can never entirely possess. And we hope, at least partly, because the future remains open.
+We investigate because we don't fully understand. We create because something does not yet exist. We make commitments without possessing complete knowledge of their consequences. We build communities and relationships with people whose thoughts and experiences we can never entirely possess. And we hope, at least partly, because the future remains open.
 
-This isn’t an argument against knowledge. Ignorance can be destructive, and uncertainty can be extraordinarily painful.
+This isn't an argument against knowledge. Ignorance can be destructive, and uncertainty can be extraordinarily painful.
 
 All-knowledge is evidently impossible. But striving for greater knowledge remains a substantive part of solving increasingly complex problems, particularly psychosocial ones: problems that involve many agents, depend on how people react, carry cultural significance, and play out between persons.
 
 There is, however, a point at which increasing information has decreasing returns on actualization. Human flourishing seems to teeter on the edge of that point. Revolutionary breakthroughs in the hard sciences tend to have cascading effects, both on long-term societal stability and on how we determine routes toward minimizing suffering and increasing planned fulfillment and engagement.
 
-I know this from my own reading. I have read a great many books about guiding a family, becoming a leader, and making the most of a life. That knowledge helped, but only a little. The experience of those things, and the inner resolve they demanded, were far more revelatory. They were also more jarring, and more emotionally confrontational, than anything on the page. Wisdom doesn’t simply accumulate from such sources. It finds convergence and overlap with insights from other disciplines and other corners of life.
+I know this from my own reading. I have read a great many books about guiding a family, becoming a leader, and making the most of a life. That knowledge helped, but only a little. The experience of those things, and the inner resolve they demanded, were far more revelatory. They were also more jarring, and more emotionally confrontational, than anything on the page. Wisdom doesn't simply accumulate from such sources. It finds convergence and overlap with insights from other disciplines and other corners of life.
 
 Research taught me the same lesson. AI was extremely helpful in the research process of my doctoral work. But at the end of the day, the hypotheses, the foresight, the predictive analysis, and the summaries grounded in real-life examples were injected by human reasoning, humor, and humility. The AI could attempt to synthesize those things, but only in a skewed way that eventually became obvious.
 
@@ -168,18 +164,25 @@ That possibility seems particularly relevant in an age when knowledge is increas
 
 ## VIII. Forty-Two, Reconsidered
 
-I don’t think Adams intended forty-two to become a comprehensive philosophy of knowledge. It is a joke, and an excellent one. But good satire has a way of remaining useful long after the circumstances that produced it have changed.
+I don't think Adams intended forty-two to become a comprehensive philosophy of knowledge. It is a joke, and an excellent one. But good satire has a way of remaining useful long after the circumstances that produced it have changed.
 
 We are building extraordinarily capable machines. We are discovering things about ourselves and the universe that previous generations could scarcely have imagined. We are entering a period of technological possibility accompanied by considerable societal uncertainty.
 
 And somewhere beneath all this achievement remains the question of what any of it is for.
 
-I don’t expect a single answer. I’m not convinced there should be one. Human flourishing is unlikely to be reduced to a universal calculation, particularly when the experiences, circumstances, convictions, and needs of human beings differ so considerably.
+I don't expect a single answer. I'm not convinced there should be one. Human flourishing is unlikely to be reduced to a universal calculation, particularly when the experiences, circumstances, convictions, and needs of human beings differ so considerably.
 
 But I do think we ought to become more deliberate about the questions. What are we trying to make actual? What kinds of people and communities are we becoming? What does progress mean if it does not contribute to lives worth living? And how do we preserve the humility to reconsider our answers as we discover more?
 
-Perhaps forty-two isn’t particularly disappointing after all. It’s a rather economical reminder that an impressive answer and a meaningful understanding are not necessarily the same thing.
+Perhaps forty-two isn't particularly disappointing after all. It's a rather economical reminder that an impressive answer and a meaningful understanding are not necessarily the same thing.
 
-And if we eventually manage to build a machine that knows everything, I hope someone has the good sense to ask it whether we’ve been asking the right questions.
+And if we eventually manage to build a machine that knows everything, I hope someone has the good sense to ask it whether we've been asking the right questions.
 
-Although, given the available evidence, I wouldn’t necessarily expect a reassuring reply.
+Although, given the available evidence, I wouldn't necessarily expect a reassuring reply.
+
+---
+
+## Sources
+
+- Douglas Adams, *The Hitchhiker's Guide to the Galaxy* (London: Pan Books, 1979), chs. 25 and 27–28 (Deep Thought, the 7.5-million-year calculation, "Forty-two," and the missing Ultimate Question).
+- Aristotle, *Nicomachean Ethics*, Book VI (distinction between theoretical wisdom, *sophia*, and practical wisdom, *phronesis*).

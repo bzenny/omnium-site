@@ -106,17 +106,38 @@ function getVettedMediaSummary(entry) {
   return { vettedCount, pendingCount, vettedItems, notebooks };
 }
 
-function updateLocalVettingPill() {
+function updateLocalVettingPill(statusSuffix = "") {
   const pill = el("vettingStatusPill");
   if (!pill || !state.data?._localDev) return;
   let vetted = 0;
   let pending = 0;
+  let pubCount = 0;
   for (const e of state.data.entries) {
+    if (e.visibility === "public") pubCount++;
     const s = getVettedMediaSummary(e);
     vetted += s.vettedCount;
     pending += s.pendingCount;
   }
-  pill.textContent = `Notebook Media: ${vetted} vetted · ${pending} pending`;
+  const privLabel = el("privateToggleLabel");
+  if (privLabel) privLabel.textContent = `Include Private (${state.data.entries.length - pubCount})`;
+  pill.textContent = `Public: ${pubCount}/${state.data.entries.length} · Media: ${vetted} vetted / ${pending} pending${statusSuffix ? " · " + statusSuffix : ""}`;
+}
+
+async function persistCommonsLocal() {
+  if (!state.data?._localDev) return;
+  try {
+    const res = await fetch("/api/save-commons", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(state.data)
+    });
+    if (res.ok) {
+      updateLocalVettingPill("Saved ✓");
+      setTimeout(() => updateLocalVettingPill(""), 1800);
+    }
+  } catch {
+    // Graceful fallback when opened statically without serve.mjs
+  }
 }
 
 function formatEditorialTitle(title) {
@@ -1527,10 +1548,15 @@ function openDigest(entryId) {
 
   el("digestTopMeta").innerHTML = `
     <span class="id-tag">${escapeHtml(entry.id)} · ${escapeHtml(entry.year)}</span>
+    ${entry.branch ? `<span class="format-badge">${escapeHtml(entry.branch)}</span>` : ""}
     ${entry.format ? `<span class="format-badge">${escapeHtml(entry.format)}</span>` : ""}
     <span class="mode-badge"><span class="mode-dot" style="background:${mode.color}"></span>${escapeHtml(mode.shortLabel)}</span>
     <span class="stage-badge">${escapeHtml(stage.label)}</span>
-    ${entry.visibility === "private" ? `<span class="private-badge">Private Draft</span>` : ""}
+    ${
+      state.data._localDev
+        ? `<button type="button" class="btn btn-xs ${entry.visibility === "public" ? "btn-ink" : "btn-outline"}" id="digestToggleVisibilityBtn" title="Click to toggle whether this work ships in public builds (auto-saves to data/commons.json)">${entry.visibility === "public" ? "Public ✓ (Click to Privatize)" : "Private Draft (Click to Publish)"}</button>`
+        : (entry.visibility === "private" ? `<span class="private-badge">Private Draft</span>` : "")
+    }
   `;
 
   const renderConnGroup = (title, items, kindClass, kindLabel) => {
@@ -1624,10 +1650,14 @@ function openDigest(entryId) {
                       <div>
                         <span class="media-type-chip">${escapeHtml(MEDIA_TYPE_LABELS[art.type] || art.type)}</span>
                         <span class="vetting-art-title">${escapeHtml(art.title)}</span>
+                        ${art.sizeBytes ? `<span class="open-file-meta"> · ${(art.sizeBytes / 1048576).toFixed(1)} MB${art.needsR2 ? " · R2" : ""}</span>` : ""}
                       </div>
-                      <button type="button" class="btn btn-xs ${art.vetted ? "btn-ink" : "btn-outline"}" data-toggle-art-vet="${nbIdx}:${artIdx}">
-                        ${art.vetted ? "Vetted ✓" : "Pending Vet"}
-                      </button>
+                      <div style="display:flex; gap:6px; align-items:center; flex-shrink:0;">
+                        ${art.publicPath ? `<button type="button" class="btn btn-xs btn-outline" data-preview-art="${nbIdx}:${artIdx}">Preview</button>` : ""}
+                        <button type="button" class="btn btn-xs ${art.vetted ? "btn-ink" : "btn-outline"}" data-toggle-art-vet="${nbIdx}:${artIdx}">
+                          ${art.vetted ? "Vetted ✓" : "Pending Vet"}
+                        </button>
+                      </div>
                     </div>
                   `
                     )
@@ -1807,12 +1837,41 @@ function openDigest(entryId) {
     });
   });
 
+  if (el("digestToggleVisibilityBtn")) {
+    el("digestToggleVisibilityBtn").addEventListener("click", () => {
+      entry.visibility = entry.visibility === "public" ? "private" : "public";
+      updateLocalVettingPill();
+      persistCommonsLocal();
+      renderExplore();
+      if (state.view === "archive") renderArchive();
+      if (state.view === "atlas") renderConnectionMap();
+      openDigest(entry.id);
+    });
+  }
+
+  el("digestBody").querySelectorAll("[data-preview-art]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const [nbIdx, artIdx] = btn.dataset.previewArt.split(":").map(Number);
+      const nb = entry.notebookMedia?.[nbIdx];
+      const art = nb?.artifacts?.[artIdx];
+      if (art && art.publicPath) {
+        openReader(entry, {
+          label: art.title,
+          path: art.publicPath,
+          kind: art.type,
+          note: `${MEDIA_TYPE_LABELS[art.type] || art.type} · ${nb.notebookTitle} (${art.vetted ? "Vetted" : "Local Preview — Private"})`
+        }, `preview-${nbIdx}-${artIdx}`);
+      }
+    });
+  });
+
   el("digestBody").querySelectorAll("[data-toggle-nb-vet]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const nb = entry.notebookMedia[Number(btn.dataset.toggleNbVet)];
       if (!nb) return;
       nb.vetted = !nb.vetted;
       updateLocalVettingPill();
+      persistCommonsLocal();
       renderExplore();
       if (state.view === "archive") renderArchive();
       openDigest(entry.id);
@@ -1825,6 +1884,7 @@ function openDigest(entryId) {
       if (!nb) return;
       nb.isPublicShare = !nb.isPublicShare;
       updateLocalVettingPill();
+      persistCommonsLocal();
       openDigest(entry.id);
     });
   });
@@ -1836,6 +1896,7 @@ function openDigest(entryId) {
       if (!art) return;
       art.vetted = !art.vetted;
       updateLocalVettingPill();
+      persistCommonsLocal();
       renderExplore();
       if (state.view === "archive") renderArchive();
       openDigest(entry.id);
@@ -2177,6 +2238,83 @@ async function openReader(entry, fileObj, fileIndex = 0) {
     return;
   }
 
+  if (/\.(xlsx|pptx)$/.test(pathLower)) {
+    fontCtrls.hidden = true;
+    body.innerHTML = `
+      <div class="reader-media-stage">
+        <div class="kicker-vermilion">DOWNLOADABLE COMPANION FILE</div>
+        <h3>${escapeHtml(fileObj.label)}</h3>
+        <p>${escapeHtml(fileObj.note || "Download this structured file to open locally.")}</p>
+        <a class="btn btn-ink" href="${escapeHtml(fileObj.path)}" download>Download File</a>
+      </div>
+    `;
+    return;
+  }
+
+  if (kind === "mind_map" || kind === "quiz" || pathLower.endsWith(".json")) {
+    fontCtrls.hidden = true;
+    try {
+      const res = await fetch(fileObj.path);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const obj = await res.json();
+      const renderTree = (node) => {
+        if (!node || typeof node !== "object") return `<li>${escapeHtml(String(node))}</li>`;
+        const title = node.name || node.title || node.label || node.question || "";
+        const kids = Array.isArray(node.children) ? node.children : [];
+        if (kids.length) {
+          return `<li><strong>${escapeHtml(title)}</strong><ul>${kids.map(renderTree).join("")}</ul></li>`;
+        }
+        return `<li>${escapeHtml(title || JSON.stringify(node))}</li>`;
+      };
+      const htmlTree = obj.name || obj.children
+        ? `<ul>${renderTree(obj)}</ul>`
+        : `<pre style="white-space:pre-wrap;font-size:13px;">${escapeHtml(JSON.stringify(obj, null, 2))}</pre>`;
+      body.innerHTML = `<div class="reader-prose"><h2>${escapeHtml(fileObj.label)}</h2>${htmlTree}</div>`;
+    } catch (err) {
+      body.innerHTML = `<div class="reader-prose"><h3>Could not render JSON</h3><p>${escapeHtml(err.message)}</p></div>`;
+    }
+    return;
+  }
+
+  if (kind === "data_table" || pathLower.endsWith(".csv")) {
+    fontCtrls.hidden = true;
+    try {
+      const res = await fetch(fileObj.path);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const csv = await res.text();
+      const parseCsv = (str) => {
+        const rows = []; let row = []; let cell = ""; let inQ = false;
+        for (let i = 0; i < str.length; i++) {
+          const ch = str[i];
+          if (inQ) {
+            if (ch === '"' && str[i + 1] === '"') { cell += '"'; i++; }
+            else if (ch === '"') inQ = false;
+            else cell += ch;
+          } else {
+            if (ch === '"') inQ = true;
+            else if (ch === ",") { row.push(cell); cell = ""; }
+            else if (ch === "\n" || ch === "\r") {
+              if (ch === "\r" && str[i + 1] === "\n") i++;
+              row.push(cell); if (row.some((c) => c.trim())) rows.push(row);
+              row = []; cell = "";
+            } else cell += ch;
+          }
+        }
+        if (cell || row.length) { row.push(cell); rows.push(row); }
+        return rows;
+      };
+      const rows = parseCsv(csv);
+      const [head, ...rest] = rows;
+      const tbl = head
+        ? `<table><thead><tr>${head.map((c) => `<th>${escapeHtml(c)}</th>`).join("")}</tr></thead><tbody>${rest.map((r) => `<tr>${r.map((c) => `<td>${escapeHtml(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`
+        : "<p>Empty table.</p>";
+      body.innerHTML = `<div class="reader-prose"><h2>${escapeHtml(fileObj.label)}</h2>${tbl}</div>`;
+    } catch (err) {
+      body.innerHTML = `<div class="reader-prose"><h3>Could not load table</h3><p>${escapeHtml(err.message)}</p></div>`;
+    }
+    return;
+  }
+
   fontCtrls.hidden = false;
   body.innerHTML = `<div class="reader-prose"><p>Loading open-access text…</p></div>`;
   try {
@@ -2268,6 +2406,10 @@ function switchView(viewName) {
 function setupLocalTools() {
   if (!state.data._localDev) return;
 
+  // Private-first default in local dev mode so all private entries are immediately reviewable
+  state.includePrivate = true;
+  if (el("togglePrivate")) el("togglePrivate").checked = true;
+
   const privateCount = state.data.entries.filter((e) => e.visibility === "private").length;
   el("localTools").hidden = false;
   el("privateToggleLabel").textContent = `Include Private (${privateCount})`;
@@ -2325,6 +2467,7 @@ function setupLocalTools() {
     };
     if (!newEntry.disciplines.length) newEntry.disciplines = ["Philosophy & Ontology"];
     state.data.entries.unshift(newEntry);
+    persistCommonsLocal();
     if (newEntry.visibility === "private" && !state.includePrivate) {
       state.includePrivate = true;
       el("togglePrivate").checked = true;

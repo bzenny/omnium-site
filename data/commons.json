@@ -1,12 +1,14 @@
 {
   "meta": {
     "title": "Omnium Gatherum",
-    "subtitle": "Interdisciplinary & Intradisciplinary Research Commons",
+    "subtitle": "Complete Non-Fiction Writing, Research & Discovery Commons",
     "motto": "Collect knowledge. Connect ideas. Cultivate discovery.",
     "steward": "Dr. Thomas James Hogan",
-    "openAccessTagline": "Open-access essays, guides, programs, books, and research papers — shared directly in the open, free of paywalls.",
+    "openAccessTagline": "Every non-fiction essay, book, handbook, guide, architecture, and self-hosted Gemini NotebookLM companion — organized, connected, and private-first until vetted for open access.",
     "northStarQuestion": "How can the latent potential within human, cultural, philosophical, technological, and organizational systems be discovered, grounded, and responsibly actualized?",
-    "updated": "2026-12-27"
+    "updated": "2026-12-26",
+    "scope": "All non-fiction writing across MasterSys (fiction & strict client engagements excluded)",
+    "deployTarget": "Cloudflare Pages (+ optional Cloudflare R2 for >24.5 MB media)"
   },
   "ethos": {
     "headline": "Intelligence belongs in the open, not behind paywalls.",
@@ -36,34 +38,69 @@
   },
   "researchStreams": [
     {
-      "id": "intelligence-systems",
-      "title": "Intelligence Ecology, Machine Ethics & Discovery",
-      "subtitle": "Comparative intelligence architectures, machine-first semantic languaging, cross-domain discovery, and covenantal tech governance.",
-      "order": 1
+      "id": "intelligence-ecology",
+      "title": "Intelligence Ecology, AI & Ethical Systems",
+      "subtitle": "Governing machine intelligence, semantic architectures, and human agency.",
+      "description": "Foundational and applied inquiries into how human, natural, and computational intelligence coexist under verifiable dignity, agency, and adaptive capability guardrails.",
+      "entries": [
+        "OG-009",
+        "OG-023",
+        "OG-016",
+        "OG-017"
+      ]
     },
     {
       "id": "sovereignty-economics",
-      "title": "Digital Sovereignty, Reciprocity & Agency",
-      "subtitle": "Account-inversion identity continuity, bounded non-surveillance valuation, enduring control analysis, and post-scarcity economics.",
-      "order": 2
+      "title": "Sovereignty, Identity & Reciprocal Economics",
+      "subtitle": "Continuity-anchored identity, non-extractive valuation, and resilient local economies.",
+      "description": "Architectural blueprints for owning digital continuity, valuing real contribution without surveillance, and building durable local economic vitality.",
+      "entries": [
+        "OG-021",
+        "OG-022"
+      ]
     },
     {
-      "id": "ontology-philosophy",
-      "title": "Ontology, Mathematics & Human Actuality",
-      "subtitle": "Formal equilibrium under constraint, practical philosophy of wisdom and hope, and collective trauma & agency recovery.",
-      "order": 3
+      "id": "emergence-epistemology",
+      "title": "Discovery, Emergence & Philosophical Essays",
+      "subtitle": "Distant analogies, formal ontology, and absurd-aware hopeful humanism.",
+      "description": "Cross-domain discovery disciplines, constrained probability calculi, and accessible cultural-philosophical essays on meaning, wisdom, and human actuality.",
+      "entries": [
+        "OG-007",
+        "OG-008",
+        "OG-011"
+      ]
+    },
+    {
+      "id": "leadership-organizations",
+      "title": "Leadership, Motivation & Organizational Architecture",
+      "subtitle": "Human motivation migration, diagnostic OD, nonprofit strategy, and first principles.",
+      "description": "Practical and doctoral frameworks for leaders, founders, managers, and teams—diagnosing motivation, scaling health, and building coherent institutions.",
+      "entries": [
+        "OG-019",
+        "OG-001",
+        "OG-003"
+      ]
     },
     {
       "id": "theology-formation",
-      "title": "Theology, Identity & Spiritual Formation",
-      "subtitle": "Experientially integrative theology, gospel-centered discipleship architecture, and values-anchored identity workbooks.",
-      "order": 4
+      "title": "Theology, Stewardship & Church Formation",
+      "subtitle": "Biblical finance, discipleship tracks, brotherhood, identity, and integrative theology.",
+      "description": "Church-adoptable handbooks, discipleship workbooks, marriage and youth support guides, and theological charters grounded in lived spiritual formation.",
+      "entries": [
+        "OG-005",
+        "OG-010",
+        "OG-018"
+      ]
     },
     {
-      "id": "organizations-culture",
-      "title": "Organizations, Leadership & Cultural Resilience",
-      "subtitle": "Empirical nonprofit leadership, human capacity diagnostics, motivational stewardship, and sociolinguistic continuity.",
-      "order": 5
+      "id": "culture-resilience",
+      "title": "Culture, Language & Collective Healing",
+      "subtitle": "Dynamic linguistic continuity and restorative community scholarship.",
+      "description": "Inquiries into how peoples preserve identity across upheaval and heal deep collective trauma without losing dignity or truth.",
+      "entries": [
+        "OG-002",
+        "OG-020"
+      ]
     }
   ],
   "readingPaths": [
@@ -270,1572 +307,31 @@
     }
   },
   "disciplines": [
-    "Philosophy & Ontology",
-    "Theology & Formation",
-    "Systems & Complexity",
-    "Intelligence & Technology",
-    "Human & Behavioral",
-    "Leadership & Organization",
+    "Artificial Intelligence",
+    "Cognitive Science & Attention",
+    "Community Development",
     "Culture & Language",
-    "Economics & Civilization"
-  ],
-  "entries": [
-    {
-      "id": "OG-009",
-      "title": "Intelligence Ecology (IERC)",
-      "subtitle": "Beyond Artificial Intelligence: An Ecology of Intelligence for Human Flourishing",
-      "format": "Paper Series",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "systems-conceptual",
-      "stage": "working",
-      "disciplines": [
-        "Intelligence & Technology",
-        "Systems & Complexity",
-        "Philosophy & Ontology"
-      ],
-      "question": "How can computational intelligence serve as an ethically governed discovery, augmentation, design, and coordination layer that enables durable operational and domain intelligence across physical, biological, environmental, economic, and institutional systems without creating unnecessary technological dependency?",
-      "summary": "Proposes Intelligence Ecology as a comparative framework separating static tools, Functional Regulation (closed-loop mechanisms), Operational Intelligence (multi-loop/cross-source adaptive systems), and Domain Intelligence. Guided by Intelligence Transfer and Intelligent Sufficiency, it positions computational intelligence within a broader ecology directed toward human flourishing.",
-      "grounding": "Built through an integrative review across cybernetics, distributed/embodied cognition, sociotechnical systems, biomimicry, institutional economics, and human capabilities — enforcing noncompensable Tier 1 dignity and safety gates plus a Theory of Execution separating scientific plausibility from implementation readiness.",
-      "motifs": [
-        "Intelligence Transfer",
-        "Intelligent Sufficiency",
-        "Functional Regulation vs. Operational Intelligence",
-        "Tier 1 Dignity & Safety Gates",
-        "Theory of Execution & AEROMORPH Concept"
-      ],
-      "standing": "Foundational Working Monograph F00 v0.3-RC5.2 paired with Wave 2 Foundational Papers F02 (Ethical Architecture), F03 (Intelligence Transfer Principle), F04 (Intelligent Sufficiency), and F05 (Theory of Execution 3+7 Standard) — all five readable in full here (December 2026). Does not claim empirical validation of the framework or the untested AEROMORPH concept; external peer review in progress.",
-      "furtherStudy": [
-        "Cybernetics, morphological computation, and multi-loop regulation",
-        "Sociotechnical systems and polycentric governance",
-        "Capabilities approach and multidimensional human flourishing",
-        "Hybrid physical–digital resilience in energy-constrained settings"
-      ],
-      "publicFiles": [
-        {
-          "label": "F00 v0.3-RC5.2 — Beyond Artificial Intelligence (Foundational Monograph)",
-          "path": "./public-works/ierc/f00-beyond-artificial-intelligence-v0.3-rc5.2.md",
-          "kind": "md",
-          "note": "Start here · Master foundational monograph · Dec 2026"
-        },
-        {
-          "label": "F02 v0.2 — Intelligence for Human Flourishing (Ethical Architecture)",
-          "path": "./public-works/ierc/f02-intelligence-for-human-flourishing-v0.2.md",
-          "kind": "md",
-          "note": "Wave 2 · Governed risk, Tier 1 dignity gates & meaningful agency"
-        },
-        {
-          "label": "F03 v0.2 — The Intelligence Transfer Principle",
-          "path": "./public-works/ierc/f03-intelligence-transfer-principle-v0.2.md",
-          "kind": "md",
-          "note": "Wave 2 · Moving capability across computational, physical & institutional systems"
-        },
-        {
-          "label": "F04 v0.2 — Intelligent Sufficiency",
-          "path": "./public-works/ierc/f04-intelligent-sufficiency-v0.2.md",
-          "kind": "md",
-          "note": "Wave 2 · Matching complexity to context without unnecessary dependency"
-        },
-        {
-          "label": "F05 v0.3 — The Theory of Execution (3+7 Quantitative Standard)",
-          "path": "./public-works/ierc/f05-theory-of-execution-v0.3.md",
-          "kind": "md",
-          "note": "Wave 2 · Non-aggregated feasibility & implementation readiness gates"
-        }
-      ],
-      "tags": [
-        "intelligence-ecology",
-        "ai-ethics",
-        "human-flourishing",
-        "ierc",
-        "cybernetics"
-      ],
-      "stream": "intelligence-systems",
-      "kicker": "FOUNDATIONAL MONOGRAPH / SYSTEMS ECOLOGY",
-      "shortQuestion": "How can intelligence serve life without ruling it?",
-      "readMins": 18,
-      "featuredHero": true,
-      "heroOrder": 1,
-      "coverPlate": "./assets/plate-ierc-ecology.jpg",
-      "plateFig": "Fig. 01 / Ecological intelligence watershed",
-      "plates": [
-        {
-          "src": "./assets/plate-ierc-ecology.jpg",
-          "fig": "Fig. 01",
-          "caption": "Intelligence Ecology — balancing computational discovery with living physical and institutional watersheds."
-        }
-      ]
-    },
-    {
-      "id": "OG-023",
-      "title": "The Ethical Machine & MFL Lab",
-      "subtitle": "Machine-First Languaging: Semantic Continuity, Portability, Addressability & Human Authority in Software",
-      "format": "Paper Series & Lab Proposal",
-      "year": "2026",
-      "visibility": "public",
-      "stream": "intelligence-systems",
-      "inquiryMode": "systems-conceptual",
-      "stage": "developing",
-      "disciplines": [
-        "Intelligence & Technology",
-        "Systems & Complexity",
-        "Philosophy & Ontology"
-      ],
-      "question": "When machines author and evolve software, how do we preserve computational meaning, historical integrity, portability, and human authority beyond fragile text source files?",
-      "summary": "Spun out from The Ethical Machine research track, the Machine-First Languaging (MFL) suite proposes shifting from text-file editing to explicit, semantically addressable computational structures governed by three foundational principles: Semantic Continuity (MFL-F1: meaning survives change), Semantic Portability (MFL-F2: meaning survives movement), and Semantic Addressability (MFL-F3: meaning is independently identifiable and actionable). Groundwork papers MFL-G1 and MFL-G2 trace contextual completeness and native semantic operations while the MFL Lab Architecture specifies ten provisional MLC domains and eight falsifiable benchmark experiments (E01–E08).",
-      "grounding": "Grounded in design science, historical software lineage, IERC's Ethical Voice Charter (dignity floor, halt authority, Intelligent Sufficiency), and TECA's post-authority persistence analysis. Explicitly marks preliminary external prototypes and simulated tests as unverified ([UNR]) until reproduced locally, and mandates a controlled benchmark (E08) explicitly designed to permit MFL to lose against conventional source code, JSON specs, or dependency graphs.",
-      "motifs": [
-        "Semantic Continuity (MFL-F1 · Meaning Survives Change)",
-        "Semantic Portability (MFL-F2 · Meaning Survives Movement)",
-        "Semantic Addressability (MFL-F3 · Independent Retrieval & Action)",
-        "Ten Provisional Foundational MLC Domains (MLC-01–MLC-10)",
-        "From Text Editing to Native Semantic Operations (MFL-G1 & G2)",
-        "Falsifiable Lab Benchmarks (E01–E08 · Must Permit MFL to Lose)"
-      ],
-      "standing": "Working Groundwork & Lab Proposal Edition (December 2026): MFL Lab Architecture, three plain-register Foundation Papers (MFL-F1–F3), and two technical Groundwork Papers (MFL-G1–G2) open for reading here. Kernel build (Milestone 0.3), independent interpreter reconstruction (E06), and controlled benchmarks (E08) remain open.",
-      "furtherStudy": [
-        "Intentional programming, projectional editing, and semantic AST representations",
-        "Temporal data models, rule-versioned event logs, and historical decision integrity",
-        "Human-authority boundaries and halt protocols in machine-authored software",
-        "Controlled empirical benchmarks of agentic software maintenance"
-      ],
-      "publicFiles": [
-        {
-          "label": "00 — MFL Lab: Research Architecture & Experiment Plan (E01–E08)",
-          "path": "./public-works/ethical-machine/00-mfl-lab-research-architecture.md",
-          "kind": "md",
-          "note": "Start here · 3-level architecture, 10 provisional MLC domains & Milestones 0.1–0.5"
-        },
-        {
-          "label": "MFL-F1 — What a Program Needs to Remember (Semantic Continuity)",
-          "path": "./public-works/ethical-machine/mfl-f1-what-a-program-needs.md",
-          "kind": "md",
-          "note": "Plain-register foundation · Paper 1: preserving historical truth across rule changes"
-        },
-        {
-          "label": "MFL-F2 — What Survives When the Builder Leaves (Semantic Portability)",
-          "path": "./public-works/ethical-machine/mfl-f2-what-survives.md",
-          "kind": "md",
-          "note": "Plain-register foundation · Paper 2: carrying meaning across environments & builders"
-        },
-        {
-          "label": "MFL-F3 — Semantic Addressability",
-          "path": "./public-works/ethical-machine/mfl-f3-semantic-addressability.md",
-          "kind": "md",
-          "note": "Plain-register foundation · Paper 3: independently identifiable & verifiable meaning"
-        },
-        {
-          "label": "MFL-G1 — Beyond the Source File (Groundwork Paper 1 of 2)",
-          "path": "./public-works/ethical-machine/mfl-g1-beyond-the-source-file.md",
-          "kind": "md",
-          "note": "Technical groundwork · contextual completeness & lifecycle cost"
-        },
-        {
-          "label": "MFL-G2 — From Text Editing to Semantic Operations (Groundwork Paper 2 of 2)",
-          "path": "./public-works/ethical-machine/mfl-g2-from-text-editing-to-semantic.md",
-          "kind": "md",
-          "note": "Technical groundwork · native lifecycle operations & human authority"
-        }
-      ],
-      "tags": [
-        "ethical-machine",
-        "mfl",
-        "machine-first-languaging",
-        "semantic-continuity",
-        "semantic-addressability",
-        "software-architecture",
-        "ai-governance"
-      ],
-      "kicker": "RESEARCH PAPER / MACHINE ETHICS",
-      "shortQuestion": "Can machines inherit meaning?",
-      "readMins": 12,
-      "featuredHero": true,
-      "heroOrder": 2,
-      "coverPlate": "./assets/plate-ethical-machine.jpg",
-      "plateFig": "Fig. 01 / Semantic continuity & human authority",
-      "plates": [
-        {
-          "src": "./assets/plate-ethical-machine.jpg",
-          "fig": "Fig. 01",
-          "caption": "The Ethical Machine & MFL Lab — preserving human semantic intent across machine-authored change."
-        }
-      ]
-    },
-    {
-      "id": "OG-021",
-      "title": "Sovereign Digital Continuity (SDC)",
-      "subtitle": "Compositional Reference Architecture for Persistent Identity, Value-Agnostic Proof, Contextual Discontinuity & Bounded AI-Agent Delegation",
-      "format": "Paper Series & Field Guide",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "systems-conceptual",
-      "stage": "working",
-      "disciplines": [
-        "Systems & Complexity",
-        "Intelligence & Technology",
-        "Philosophy & Ontology",
-        "Economics & Civilization"
-      ],
-      "question": "How can individuals maintain durable digital continuity, accumulate verifiable non-financialized participation proof, and govern autonomous AI agents without surrendering agency to platform custody or creating a coerced lifetime surveillance dossier?",
-      "summary": "Originating from the structural recentralization of self-hosted email, Sovereign Digital Continuity (SDC) proposes an account-first inversion: identity precedes account creation. Following a verified nine-system failure-mode and capability audit, SDC is framed as a Compositional Reference Architecture (SDC-CRA) specifying four chambers—Identity Continuity, Value-Agnostic Verifiable Participation, Exercised Utility, and Contextual Compartmentalization & Right to Discontinuity—composed over proven modular open primitives (KERI pre-rotation/ACDC, W3C VC 2.0/BBS, OAuth RFC 8693/9396, and credible-exit service separation).",
-      "grounding": "Built via 5s-research v1.2 (Gates G1–G4 locked; post-Reciprocity cross-study audit complete) with strict epistemic hygiene: observed prior-art capabilities across nine deployed systems are visibly segregated from SDC's proposed, unverified compositional targets ([PROPOSED — UNVERIFIED]). Six Category 1 Visual Concept Plates surface seven structural boundaries, supplemented by cross-study Gap 8 (Unlinkability vs. Sybil dampening under Joint Field Test F3 with OG-022); Stage 5B formalizes six invariants (including a strict one-way non-write provenance boundary and intentional unscored zones), three Category 2 Technical Figures, and six pre-registered analytical disconfirmation criteria—claiming zero software prototypes or empirical benchmarks.",
-      "motifs": [
-        "The Originating Inversion (Identity Precedes Accounts)",
-        "Compositional Reference Architecture (SDC-CRA)",
-        "Four-Chamber Continuity & Right to Discontinuity",
-        "Continuity-Anchored AI-Agent Delegation",
-        "Prior-Art Failure-Mode Topography (9 Systems · 7 Patterns)",
-        "Cryptographic Boundary vs. Socio-Legal Dignity Firewall"
-      ],
-      "standing": "Complete 5s-research v1.2 Conceptual Edition (December 2026 · Updated post-Reciprocity OG-022 cross-study audit): Four Idea Papers, Prior-Art Failure-Mode Field Guide, Flagship Summation Paper (Stage 5A), Flagship Peer Defense Paper (Stage 5B), and six rendered Category 1 Visual Concept Plates open in full here. Remains a standalone personal continuity & agent-delegation architecture with an explicit one-way upward interface to OG-022 (Joint Field Test F3); no software lab or empirical deployment claimed.",
-      "furtherStudy": [
-        "KERI pre-rotation, ACDC authority chains, and W3C Verifiable Credentials 2.0 / BBS selective disclosure",
-        "Authenticated AI-agent delegation (OAuth RFC 8693 Token Exchange & RFC 9396 Rich Authorization Requests)",
-        "Contextual Integrity (Nissenbaum), the virtue of forgetting (Mayer-Schönberger), and disclosure unraveling (Milgrom / Peppet)",
-        "Credible exit, adversarial interoperability, and institutional recentralization of open protocols"
-      ],
-      "publicFiles": [
-        {
-          "label": "01 — From Rented Accounts to Persistent Presence",
-          "path": "./public-works/sdc/01-origin-and-continuity.md",
-          "kind": "md",
-          "note": "Start here · Idea Paper 1: email paradox, originating inversion & Plate 1"
-        },
-        {
-          "label": "02 — Architecture of Continuity & Anatomy of Prior Failures",
-          "path": "./public-works/sdc/02-architecture-and-failure-modes.md",
-          "kind": "md",
-          "note": "Idea Paper 2 · Four chambers, 7 failure patterns & Plates 2–3"
-        },
-        {
-          "label": "03 — Contextual Compartmentalization & the Right to Discontinuity",
-          "path": "./public-works/sdc/03-compartmentalization-and-discontinuity.md",
-          "kind": "md",
-          "note": "Idea Paper 3 · Unraveling, deniable non-existence, dignity boundary & Plate 5"
-        },
-        {
-          "label": "04 — Continuity-Anchored Agentic Delegation",
-          "path": "./public-works/sdc/04-continuity-anchored-agentic-delegation.md",
-          "kind": "md",
-          "note": "Idea Paper 4 · KERI/VC 2.0/OAuth compositional stack, AI scenarios & Plate 4"
-        },
-        {
-          "label": "05 — Prior-Art Failure-Mode Field Guide & Compositional Selection Map",
-          "path": "./public-works/sdc/05-prior-art-failure-mode-field-guide.md",
-          "kind": "md",
-          "note": "Practitioner Field Guide · 9-system capability matrix & compositional selection"
-        },
-        {
-          "label": "06 — Flagship Summation Paper (Stage 5A)",
-          "path": "./public-works/sdc/06-summation-sovereign-digital-continuity.md",
-          "kind": "md",
-          "note": "Unified outer-ready synthesis · paired with Signature Plate 6"
-        },
-        {
-          "label": "07 — Flagship Peer Defense Paper (Stage 5B)",
-          "path": "./public-works/sdc/07-peer-defense-beyond-account-first-identity.md",
-          "kind": "md",
-          "note": "Formal armor · 6 invariants, 3 Technical Figures, 8 gaps (incl. Field Test F3) & 6 disconfirmation criteria"
-        }
-      ],
-      "tags": [
-        "sovereign-digital-continuity",
-        "sdc",
-        "digital-identity",
-        "ai-agents",
-        "provenance",
-        "privacy",
-        "keri",
-        "5s-research"
-      ],
-      "stream": "sovereignty-economics",
-      "kicker": "ARCHITECTURE SERIES / DIGITAL IDENTITY",
-      "shortQuestion": "Why do we rent our own digital existence?",
-      "readMins": 15,
-      "featuredHero": true,
-      "heroOrder": 4,
-      "coverPlate": "./assets/sdc-plate-1-architectural-inversion.jpg",
-      "plateFig": "Fig. 01 / Account-first architectural inversion",
-      "plates": [
-        {
-          "src": "./assets/sdc-plate-1-architectural-inversion.jpg",
-          "fig": "Plate 1",
-          "caption": "The Originating Inversion — Identity Precedes Accounts."
-        },
-        {
-          "src": "./assets/sdc-plate-2-four-chamber-continuity.jpg",
-          "fig": "Plate 2",
-          "caption": "Four-Chamber Continuity Architecture (SDC-CRA)."
-        },
-        {
-          "src": "./assets/sdc-plate-3-failure-mode-topography.jpg",
-          "fig": "Plate 3",
-          "caption": "Prior-Art Failure-Mode Topography Across Nine Deployed Systems."
-        },
-        {
-          "src": "./assets/sdc-plate-4-compositional-sdc-stack.jpg",
-          "fig": "Plate 4",
-          "caption": "Compositional Stack for Continuity-Anchored AI-Agent Delegation."
-        },
-        {
-          "src": "./assets/sdc-plate-5-discontinuity-anti-coercion-boundary.jpg",
-          "fig": "Plate 5",
-          "caption": "Contextual Compartmentalization & Anti-Coercion Discontinuity Boundary."
-        },
-        {
-          "src": "./assets/sdc-plate-6-signature-synthesis.jpg",
-          "fig": "Plate 6",
-          "caption": "Signature Synthesis — Sovereign Digital Continuity."
-        }
-      ]
-    },
-    {
-      "id": "OG-022",
-      "title": "Project Reciprocity & Observational Valuation (PR-001 · PR-OV)",
-      "subtitle": "Legitimate Access to Machine Abundance, Value-Agnostic Reciprocity, and Four-Lens Bounded Valuation Under Disruption",
-      "format": "Paper Series, Benchmark Report & Literature Notebook",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "systems-conceptual",
-      "stage": "working",
-      "disciplines": [
-        "Economics & Civilization",
-        "Systems & Complexity",
-        "Intelligence & Technology",
-        "Philosophy & Ontology"
-      ],
-      "question": "When machine-mediated production decouples output from human labor, what grounds legitimate access to collective abundance—and can a bounded, four-lens Observational Valuation layer surface overlooked or non-market value without collapsing into gaming, AI-on-AI reflexivity, or social-credit surveillance?",
-      "summary": "Paired with Sovereign Digital Continuity (SDC) as its value-agnostic provenance substrate, Project Reciprocity (PR-001) and Observational Valuation (PR-OV) separate an unconditioned capabilities floor and three-tier compute architecture (Edge Inference, Federated Commons, Frontier Public-Interest Utility) from an optional, expiring, human-contestable valuation layer behind a strict one-way Human Dignity Firewall (RP-14). Retiring naive scalar sums (V = D + S), PR-OV evaluates public artifacts through four independent, non-collapsing lenses—Personal, Communal, Market, and Societal—across bounded temporal windows governed by Axioms 11–13.",
-      "grounding": "Built via 5s-research v1.2 (Gates G1–G4 audited against IERC Ethical Voice Charter v0.7.2) with 39 verified primary sources, six historical case dossiers (OpenSSL/Heartbleed, left-pad, Log4Shell, core-js, XZ Utils, Optimism Retro Funding R3–R6), and reproducible zero-dependency Python benchmarks. Honors registered-report honesty: on routine pre-disclosure OSS fragility (H1), a transparent 3-variable static civic heuristic tied PR-OV (1.00/1.00), pruning opaque AI-triage claims; in a non-strawman synthetic red-team (R1–R3, seed 42), unbounded AI-on-AI collapsed (95.0% attacker capture) while bounded PR-OV with random human-anchor audits held capture to 5.4% (100% quiet-infrastructure recall, Spearman ρ = +0.892).",
-      "motifs": [
-        "Human Dignity Firewall (RP-14) & Informal Anti-Coercion Shields",
-        "Three-Tier Compute Reality & Universal Access Floor",
-        "Four Independent Non-Collapsing Lenses (Personal · Communal · Market · Societal)",
-        "Axioms 11–13: Contextual Valuation, Mandatory Expiration, Human Accountability",
-        "Static Civic Heuristics vs. Adversarial Reflexivity & Human-Anchor Audits",
-        "Unscored Zones: Turning Sensors Off in Intimate Care & Stewardship"
-      ],
-      "standing": "Complete 5s-research v1.2 Working Edition (December 2026): Five Core Idea Essays, Verified Literature & Evidence Notebook, Reproducible Empirical & Synthetic Red-Team Report, Flagship Summation Paper (Stage 5A), Flagship Peer Defense Paper (Stage 5B), three Category 1 Visual Concept Plates, one Category 2 Technical Figure, and two strictly separated Category 3 Empirical/Synthetic Figures open in full here. Open field tests (F1–F3) remain required prior to any live deployment.",
-      "furtherStudy": [
-        "Capabilities approach, partial orderings, and commons governance (Sen, Ostrom, Paine, George, Van Parijs, Benkler)",
-        "Plural orders of worth and motivational crowding out (Boltanski & Thévenot, Anderson, Mauss, Polanyi, Titmuss, Gneezy & Rustichini)",
-        "Retroactive public goods funding, GDP-B, and inference deflation dynamics (Buterin & Floersch, Brynjolfsson et al., Stanford HAI 2025, Epoch AI 2025, Jevons, Baumol)",
-        "Goodhart multitasking distortion, Sybil limits, and AI-on-AI reflexivity / model collapse (Hayek, Arrow, Holmström & Milgrom, Soros, Douceur, Calvano et al., Shumailov et al.)"
-      ],
-      "publicFiles": [
-        {
-          "label": "01 — Legitimate Access to Machine Abundance & Value-Agnostic Reciprocity",
-          "path": "./public-works/reciprocity/01-legitimate-access-and-value-agnostic-reciprocity.md",
-          "kind": "md",
-          "note": "Start here · Seed Paper 1 (Focus 1): account inversion, dignity firewall & Plate 1"
-        },
-        {
-          "label": "02 — Observational Valuation Under Disruption",
-          "path": "./public-works/reciprocity/02-observational-valuation-under-disruption.md",
-          "kind": "md",
-          "note": "Seed Paper 2 (Focus 2) · retiring V=D+S, four lenses, Axioms 11–13 & Plate 3"
-        },
-        {
-          "label": "03 — Universal Basic Computational Access & the Compute-Tier Paradox",
-          "path": "./public-works/reciprocity/03-compute-tier-paradox-and-basic-compute.md",
-          "kind": "md",
-          "note": "Expansion Essay 3 · Edge/Federated/Frontier physics, Jevons rebound & Plate 2"
-        },
-        {
-          "label": "04 — The Human Dignity Firewall in Practice",
-          "path": "./public-works/reciprocity/04-human-dignity-firewall-in-practice.md",
-          "kind": "md",
-          "note": "Expansion Essay 4 · informal disclosure unraveling, crowding out & 4 agency anchors"
-        },
-        {
-          "label": "05 — Applied Casebook: OSS, Care Work & Creative Commons Under AI Deflation",
-          "path": "./public-works/reciprocity/05-applied-casebook-oss-care-commons.md",
-          "kind": "md",
-          "note": "Expansion Essay 5 · three contrasting domains & knowing where sensors stay OFF"
-        },
-        {
-          "label": "06 — Verified Literature & Evidence Notebook",
-          "path": "./public-works/reciprocity/06-literature-and-evidence-notebook.md",
-          "kind": "md",
-          "note": "Compendium · 39 verified works across 6 clusters & 6 historical case dossiers"
-        },
-        {
-          "label": "07 — Empirical Benchmarks & Adversarial Red-Team Report (Stage 3B)",
-          "path": "./public-works/reciprocity/07-empirical-benchmarks-and-redteam-report.md",
-          "kind": "md",
-          "note": "Reproducible H1/H2/R1–R3 benchmarks, ablations & Category 2/3 Figures"
-        },
-        {
-          "label": "08 — Flagship Summation Paper: Reciprocity Without Surveillance (Stage 5A)",
-          "path": "./public-works/reciprocity/08-summation-reciprocity-without-surveillance.md",
-          "kind": "md",
-          "note": "Outer-ready synthesis & conclusion · paired with Visual Concept Plates 1–3"
-        },
-        {
-          "label": "09 — Flagship Peer Defense Paper: Multi-Lens Observational Valuation (Stage 5B)",
-          "path": "./public-works/reciprocity/09-peer-defense-observational-valuation.md",
-          "kind": "md",
-          "note": "Formal armor · vector model, pruned claims, top 5 steelmanned objections & F1–F3"
-        }
-      ],
-      "tags": [
-        "project-reciprocity",
-        "observational-valuation",
-        "pr-001",
-        "pr-ov",
-        "human-dignity-firewall",
-        "universal-basic-compute",
-        "public-goods",
-        "reflexivity",
-        "5s-research"
-      ],
-      "stream": "sovereignty-economics",
-      "kicker": "PAPER SERIES / ECONOMIC ARCHITECTURE",
-      "shortQuestion": "Who decides what has value?",
-      "readMins": 16,
-      "featuredHero": true,
-      "heroOrder": 3,
-      "coverPlate": "./assets/reciprocity-plate-1-two-layer-ledger.jpg",
-      "plateFig": "Fig. 01 / Two-layer dignity firewall & four lenses",
-      "plates": [
-        {
-          "src": "./assets/reciprocity-plate-1-two-layer-ledger.jpg",
-          "fig": "Plate 1",
-          "caption": "Two-Layer Reciprocity Ledger & Human Dignity Firewall (RP-14)."
-        },
-        {
-          "src": "./assets/reciprocity-plate-2-compute-tier-gradient.jpg",
-          "fig": "Plate 2",
-          "caption": "Three-Tier Compute Gradient: Edge Inference, Federated Commons, Frontier Utility."
-        },
-        {
-          "src": "./assets/reciprocity-plate-3-four-lenses-time.jpg",
-          "fig": "Plate 3",
-          "caption": "Four Independent Non-Collapsing Valuation Lenses Across Bounded Windows."
-        },
-        {
-          "src": "./assets/reciprocity-fig-cat2-architecture.png",
-          "fig": "Fig. 2.1",
-          "caption": "PR-OV System Architecture & One-Way Provenance Boundary."
-        },
-        {
-          "src": "./assets/reciprocity-fig-cat3-verified-deflation-retropgf.png",
-          "fig": "Fig. 3.1",
-          "caption": "Empirical Benchmark: Inference Deflation & Retro Funding Comparison."
-        },
-        {
-          "src": "./assets/reciprocity-fig-cat3-synthetic-redteam-reflexivity.png",
-          "fig": "Fig. 3.2",
-          "caption": "Synthetic Red-Team: Unbounded AI Reflexivity vs. Human-Anchor Audits."
-        }
-      ]
-    },
-    {
-      "id": "OG-016",
-      "title": "Technological Covenant Theory (TCT)",
-      "subtitle": "Moral Architecture, Computational Sovereignty, Ethical Stack, and Teleological Grounding",
-      "format": "Paper Series",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "philosophical-ontological",
-      "stage": "working",
-      "disciplines": [
-        "Philosophy & Ontology",
-        "Intelligence & Technology",
-        "Theology & Formation"
-      ],
-      "question": "Toward what ultimate end must converging intelligent systems (AI, blockchain, quantum) be governed so that governance does not collapse into morally empty compliance theater?",
-      "summary": "A four-paper theoretical compendium uniting four interdependent requirements: Moral Architecture (P1: Insight–Integrity–Intention Triad), Material Substrate (P2: Computational Sovereignty & Quantum Stewardship), Operational Mechanisms (P3: Ethical Stack + Layer 5 Human-in-the-Loop of Meaning), and Teleological Grounding (P4: Human Flourishing, Virtue-Telos Framework, and Compassionate Innovation).",
-      "grounding": "Draws on Aristotelian eudaimonia, capability ethics (Sen, Nussbaum), virtue ethics (MacIntyre, Vallor), and covenantal moral theology — arguing that architecture + institutions + culture are required together because governance without telos optimizes the wrong proxies.",
-      "motifs": [
-        "Insight–Integrity–Intention Triad (P1)",
-        "Computational Sovereignty (P2)",
-        "Ethical Stack & Layer 5 of Meaning (P3)",
-        "Five Dimensions of Flourishing: Agency · Dignity · Growth · Belonging · Purpose (P4)",
-        "Virtue-Telos & Compassionate Innovation"
-      ],
-      "standing": "Complete four-paper theoretical canon (P1–P4) plus Unified Canon Glossary (v1.0) cross-referencing every construct — all five open editions readable directly here.",
-      "furtherStudy": [
-        "Teleological ethics and philosophy of technology",
-        "Technomoral virtues and institutional ethics boards",
-        "Limits of procedural and compliance-only AI frameworks"
-      ],
-      "publicFiles": [
-        {
-          "label": "Paper 1 — The Moral Architecture of TCT",
-          "path": "./public-works/tct/tct-p1-moral-architecture.md",
-          "kind": "md",
-          "note": "Insight–Integrity–Intention Triad"
-        },
-        {
-          "label": "Paper 2 — Computational Sovereignty and the Quantum Divide",
-          "path": "./public-works/tct/tct-p2-computational-sovereignty.md",
-          "kind": "md",
-          "note": "Material substrate & quantum stewardship"
-        },
-        {
-          "label": "Paper 3 — Operational Governance Architecture: The Ethical Stack",
-          "path": "./public-works/tct/tct-p3-operationalizing-governance.md",
-          "kind": "md",
-          "note": "Operational mechanisms & Layer 5 Human-in-the-Loop of Meaning"
-        },
-        {
-          "label": "Paper 4 — Teleological Grounding: Governing for Human Flourishing",
-          "path": "./public-works/tct/tct-p4-teleological-grounding.md",
-          "kind": "md",
-          "note": "Virtue-Telos & Compassionate Innovation"
-        },
-        {
-          "label": "TCT Unified Canon Glossary (v1.0)",
-          "path": "./public-works/tct/tct-unified-canon-glossary.md",
-          "kind": "md",
-          "note": "Cross-reference across P1–P4"
-        }
-      ],
-      "tags": [
-        "covenant",
-        "ethics",
-        "teleology",
-        "flourishing",
-        "tct",
-        "virtue"
-      ],
-      "stream": "intelligence-systems",
-      "kicker": "PHILOSOPHICAL CANON / TECH ETHICS",
-      "shortQuestion": "What keeps technological power faithful to human ends?",
-      "readMins": 20,
-      "coverPlate": "./assets/plate-tct-covenant.jpg",
-      "plateFig": "Fig. 01 / Five-layer ethical stack & covenantal telos",
-      "plates": [
-        {
-          "src": "./assets/plate-tct-covenant.jpg",
-          "fig": "Fig. 01",
-          "caption": "Technological Covenant Theory — Moral Architecture, Sovereignty, Ethical Stack & Teleological Grounding."
-        }
-      ]
-    },
-    {
-      "id": "OG-007",
-      "title": "Simil-Rarity Studies",
-      "subtitle": "Finding, Testing, and Applying Unexpected Cross-Domain Connections",
-      "format": "Paper Series & Field Guide",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "systems-conceptual",
-      "stage": "working",
-      "disciplines": [
-        "Intelligence & Technology",
-        "Human & Behavioral",
-        "Systems & Complexity"
-      ],
-      "question": "How can people, teams, and AI systems systematically find meaningful connections between distant fields—and reliably separate genuine working insight from metaphor, coincidence, and hindsight?",
-      "summary": "A practical, auditable framework for cross-domain discovery. Defines a 'simil-rarity' by three clear tests—domain distance, a working relational mapping, and a checkable consequence—while ruling out surface metaphor, chance correlation, textbook restatements, and hindsight stories. Pairs the Three-Plane workflow (Possibility → Filtering → Realization + Feedback) with real-world case tests and a trace-first, human-guided Simil-Rarity Engine blueprint.",
-      "grounding": "Integrates structure-mapping, insight psychology, abduction, cybernetic feedback, and human-guided AI research into one plain-language screening and discovery toolkit—insisting that an opaque origin never excuses an opaque test, and that risk quarantine and human authorization always override novelty.",
-      "motifs": [
-        "Three-Condition Test (Distance · Relational Mapping · Checkable Consequence)",
-        "Five Explicit Exclusions (Cutting Metaphor & Hindsight)",
-        "Three-Plane Workflow (Infinite · Probable · Actual + Feedback)",
-        "Documented Transfers, Decoys & Adversarial Stress Tests",
-        "Trace-First Simil-Rarity Engine & Human-Guided AI Guardrails"
-      ],
-      "standing": "5s-Research Working Edition Pack (December 22, 2026): Flagship Summation Paper, four Core Idea Papers, The Four Questions Practitioner Field Card, five extracted Visual Concept Plates, plus the Harmonized Public Edition of The Hidden Logic Book and earlier four-part Quick Guide. Independent human-reader testing (Examinations A & B) and comparative empirical trials remain explicitly marked pending.",
-      "furtherStudy": [
-        "Structure-mapping and cross-domain analogical transfer",
-        "Human-guided AI discovery and interpretability",
-        "Abductive hypothesis generation and decision traceability",
-        "Risk governance for emergent cross-domain systems"
-      ],
-      "publicFiles": [
-        {
-          "label": "5s Summation — Simil-Rarities: The Three Planes of Discovery & Judging Cross-Field Leaps",
-          "path": "./public-works/simil-rarities/5s-00-summation-paper.md",
-          "kind": "md",
-          "note": "Start here · Dec 22 5s Working Edition · includes Visual Concept Plates 1–5"
-        },
-        {
-          "label": "5s Idea Paper 1 — The Three Planes of Discovery",
-          "path": "./public-works/simil-rarities/5s-01-idea-paper-1-three-planes-of-discovery.md",
-          "kind": "md",
-          "note": "Infinite, Probable & Actual planes + Plates 1–2"
-        },
-        {
-          "label": "5s Idea Paper 2 — Two Black Boxes, One Discipline",
-          "path": "./public-works/simil-rarities/5s-02-idea-paper-2-two-black-boxes-one-discipline.md",
-          "kind": "md",
-          "note": "Human insight, probabilistic AI & 'Explore freely, judge strictly' + Plate 3"
-        },
-        {
-          "label": "5s Idea Paper 3 — When Distant Leaps Lie",
-          "path": "./public-works/simil-rarities/5s-03-idea-paper-3-when-distant-leaps-lie.md",
-          "kind": "md",
-          "note": "Failure boundaries, surface mirages & catching transfers that break + Plate 4"
-        },
-        {
-          "label": "5s Idea Paper 4 — From Real Connection to Right Action",
-          "path": "./public-works/simil-rarities/5s-04-idea-paper-4-from-real-connection.md",
-          "kind": "md",
-          "note": "Human stewardship, risk quarantine & authorization boundaries + Plate 4"
-        },
-        {
-          "label": "5s Field Card — The Four Questions Practitioner Guide",
-          "path": "./public-works/simil-rarities/5s-05-the-four-questions-practitioner-field-guide.md",
-          "kind": "md",
-          "note": "Compact desk reference for evaluating cross-field leaps"
-        },
-        {
-          "label": "Book — The Hidden Logic of Simil-Rarities (Harmonized Public Edition)",
-          "path": "./public-works/simil-rarities/05-the-hidden-logic-book.md",
-          "kind": "md",
-          "note": "Full narrative companion · 12 chapters, epilogue & verified appendices"
-        },
-        {
-          "label": "Companion Guide 01 — Core Concept & Quick Guide",
-          "path": "./public-works/simil-rarities/01-core-concept-and-three-plane-model.md",
-          "kind": "md",
-          "note": "Plain-language 3-condition test & exclusions"
-        },
-        {
-          "label": "Companion Guide 02 — Background, Origins & Intellectual Lineage",
-          "path": "./public-works/simil-rarities/02-background-origins-and-intellectual-lineage.md",
-          "kind": "md",
-          "note": "How the idea began & matured (2025–2026)"
-        },
-        {
-          "label": "Companion Guide 03 — Cases, Stress Tests & Evidence",
-          "path": "./public-works/simil-rarities/03-cases-stress-tests-and-evidence.md",
-          "kind": "md",
-          "note": "8 real transfers, 4 decoys & 2 stress tests"
-        },
-        {
-          "label": "Companion Guide 04 — Practical Application & The Simil-Rarity Engine",
-          "path": "./public-works/simil-rarities/04-practical-application-and-engine.md",
-          "kind": "md",
-          "note": "Trace-first SRE guardrails & governance"
-        }
-      ],
-      "tags": [
-        "cross-domain",
-        "analogy",
-        "discovery",
-        "simil-rarities",
-        "human-guided-ai",
-        "systems"
-      ],
-      "stream": "intelligence-systems",
-      "kicker": "5S WORKING EDITION / DISCOVERY SCIENCE",
-      "shortQuestion": "When is a distant leap insight—and when is it a mirage?",
-      "readMins": 14,
-      "featuredHero": true,
-      "heroOrder": 5,
-      "coverPlate": "./assets/simil-rarities-plate-1-three-planes.png",
-      "plateFig": "Fig. 01 / The Three Planes of Discovery",
-      "plates": [
-        {
-          "src": "./assets/simil-rarities-plate-1-three-planes.png",
-          "fig": "Plate 1",
-          "caption": "The Three Planes of Discovery: Infinite, Probable, and Actual."
-        },
-        {
-          "src": "./assets/simil-rarities-plate-2-distant-structure.png",
-          "fig": "Plate 2",
-          "caption": "Distant Structural Correspondence vs. Surface Mirage."
-        },
-        {
-          "src": "./assets/simil-rarities-plate-3-two-black-boxes.png",
-          "fig": "Plate 3",
-          "caption": "Two Black Boxes, One Discipline — Explore Freely, Judge Strictly."
-        },
-        {
-          "src": "./assets/simil-rarities-plate-4-failure-boundaries.png",
-          "fig": "Plate 4",
-          "caption": "Failure Boundaries & Human Stewardship Authorization."
-        },
-        {
-          "src": "./assets/simil-rarities-plate-5-signature-synthesis.png",
-          "fig": "Plate 5",
-          "caption": "Signature Synthesis Plate — Complete Simil-Rarities Arc."
-        }
-      ]
-    },
-    {
-      "id": "OG-017",
-      "title": "The Architecture of Enduring Control",
-      "subtitle": "Why Old Control Persists After Power Ends — and What Meaningful Agency Requires",
-      "format": "Paper Series",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "systems-conceptual",
-      "stage": "working",
-      "disciplines": [
-        "Systems & Complexity",
-        "Human & Behavioral",
-        "Economics & Civilization"
-      ],
-      "question": "Why can a person, family, community, or institution remain shaped by an old form of control even after that control has been removed — and how do we weigh evidence fairly to tell what the past still causes?",
-      "summary": "Anchored by a single clear conviction: taking away someone's power to control you does not automatically remove their influence; real change means removing unjust control and rebuilding the ability to direct your own life. Paper 2 (Intent and Effect) offers plain, even-handed evidentiary questions that work equally across colonial regimes, dictatorships, caste systems, controlling churches, or forced labor.",
-      "grounding": "Dedicated to plain-language rigor serving ordinary readers — refusing both extremes ('the past explains everything' and 'the past explains nothing') and committing to refine claims openly whenever evidence gives a clearer picture.",
-      "motifs": [
-        "Control Beyond Formal Orders",
-        "Intent vs. Enduring Effect",
-        "Fair Evidentiary Questions (Paper 2)",
-        "Different Bells (Paper 3)",
-        "Rebuilding Self-Directed Agency"
-      ],
-      "standing": "Six-paper series with a Master Outline & Glossary, stable Paper 2 manuscript (Intent and Effect, Oct 2026), Paper 3 (Different Bells), and Paper 4 working draft.",
-      "furtherStudy": [
-        "Institutional persistence and path dependence",
-        "Causal inference in historical and social analysis",
-        "Psychology of internalized control and agency recovery"
-      ],
-      "publicFiles": [
-        {
-          "label": "Master Outline & Glossary",
-          "path": "./public-works/enduring-control/master-outline-and-glossary.md",
-          "kind": "md",
-          "note": "Series anchor & communication standard"
-        },
-        {
-          "label": "Paper 2 — Intent and Effect: How to Tell What the Past Still Causes",
-          "path": "./public-works/enduring-control/paper-2-intent-and-effect.md",
-          "kind": "md",
-          "note": "Stable manuscript · Oct 2026"
-        },
-        {
-          "label": "Paper 3 — Different Bells",
-          "path": "./public-works/enduring-control/paper-3-different-bells.md",
-          "kind": "md",
-          "note": "Applied method examination"
-        }
-      ],
-      "tags": [
-        "control",
-        "agency",
-        "institutions",
-        "evidence",
-        "history",
-        "systems"
-      ],
-      "stream": "sovereignty-economics",
-      "kicker": "PAPER SERIES / SYSTEMS & HISTORY",
-      "shortQuestion": "Why does old control persist long after formal power ends?",
-      "readMins": 14
-    },
-    {
-      "id": "OG-011",
-      "title": "The Hitchhiker's Guide to Human Actuality",
-      "subtitle": "One Argument Told Three Times: Dissection, Philosophy, and Plain-Language Practice",
-      "format": "Essay Series",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "philosophical-ontological",
-      "stage": "developing",
-      "disciplines": [
-        "Philosophy & Ontology",
-        "Human & Behavioral",
-        "Intelligence & Technology"
-      ],
-      "question": "Why do we habitually confuse intelligence with wisdom, efficiency with goodness, information with understanding, and progress with flourishing — and how can a practical philosophy make those confusions correctable?",
-      "summary": "Structured as one argument told three times: Volume I (The Dissection) reads Douglas Adams closely to name what his comedy diagnoses; Volume II (The Treatise) defends a constructive philosophy of flourishing under technological uncertainty; Volume III hands those findings to ordinary readers. Opening essays explore 'Don't Panic: Hope as a Primary Function' and '42 & The Problem with Knowing Too Much.'",
-      "grounding": "Practical existential and epistemological philosophy written with literary warmth and zero academic pretension — keeping close reading honest before building constructive theses, objections, and lived practices.",
-      "motifs": [
-        "The Four Confusions (Intelligence/Wisdom · Efficiency/Goodness · Information/Understanding · Progress/Flourishing)",
-        "Hope as a Primary Function ('Don't Panic')",
-        "Answers Without Questions ('42')",
-        "Flourishing Under Technological Uncertainty"
-      ],
-      "standing": "Active three-volume architecture and essay series in development (Project Outline + Essays 1 & 2 open for reading and dialogue now).",
-      "furtherStudy": [
-        "Philosophy of hope, wisdom, and practical reason",
-        "Comedy and satire as philosophical diagnosis",
-        "Human meaning in an age of machine capability"
-      ],
-      "publicFiles": [
-        {
-          "label": "Project Outline — Three-Volume Architecture",
-          "path": "./public-works/human-actuality/project-outline.md",
-          "kind": "md",
-          "note": "The Four Confusions & Volume I–III spine"
-        },
-        {
-          "label": "Essay 1 — Don't Panic: Hope as a Primary Function",
-          "path": "./public-works/human-actuality/essay-01-dont-panic-hope.md",
-          "kind": "md",
-          "note": "Opening philosophical essay"
-        },
-        {
-          "label": "Essay 2 — The Problem with Knowing Too Much",
-          "path": "./public-works/human-actuality/essay-02-knowing-too-much.md",
-          "kind": "md",
-          "note": "42 & intelligence vs. wisdom"
-        }
-      ],
-      "tags": [
-        "philosophy",
-        "hope",
-        "wisdom",
-        "douglas-adams",
-        "human-actuality",
-        "essays"
-      ],
-      "stream": "ontology-philosophy",
-      "kicker": "ESSAY SERIES / PRACTICAL PHILOSOPHY",
-      "shortQuestion": "Why do we keep mistaking intelligence for wisdom?",
-      "readMins": 10,
-      "coverPlate": "./assets/plate-human-actuality.jpg",
-      "plateFig": "Fig. 01 / Armillary & compass of practical wisdom",
-      "plates": [
-        {
-          "src": "./assets/plate-human-actuality.jpg",
-          "fig": "Fig. 01",
-          "caption": "The Hitchhiker's Guide to Human Actuality — Hope, Wisdom & Flourishing."
-        }
-      ]
-    },
-    {
-      "id": "OG-008",
-      "title": "Apriori-Infinitude & the Null/Nox Calculus",
-      "subtitle": "Foundational Charter, Four-Strata Architecture, and Philosophical Foundations ('Of Infinite Sets and Their Probable Fields')",
-      "format": "Paper Series & Interactive Explorer",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "philosophical-ontological",
-      "stage": "working",
-      "disciplines": [
-        "Philosophy & Ontology",
-        "Systems & Complexity"
-      ],
-      "question": "How do finite, bounded realities arise, stabilize, and maintain intelligibility and equilibrium within an unbounded ontological horizon?",
-      "summary": "Consolidates three working manuscripts under schema RD-010.1: Part I (Foundational Charter — normative scope, epistemic standards, finite mathematical core, five research planes), Part II (Four-Strata Architecture — formal bridge across Strata 0–3 and Planes P1–P5), and Part III (Philosophical Foundations — intelligibility, pre-observational possibility, structured accommodation, comparative ancestry, and red-team objections).",
-      "grounding": "Strict claim-level epistemic discipline tagging every proposition explicitly as [P] mathematically proven under stated assumptions, [N] numerically verified, [C] conceptual, or [Open] not yet established — pending independent Mathematical Proof Ledger verification.",
-      "motifs": [
-        "Four-Strata Architecture (Strata 0–3)",
-        "Five Research Planes (P1–P5)",
-        "Bounded Localization & Compensatory Equilibrium",
-        "Epistemic Tagging ([P] · [N] · [C] · [Open])",
-        "Pre-Observational Possibility & Intelligibility"
-      ],
-      "standing": "Working Open Edition (December 2026): Complete 5s-research Stage 1-5A public suite (four Idea Papers, Flagship Summation Paper, and verified interactive 4-Regime & Nox Explorer) alongside Reconciled Working Monograph RD-010.1, paired with formal Stage 5B Peer Defense NN-C01.",
-      "furtherStudy": [
-        "Philosophy of mathematics and ontology of finitude",
-        "Equilibrium, constraint intervals, and composable Markov kernels",
-        "Formal foundations of emergence and intelligibility"
-      ],
-      "publicFiles": [
-        {
-          "label": "Interactive — The 4-Regime & Nox Explorer",
-          "path": "./public-works/null-nox/null-nox-4-regime-explorer.html",
-          "kind": "html",
-          "note": "Live 4-regime simulator, presets & CX-P5-001 / M1 transfer traps"
-        },
-        {
-          "label": "01 — Between Brittle Limits and Anything Goes",
-          "path": "./public-works/null-nox/01-between-brittle-limits-and-anything-goes.md",
-          "kind": "md",
-          "note": "Start here · Idea Paper 1: founding problem, 4 strata & 4 regimes"
-        },
-        {
-          "label": "02 — What Survives the Jump? (Transfer Boundaries)",
-          "path": "./public-works/null-nox/02-what-survives-the-jump.md",
-          "kind": "md",
-          "note": "Idea Paper 2 · P2 dynamics, P3 continuous, P4 quantum & P5 coarse-graining"
-        },
-        {
-          "label": "03 — Verification, Budgets, and the AI Frontier",
-          "path": "./public-works/null-nox/03-verification-budgets-and-ai-frontier.md",
-          "kind": "md",
-          "note": "Idea Paper 3 · 3-layer monitor, galactic limits, hard safety & IAWA"
-        },
-        {
-          "label": "04 — Putting Null/Nox to Work (Practical Playbook)",
-          "path": "./public-works/null-nox/04-putting-null-nox-to-work.md",
-          "kind": "md",
-          "note": "Idea Paper 4 · Worked 5-state numbers, 5 design rules & domain playbooks"
-        },
-        {
-          "label": "05 — Flagship Summation Paper (Stage 5A)",
-          "path": "./public-works/null-nox/05-summation-bounded-adaptation-and-transfer-boundaries.md",
-          "kind": "md",
-          "note": "Unified synthesis · paired with NN-C01 Stage 5B Peer Defense"
-        },
-        {
-          "label": "RD-010.1 — Foundational Charter, Four-Strata Architecture & Philosophical Foundations",
-          "path": "./public-works/null-nox/apriori-infinitude-null-nox-rd-010.1.md",
-          "kind": "md",
-          "note": "Reconciled working monograph · Nov 2026"
-        }
-      ],
-      "tags": [
-        "ontology",
-        "metaphysics",
-        "mathematics",
-        "equilibrium",
-        "null-nox",
-        "apriori-infinitude"
-      ],
-      "stream": "ontology-philosophy",
-      "kicker": "INTERACTIVE ESSAY / 01 — 05",
-      "shortQuestion": "How do bounded systems adapt without collapsing?",
-      "readMins": 14,
-      "interactiveSpotlight": true,
-      "coverPlate": "./assets/null-nox-plate-2-four-regimes.jpg",
-      "plateFig": "Fig. 02 / Four regimes of bounded adaptation",
-      "plates": [
-        {
-          "src": "./assets/null-nox-plate-1-four-strata.jpg",
-          "fig": "Plate 1",
-          "caption": "The Four Epistemic Strata of Apriori-Infinitude."
-        },
-        {
-          "src": "./assets/null-nox-plate-2-four-regimes.jpg",
-          "fig": "Plate 2",
-          "caption": "The Four Regimes of Bounded Adaptation & Compensatory Equilibrium."
-        },
-        {
-          "src": "./assets/null-nox-plate-3-transfer-boundaries.jpg",
-          "fig": "Plate 3",
-          "caption": "Cross-Plane Transfer Boundaries (P2–P5) & Verification Budgets."
-        }
-      ]
-    },
-    {
-      "id": "OG-010",
-      "title": "Experientially Integrative Theology (EIT)",
-      "subtitle": "Working Charter of Theological Identity, Convictions, Anthropology, and Scholarly Method",
-      "format": "Charter",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "theological-formational",
-      "stage": "working",
-      "disciplines": [
-        "Theology & Formation",
-        "Philosophy & Ontology",
-        "Human & Behavioral"
-      ],
-      "question": "How do God's revelation, disciplined understanding, lived human experience, and whole-person formation in Christ cohere in faithful scholarship and embodied life?",
-      "summary": "Defines Experientially Integrative Theology as a Scripture-governed, historically attentive, and interdisciplinary approach to theological inquiry shaped by military service, leadership, chaplaincy, missionary work, pastoral ministry, and scholarship. Includes the Working Charter (v0.1), Personal Statement of Theological Identity, and Experientially Integrative Anthropology.",
-      "grounding": "Explicitly framed as a living scholarly charter — not a denominational confession, an exhaustive systematic theology, or a claim to have founded a new school — treating scholarship itself as a form of discipleship.",
-      "motifs": [
-        "Scripture-Governed Integrative Inquiry",
-        "Revelation · Understanding · Experience · Embodiment",
-        "Experientially Integrative Anthropology",
-        "Practitioner-Theologian Posture",
-        "Scholarship as Discipleship"
-      ],
-      "standing": "Working Draft v0.1 (November 2026) with companion Identity Statement and Anthropology texts available directly in the Open Reader.",
-      "furtherStudy": [
-        "Theological epistemology and historical theology",
-        "Biblical anthropology and whole-person formation",
-        "Dialogue between theology, chaplaincy, and behavioral sciences"
-      ],
-      "publicFiles": [
-        {
-          "label": "EIT Working Theological Charter (v0.1)",
-          "path": "./public-works/eit/eit-working-charter-v0.1.md",
-          "kind": "md",
-          "note": "Nov 24, 2026 · Core charter"
-        },
-        {
-          "label": "Personal Statement of Theological Identity & Scholarly Methodology",
-          "path": "./public-works/eit/theological-identity-and-methodology.md",
-          "kind": "md",
-          "note": "Methodological convictions"
-        },
-        {
-          "label": "Experientially Integrative Anthropology",
-          "path": "./public-works/eit/experientially-integrative-anthropology.md",
-          "kind": "md",
-          "note": "Companion anthropological study"
-        }
-      ],
-      "tags": [
-        "theology",
-        "anthropology",
-        "revelation",
-        "formation",
-        "eit",
-        "charter"
-      ],
-      "stream": "theology-formation",
-      "kicker": "WORKING CHARTER / THEOLOGY",
-      "shortQuestion": "How do revelation, understanding, and lived experience cohere?",
-      "readMins": 12,
-      "coverPlate": "./assets/plate-formation-olive.jpg",
-      "plateFig": "Fig. 01 / Integrative rootedness in embodied life",
-      "plates": [
-        {
-          "src": "./assets/plate-formation-olive.jpg",
-          "fig": "Fig. 01",
-          "caption": "Experientially Integrative Theology — Scholarship as Discipleship."
-        }
-      ]
-    },
-    {
-      "id": "OG-005",
-      "title": "Trinamic Formation & Gospel-Centered Community",
-      "subtitle": "From Seeker to Disciple: Growing in Christ and Helping Others Grow",
-      "format": "Guide",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "theological-formational",
-      "stage": "working",
-      "disciplines": [
-        "Theology & Formation",
-        "Leadership & Organization",
-        "Human & Behavioral"
-      ],
-      "question": "How does Christian formation unfold when identity in Christ precedes ministry activity and discipleship grows through recurring layers of discovery, refinement, and integration?",
-      "summary": "Unites the GCC Theological & Formational Foundations ('the gospel is God's invitation to come home; identity before activity') with the practical GCC Discipleship Framework (Draft 4.5), presenting the Trinamic architecture and 'Layers, Not Levels' model for multiplying gospel-centered communities.",
-      "grounding": "Rooted in historic gospel convictions, grace through faith rather than institutional performance, and practical mentorship for ordinary believers and small churches.",
-      "motifs": [
-        "Identity Before Activity",
-        "Trinamic Architecture (Discovery · Refinement · Integration)",
-        "Layers, Not Levels",
-        "Decorating the Invitation Through Love & Truth",
-        "Mentorship & Missional Reproduction"
-      ],
-      "standing": "Draft 4.5 (Copyediting) + Founding Theological & Formational Archive (2015–2026), both open for direct reading.",
-      "furtherStudy": [
-        "Practical theology of spiritual formation and mentorship",
-        "Missional ecclesiology and small-church vitality",
-        "Relational discipleship vs. programmatic models"
-      ],
-      "publicFiles": [
-        {
-          "label": "GCC Theological & Formational Foundations (2015–2026)",
-          "path": "./public-works/gcmc/gcc-theological-foundations.md",
-          "kind": "md",
-          "note": "Biblical convictions & shared life"
-        },
-        {
-          "label": "Growing in Christ & Helping Others Grow (Draft 4.5)",
-          "path": "./public-works/gcmc/growing-in-christ-draft-4.5.md",
-          "kind": "md",
-          "note": "Complete GCC Discipleship Framework"
-        }
-      ],
-      "tags": [
-        "discipleship",
-        "ecclesiology",
-        "trinamic",
-        "community",
-        "gcmc",
-        "guide"
-      ],
-      "stream": "theology-formation",
-      "kicker": "FORMATION GUIDE / ECCLESIOLOGY",
-      "shortQuestion": "Can a community grow by design without becoming a machine?",
-      "readMins": 15,
-      "coverPlate": "./assets/plate-formation-olive.jpg",
-      "plateFig": "Fig. 01 / Deep-rooted community & trinamic growth",
-      "plates": [
-        {
-          "src": "./assets/plate-formation-olive.jpg",
-          "fig": "Fig. 01",
-          "caption": "Trinamic Formation — Identity Before Activity, Layers Not Levels."
-        }
-      ]
-    },
-    {
-      "id": "OG-018",
-      "title": "Core Identity Revolution (CORE · V)",
-      "subtitle": "Know What Matters. Choose Your Direction. Put It Into Practice.",
-      "format": "Book",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "theological-formational",
-      "stage": "completed",
-      "disciplines": [
-        "Human & Behavioral",
-        "Philosophy & Ontology",
-        "Leadership & Organization"
-      ],
-      "question": "How can ordinary people clarify their core identity, anchor their decisions in lived values, and translate conviction into steady daily practice?",
-      "summary": "A complete CORE · V Field Guide and Living Workbook organized around five enduring pillars — Values, Truth, Adaptability, Community, and Growth — pairing narrative vignettes with structured personal reflection exercises.",
-      "grounding": "Explicitly framed as developmental education (not clinical therapy or counseling), honoring personal ownership of one's reflections and practical formation in everyday life.",
-      "motifs": [
-        "Values · Truth · Adaptability · Community · Growth",
-        "CORE · V Field Guide & Living Workbook",
-        "LifePrint Reflection Practice",
-        "Identity-Driven Direction"
-      ],
-      "standing": "Print Edition 1.0 review draft (October 2026, 5.5 × 8 in color interior) available directly in the Open Reader as a readable/downloadable PDF.",
-      "furtherStudy": [
-        "Personal identity formation and values clarification",
-        "Adult developmental education and habit formation",
-        "Cohort-based reflective learning"
-      ],
-      "publicFiles": [
-        {
-          "label": "Core Identity Revolution — Field Guide & Living Workbook (PDF)",
-          "path": "./public-works/core-identity-revolution/core-identity-revolution-book.pdf",
-          "kind": "pdf",
-          "note": "Print Edition 1.0 · Review draft · Oct 2026"
-        }
-      ],
-      "tags": [
-        "identity",
-        "values",
-        "workbook",
-        "core-v",
-        "book",
-        "formation"
-      ],
-      "stream": "theology-formation",
-      "kicker": "FIELD GUIDE & BOOK / FORMATION",
-      "shortQuestion": "How do lived values anchor everyday human direction?",
-      "readMins": 25
-    },
-    {
-      "id": "OG-020",
-      "title": "Healing a Collective Trauma — Companion Papers",
-      "subtitle": "The Self-Made Inheritance & The Price of the Victim's Crown",
-      "format": "Paper Series",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "philosophical-ontological",
-      "stage": "working",
-      "disciplines": [
-        "Human & Behavioral",
-        "Philosophy & Ontology",
-        "Culture & Language"
-      ],
-      "question": "How do communities heal from real historical injury while building enduring agency — without allowing a real wound to become an identity-trapping crown?",
-      "summary": "Two rigorous companion papers forming the intellectual spine of the book's 'Unfair Mandate': Paper I (The Self-Made Inheritance) examines agency, work, dignity, and Black capacity through Douglass, Washington, Du Bois, and modern mobility research; Paper II (The Price of the Victim's Crown) examines moral authority, incentives, and agency recovery through Sowell, Shelby Steele, Loury, and Claude Steele.",
-      "grounding": "Disciplined intellectual honesty: both papers argue a clear thesis and deliberately close by presenting the strongest objections against their own case.",
-      "motifs": [
-        "The Unfair Mandate",
-        "The Self-Made Inheritance (Capacity & Dignity)",
-        "The Price of the Victim's Crown (Agency & Incentives)",
-        "Steel-Manning Strongest Objections"
-      ],
-      "standing": "Complete Companion Papers PDF available directly in the Open Reader alongside ongoing main-book manuscript work.",
-      "furtherStudy": [
-        "Intellectual history of agency, dignity, and social capital",
-        "Self-efficacy, locus of control, and collective resilience",
-        "Ethics of historical repair and forward agency"
-      ],
-      "publicFiles": [
-        {
-          "label": "Healing a Collective Trauma — Companion Papers I & II (PDF)",
-          "path": "./public-works/healing-collective-trauma/companion-papers.pdf",
-          "kind": "pdf",
-          "note": "Complete companion papers"
-        }
-      ],
-      "tags": [
-        "agency",
-        "dignity",
-        "trauma",
-        "culture",
-        "moral-authority",
-        "essays"
-      ],
-      "stream": "ontology-philosophy",
-      "kicker": "COMPANION PAPERS / CULTURAL ETHICS",
-      "shortQuestion": "How do communities heal injury without losing agency?",
-      "readMins": 16
-    },
-    {
-      "id": "OG-019",
-      "title": "The Ownership Continuum (MotivOS)",
-      "subtitle": "From External Control to Internal Stewardship in Leadership and Work",
-      "format": "Book",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "systems-conceptual",
-      "stage": "developing",
-      "disciplines": [
-        "Leadership & Organization",
-        "Human & Behavioral",
-        "Systems & Complexity"
-      ],
-      "question": "Why do the same leadership behaviors inspire one person, overwhelm another, and frustrate a third — even when all three are capable and committed?",
-      "summary": "Shifts leadership from asking 'how much motivation does someone have?' to 'where does their motivation come from?' Maps two parallel progressions: the contributor's movement (Participation → Contribution → Ownership → Stewardship) matched with the leader's posture (Direct → Coach → Empower → Commission).",
-      "grounding": "Disciplined chapter architecture: every chapter asks what existing leadership literature already solves well, what remains unexplained, and how MotivOS explains that specific gap — arguing for a different axis rather than claiming superiority.",
-      "motifs": [
-        "Participation → Contribution → Ownership → Stewardship",
-        "Direct → Coach → Empower → Commission",
-        "Source of Motivation vs. Amount of Motivation",
-        "MotivOS Architecture"
-      ],
-      "standing": "Complete Table of Contents, chapter discipline, and research parking-lot architecture available in the Open Reader while manuscript drafting progresses.",
-      "furtherStudy": [
-        "Self-determination theory and motivational internalization",
-        "Situational leadership and autonomy-supportive management",
-        "Stewardship theory in organizational life"
-      ],
-      "publicFiles": [
-        {
-          "label": "The Ownership Continuum — Full Table of Contents & Spine",
-          "path": "./public-works/ownership-continuum/table-of-contents.md",
-          "kind": "md",
-          "note": "Book architecture & chapter discipline"
-        },
-        {
-          "label": "MotivOS Research Grounding & Future Architecture",
-          "path": "./public-works/ownership-continuum/research-grounding.md",
-          "kind": "md",
-          "note": "Model notes & progression matrices"
-        }
-      ],
-      "tags": [
-        "leadership",
-        "motivation",
-        "ownership",
-        "stewardship",
-        "motivos",
-        "book"
-      ],
-      "stream": "organizations-culture",
-      "kicker": "BOOK ARCHITECTURE / LEADERSHIP",
-      "shortQuestion": "Where does human motivation actually come from?",
-      "readMins": 11
-    },
-    {
-      "id": "OG-003",
-      "title": "Human Capacity Architecture (CAA)",
-      "subtitle": "Protocol, Simulated Dry Run, and Practitioner Toolkit (v1.2.1)",
-      "format": "Program",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "empirical-applied",
-      "stage": "developing",
-      "disciplines": [
-        "Human & Behavioral",
-        "Leadership & Organization",
-        "Systems & Complexity"
-      ],
-      "question": "How do organizations convert the human capability they already employ into useful, sustainable organizational capability by removing structural friction across Capacity, Access, Agency, and Alignment?",
-      "summary": "Operationalizes the Capacity → Access → Agency → Evidence → Alignment → Development → Contribution → Multiplication chain through a repeatable team diagnostic workshop, Capacity Recovery protocol, and dependency-confirmed Utility Trap safeguards.",
-      "grounding": "Explicit pre-pilot methodological honesty: the v1.0 Complete Study Report documents a simulated dry run checking internal decision logic only — explicitly stating it does not report live participant data or claim psychometric validity yet.",
-      "motifs": [
-        "Capacity–Access–Alignment (CAA v1.2.1)",
-        "Developmental vs. Structural Friction",
-        "Capacity Release vs. True Capacity Recovery",
-        "Utility Trap Protocol (Dependency-Confirmed)"
-      ],
-      "standing": "Gate 1 — Pre-Pilot Feasibility & Measurement (October 2026). Full Study Report PDF and Practitioner Toolkit v1.2.1 are open for inspection and pilot adaptation.",
-      "furtherStudy": [
-        "Work design, structural empowerment, and bottleneck diagnostics",
-        "Discriminant validity in organizational assessment protocols",
-        "Human capability utilization without employee labeling"
-      ],
-      "publicFiles": [
-        {
-          "label": "HCA Complete Study Report v1.0 (PDF)",
-          "path": "./public-works/hca/hca-complete-study-report-v1.0.pdf",
-          "kind": "pdf",
-          "note": "Gate 1 pre-pilot report & simulated dry run"
-        },
-        {
-          "label": "CAA Practitioner Toolkit v1.2.1 (Workshop & Protocol)",
-          "path": "./public-works/hca/caa-practitioner-toolkit-v1.2.1.md",
-          "kind": "md",
-          "note": "Facilitator guide, workbook & scoring design"
-        }
-      ],
-      "tags": [
-        "human-capacity",
-        "work-design",
-        "alignment",
-        "diagnostics",
-        "caa",
-        "program"
-      ],
-      "stream": "organizations-culture",
-      "kicker": "DIAGNOSTIC PROGRAM / ORGANIZATIONS",
-      "shortQuestion": "What blocks capable people from turning skill into contribution?",
-      "readMins": 15
-    },
-    {
-      "id": "OG-002",
-      "title": "Linguistic Cultural Resilience",
-      "subtitle": "Language, Dynamic Continuity, and the Persistence of Jewish Cultural Identity",
-      "format": "Monograph",
-      "year": "2026",
-      "visibility": "public",
-      "inquiryMode": "empirical-applied",
-      "stage": "working",
-      "disciplines": [
-        "Culture & Language",
-        "Systems & Complexity",
-        "Theology & Formation"
-      ],
-      "question": "Can an identity-bearing language remain culturally consequential — carrying authority, transmitting inherited material, and generating new expression — long after it ceases to be a community's everyday vernacular?",
-      "summary": "Challenges the vernacular-only vitality yardstick (Fishman, 1991) through the Hebrew case, developing Dynamic Continuity, Core-Periphery Functional Migration, and a four-dimensional resilience model to explain how sacred/authoritative and vernacular languages coevolve across centuries of dispersion.",
-      "grounding": "Historical-comparative sociolinguistic methodology with explicit source-authority testing; framed transparently as a non-exclusive mechanism inviting comparative tests against Armenian, Irish, Welsh, and Occitan cases.",
-      "motifs": [
-        "Beyond Vernacular-Only Vitality (Fishman Critique)",
-        "Language as Cultural Infrastructure",
-        "Dynamic Continuity",
-        "Core-Periphery Functional Migration"
-      ],
-      "standing": "Draft Chapters 1–4 (Introduction, Literature Review, Methodology, Findings I) open for reading directly here; comparative non-Hebrew case tests planned next.",
-      "furtherStudy": [
-        "Comparative diaspora sociolinguistics (Armenian, Irish, Welsh, Occitan)",
-        "Reversing language shift and sacred-vernacular diglossia",
-        "Cultural transmission across generational disruption"
-      ],
-      "publicFiles": [
-        {
-          "label": "Chapter 1 — Introduction",
-          "path": "./public-works/linguistic-cultural-resilience/chapter-1-introduction.md",
-          "kind": "md",
-          "note": "Premise & critique of vernacular-only yardstick"
-        },
-        {
-          "label": "Chapter 2 — Literature Review",
-          "path": "./public-works/linguistic-cultural-resilience/chapter-2-literature-review.md",
-          "kind": "md",
-          "note": "Sociolinguistic & cultural-persistence lineage"
-        },
-        {
-          "label": "Chapter 3 — Methodology",
-          "path": "./public-works/linguistic-cultural-resilience/chapter-3-methodology.md",
-          "kind": "md",
-          "note": "Historical-comparative & source-authority protocol"
-        },
-        {
-          "label": "Chapter 4 — Findings I",
-          "path": "./public-works/linguistic-cultural-resilience/chapter-4-findings.md",
-          "kind": "md",
-          "note": "Initial analysis of the Hebrew case"
-        }
-      ],
-      "tags": [
-        "sociolinguistics",
-        "culture",
-        "hebrew",
-        "resilience",
-        "continuity"
-      ],
-      "stream": "organizations-culture",
-      "kicker": "SOCIOLINGUISTIC MONOGRAPH / CULTURE",
-      "shortQuestion": "How does a language survive centuries without everyday speech?",
-      "readMins": 18,
-      "coverPlate": "./assets/plate-linguistic-cyanotype.jpg",
-      "plateFig": "Fig. 01 / Dynamic continuity & branching cultural roots",
-      "plates": [
-        {
-          "src": "./assets/plate-linguistic-cyanotype.jpg",
-          "fig": "Fig. 01",
-          "caption": "Cyanotype Plate — Core-Periphery Functional Migration & Cultural Persistence."
-        }
-      ]
-    },
-    {
-      "id": "OG-001",
-      "title": "Leader-Enacted Strategic Planning (Nonprofit Efficiency)",
-      "subtitle": "Operational Efficiency Outcomes in Strategic Planning Implemented by Nonprofit Leaders",
-      "format": "Doctoral Study",
-      "year": "2025",
-      "visibility": "public",
-      "inquiryMode": "empirical-applied",
-      "stage": "completed",
-      "disciplines": [
-        "Leadership & Organization",
-        "Systems & Complexity"
-      ],
-      "question": "How does transformational servant leadership influence Leader-Enacted Strategic Planning (LESP) and operational efficiency within a resource-constrained, volunteer-based nonprofit organization?",
-      "summary": "Qualitative single-case doctoral study (Liberty University DSL capstone) examining Abundance Land & Life (ALL-In) in the Philippines via 12 leader interviews, 15 stakeholder surveys, and 48 archival documents (2021–2024). Finds that transformational servant leadership builds deep trust and mission alignment, yet can inadvertently limit capacity through responsibility concentration unless paired with relational, non-bureaucratic systems.",
-      "grounding": "Triangulated qualitative single-case design (QDA Miner thematic coding, 8 primary themes). Explicitly scoped per doctoral capstone boundaries: single-organization study not claimed as statistically generalizable to all nonprofits.",
-      "motifs": [
-        "Leader-Enacted Strategic Planning (LESP)",
-        "Transformational Servant Leadership Paradox",
-        "Mission-Centered vs. Corporate Efficiency",
-        "Eight Empirical Nonprofit Planning Themes"
-      ],
-      "standing": "Doctoral Research Project capstone manuscript (DSL, Liberty University School of Business) readable in full here as the empirical anchor of the leadership & OD thread.",
-      "furtherStudy": [
-        "Multi-case comparative studies of volunteer-driven nonprofits",
-        "Relational systematization in mission-driven institutions",
-        "Leadership capacity concentration and delegation"
-      ],
-      "publicFiles": [
-        {
-          "label": "Doctoral Research Project — Full Manuscript (ADRP)",
-          "path": "./public-works/adrp-lesp/lesp-doctoral-study.md",
-          "kind": "md",
-          "note": "Qualitative single-case study · Liberty University DSL"
-        }
-      ],
-      "tags": [
-        "leadership",
-        "nonprofit",
-        "strategic-planning",
-        "doctoral",
-        "lesp",
-        "philippines"
-      ],
-      "stream": "organizations-culture",
-      "kicker": "DOCTORAL STUDY / NONPROFIT LEADERSHIP",
-      "shortQuestion": "When does servant leadership unintentionally bottleneck a mission?",
-      "readMins": 30
-    }
-  ],
-  "connections": [
-    {
-      "from": "OG-016",
-      "to": "OG-009",
-      "type": "interdisciplinary",
-      "note": "TCT's teleological grounding in human flourishing and the Insight–Integrity–Intention Triad directly underpins Intelligence Ecology's noncompensable Tier 1 dignity gates."
-    },
-    {
-      "from": "OG-007",
-      "to": "OG-009",
-      "type": "interdisciplinary",
-      "note": "Simil-Rarity cross-domain discovery provides an epistemological mechanism for how computational layers uncover transferable intelligence patterns across distant fields."
-    },
-    {
-      "from": "OG-008",
-      "to": "OG-007",
-      "type": "interdisciplinary",
-      "note": "Both examine how structured coherence and emergence arise under constraint — Null/Nox ontologically, Simil-Rarities cognitively."
-    },
-    {
-      "from": "OG-011",
-      "to": "OG-009",
-      "type": "interdisciplinary",
-      "note": "Human Actuality's four confusions (intelligence vs. wisdom, efficiency vs. goodness) explain in plain philosophy why IERC refuses to equate raw compute with human flourishing."
-    },
-    {
-      "from": "OG-017",
-      "to": "OG-009",
-      "type": "intradisciplinary",
-      "note": "Enduring Control's analysis of how systems preserve influence after formal authority ends informs IERC's safeguards against vendor lock-in and institutional capture."
-    },
-    {
-      "from": "OG-017",
-      "to": "OG-020",
-      "type": "interdisciplinary",
-      "note": "Enduring Control supplies the fair evidentiary framework for telling what past harm still causes; Healing a Collective Trauma explores how people reclaim agency without turning a wound into a crown."
-    },
-    {
-      "from": "OG-010",
-      "to": "OG-005",
-      "type": "intradisciplinary",
-      "note": "Experientially Integrative Theology provides the Scripture-governed method and anthropology lived out practically in Trinamic Formation and GCMC."
-    },
-    {
-      "from": "OG-016",
-      "to": "OG-010",
-      "type": "interdisciplinary",
-      "note": "TCT's covenantal ethics and virtue-telos posture share the same theological-philosophical root of relational faithfulness articulated in EIT."
-    },
-    {
-      "from": "OG-011",
-      "to": "OG-010",
-      "type": "interdisciplinary",
-      "note": "Human Actuality's exploration of hope and lived wisdom converses directly with EIT's integration of revealed truth, understanding, and embodied life."
-    },
-    {
-      "from": "OG-018",
-      "to": "OG-005",
-      "type": "intradisciplinary",
-      "note": "Core Identity Revolution translates identity-before-activity into a structured Values–Truth–Adaptability–Community–Growth living workbook."
-    },
-    {
-      "from": "OG-018",
-      "to": "OG-019",
-      "type": "interdisciplinary",
-      "note": "CORE · V clarifies personal identity and values; The Ownership Continuum traces how internally anchored motivation grows from participation into stewardship."
-    },
-    {
-      "from": "OG-019",
-      "to": "OG-003",
-      "type": "interdisciplinary",
-      "note": "The Ownership Continuum examines internal vs. external motivation while Human Capacity Architecture diagnoses the structural friction that blocks capable people from acting."
-    },
-    {
-      "from": "OG-001",
-      "to": "OG-003",
-      "type": "intradisciplinary",
-      "note": "The doctoral study's finding that servant leadership can inadvertently concentrate responsibility directly motivates HCA's Capacity–Access–Alignment diagnostic."
-    },
-    {
-      "from": "OG-001",
-      "to": "OG-019",
-      "type": "interdisciplinary",
-      "note": "LESP's tension between relational trust and systematic execution connects directly to MotivOS's shift from directing to empowering and commissioning."
-    },
-    {
-      "from": "OG-002",
-      "to": "OG-005",
-      "type": "interdisciplinary",
-      "note": "Dynamic Continuity in linguistic-cultural survival parallels how living faith communities preserve core gospel identity while adapting across generations."
-    },
-    {
-      "from": "OG-021",
-      "to": "OG-009",
-      "type": "interdisciplinary",
-      "note": "Sovereign Digital Continuity operationalizes Intelligence Ecology's noncompensable Tier 1 dignity and safety gates at the personal identity and AI-agent delegation layer."
-    },
-    {
-      "from": "OG-021",
-      "to": "OG-016",
-      "type": "interdisciplinary",
-      "note": "TCT's Computational Sovereignty (P2) and Layer 5 Human-in-the-Loop of Meaning (P3) supply the moral architecture grounding SDC's human continuity root and dignity firewall."
-    },
-    {
-      "from": "OG-021",
-      "to": "OG-017",
-      "type": "intradisciplinary",
-      "note": "Enduring Control diagnoses how institutional influence outlives formal authority; SDC diagnoses open-protocol recentralization and builds credible exit and discontinuity boundaries."
-    },
-    {
-      "from": "OG-021",
-      "to": "OG-002",
-      "type": "interdisciplinary",
-      "note": "Linguistic Cultural Resilience's Dynamic Continuity across institutional dispersion parallels SDC's separation of enduring continuity roots from transient platforms and active keys."
-    },
-    {
-      "from": "OG-022",
-      "to": "OG-021",
-      "type": "intradisciplinary",
-      "note": "Bidirectional companion pair: SDC (OG-021) supplies the value-agnostic KERI/VC 2.0/BBS provenance substrate and contextual discontinuity boundary beneath PR-001's Human Dignity Firewall (RP-14) and PR-OV's bounded four-lens valuation (OG-022); both independently corroborate socio-legal anti-unraveling firewalls and share Field Test F3 (reconciling pairwise unlinkability with Sybil/lineage defense)."
-    },
-    {
-      "from": "OG-022",
-      "to": "OG-009",
-      "type": "interdisciplinary",
-      "note": "IERC's noncompensable Tier-1 Human Dignity and Safety gates (Ethical Voice Charter v0.7.2) directly anchor PR-001's Human Dignity Firewall (RP-14) and four agency-anchor protections."
-    },
-    {
-      "from": "OG-022",
-      "to": "OG-008",
-      "type": "interdisciplinary",
-      "note": "Null/Nox's priced compensatory equilibrium and cross-plane transfer boundaries parallel PR-OV's refusal to collapse four independent valuation lenses into one composite scalar."
-    },
-    {
-      "from": "OG-022",
-      "to": "OG-017",
-      "type": "intradisciplinary",
-      "note": "The Architecture of Enduring Control diagnoses post-authority institutional capture—informing PR-001's three-tier compute governance and anti-unraveling non-disclosure shields."
-    },
-    {
-      "from": "OG-023",
-      "to": "OG-009",
-      "type": "intradisciplinary",
-      "note": "MFL Lab operationalizes Intelligence Ecology's Intelligent Sufficiency (F04) and Ethical Voice Charter (dignity floor and halt authority) at the software-meaning and machine-authoring layer."
-    },
-    {
-      "from": "OG-023",
-      "to": "OG-016",
-      "type": "interdisciplinary",
-      "note": "TCT's Layer 5 Human-in-the-Loop of Meaning (P3) and Computational Sovereignty (P2) directly ground MFL's separation of human authority and semantic intent from executable code."
-    },
-    {
-      "from": "OG-023",
-      "to": "OG-021",
-      "type": "intradisciplinary",
-      "note": "SDC preserves personal identity continuity across transient platforms; MFL preserves computational identity and historical rule integrity across software change and migration."
-    },
-    {
-      "from": "OG-023",
-      "to": "OG-017",
-      "type": "interdisciplinary",
-      "note": "Enduring Control's Origin Test and post-authority persistence analysis inform MFL-G1's critique of opaque source-file lock-in when builders depart."
-    }
+    "Design & Craft",
+    "Economics & Civilization",
+    "Economics & Stewardship",
+    "Education & Pedagogy",
+    "Game Theory & Complexity",
+    "Governance",
+    "Health & Wholeness",
+    "Human & Behavioral",
+    "Intelligence & Technology",
+    "Leadership & Organization",
+    "Leadership & Organizations",
+    "Mentorship & Brotherhood",
+    "Pastoral Care & Counseling",
+    "Philosophy & Ontology",
+    "Practical Living",
+    "Strategic Planning",
+    "Systems & Complexity",
+    "Systems Architecture",
+    "Systems Thinking",
+    "Theology & Formation",
+    "Vocation & Work"
   ],
   "dispatches": [
     {
@@ -2248,7 +744,8 @@
       "platform": "Medium",
       "url": "https://medium.com/@chaplainhogan/dynamic-markets-for-siezmic-shifts-575c4aa9975b",
       "relatedEntries": [
-        "OG-022"
+        "OG-022",
+        "OG-012"
       ]
     },
     {
@@ -2878,6 +1375,1695 @@
         "OG-009",
         "OG-022"
       ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "OG-009",
+      "title": "Intelligence Ecology (IERC)",
+      "subtitle": "Beyond Artificial Intelligence: An Ecology of Intelligence for Human Flourishing",
+      "format": "Paper Series",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "systems-conceptual",
+      "stage": "working",
+      "disciplines": [
+        "Intelligence & Technology",
+        "Systems & Complexity",
+        "Philosophy & Ontology"
+      ],
+      "question": "How can computational intelligence serve as an ethically governed discovery, augmentation, design, and coordination layer that enables durable operational and domain intelligence across physical, biological, environmental, economic, and institutional systems without creating unnecessary technological dependency?",
+      "summary": "Proposes Intelligence Ecology as a comparative framework separating static tools, Functional Regulation (closed-loop mechanisms), Operational Intelligence (multi-loop/cross-source adaptive systems), and Domain Intelligence. Guided by Intelligence Transfer and Intelligent Sufficiency, it positions computational intelligence within a broader ecology directed toward human flourishing.",
+      "grounding": "Built through an integrative review across cybernetics, distributed/embodied cognition, sociotechnical systems, biomimicry, institutional economics, and human capabilities — enforcing noncompensable Tier 1 dignity and safety gates plus a Theory of Execution separating scientific plausibility from implementation readiness.",
+      "motifs": [
+        "Intelligence Transfer",
+        "Intelligent Sufficiency",
+        "Functional Regulation vs. Operational Intelligence",
+        "Tier 1 Dignity & Safety Gates",
+        "Theory of Execution & AEROMORPH Concept"
+      ],
+      "standing": "Foundations F00–F05 complete; Wave 1 Domain Essay H1 v0.2 adversarially revised; Domain Essay H2 (Systems of Thought, Authority & Perceived Control) commissioned and G0 SHA-256 locked (2026-12-26).",
+      "furtherStudy": [
+        "Cybernetics, morphological computation, and multi-loop regulation",
+        "Sociotechnical systems and polycentric governance",
+        "Capabilities approach and multidimensional human flourishing",
+        "Hybrid physical–digital resilience in energy-constrained settings"
+      ],
+      "publicFiles": [
+        {
+          "label": "Domain Essay H1 (v0.2) · Adversarially Revised Working Draft",
+          "kind": "markdown",
+          "path": "./public-works/ierc/h1-v02-human-systems-domain-essay.md",
+          "note": "Wave 1 Domain Essay post-AUD-012 & 09 Adversarial review"
+        },
+        {
+          "label": "Domain Essay H2 Commission (G0 SHA-256 Locked)",
+          "kind": "markdown",
+          "path": "./public-works/ierc/h2-commission-v01-g0-locked.md",
+          "note": "Systems of Thought, Authority & Perceived Control pre-evidence lock (2026-12-26)"
+        },
+        {
+          "label": "F00 v0.3-RC5.2 — Beyond Artificial Intelligence (Foundational Monograph)",
+          "path": "./public-works/ierc/f00-beyond-artificial-intelligence-v0.3-rc5.2.md",
+          "kind": "md",
+          "note": "Start here · Master foundational monograph · Dec 2026"
+        },
+        {
+          "label": "F02 v0.2 — Intelligence for Human Flourishing (Ethical Architecture)",
+          "path": "./public-works/ierc/f02-intelligence-for-human-flourishing-v0.2.md",
+          "kind": "md",
+          "note": "Wave 2 · Governed risk, Tier 1 dignity gates & meaningful agency"
+        },
+        {
+          "label": "F03 v0.2 — The Intelligence Transfer Principle",
+          "path": "./public-works/ierc/f03-intelligence-transfer-principle-v0.2.md",
+          "kind": "md",
+          "note": "Wave 2 · Moving capability across computational, physical & institutional systems"
+        },
+        {
+          "label": "F04 v0.2 — Intelligent Sufficiency",
+          "path": "./public-works/ierc/f04-intelligent-sufficiency-v0.2.md",
+          "kind": "md",
+          "note": "Wave 2 · Matching complexity to context without unnecessary dependency"
+        },
+        {
+          "label": "F05 v0.3 — The Theory of Execution (3+7 Quantitative Standard)",
+          "path": "./public-works/ierc/f05-theory-of-execution-v0.3.md",
+          "kind": "md",
+          "note": "Wave 2 · Non-aggregated feasibility & implementation readiness gates"
+        }
+      ],
+      "tags": [
+        "intelligence-ecology",
+        "ai-ethics",
+        "human-flourishing",
+        "ierc",
+        "cybernetics"
+      ],
+      "stream": "intelligence-systems",
+      "kicker": "FOUNDATIONAL MONOGRAPH / SYSTEMS ECOLOGY",
+      "shortQuestion": "How can intelligence serve life without ruling it?",
+      "readMins": 18,
+      "featuredHero": true,
+      "heroOrder": 1,
+      "coverPlate": "./assets/plate-ierc-ecology.jpg",
+      "plateFig": "Fig. 01 / Ecological intelligence watershed",
+      "plates": [
+        {
+          "src": "./assets/plate-ierc-ecology.jpg",
+          "fig": "Fig. 01",
+          "caption": "Intelligence Ecology — balancing computational discovery with living physical and institutional watersheds."
+        }
+      ],
+      "branch": "Academic Research & Systems"
+    },
+    {
+      "id": "OG-023",
+      "title": "The Ethical Machine & MFL Lab",
+      "subtitle": "5s-Research v1.2 Suite, Machine-Native Creation Modeling (MNCM) & MFL Kernel",
+      "format": "Paper Series & Lab Proposal",
+      "year": "2026",
+      "visibility": "public",
+      "stream": "intelligence-systems",
+      "inquiryMode": "systems-conceptual",
+      "stage": "developing",
+      "disciplines": [
+        "Intelligence & Technology",
+        "Systems & Complexity",
+        "Philosophy & Ontology"
+      ],
+      "question": "When machines author and evolve software, how do we preserve computational meaning, historical integrity, portability, and human authority beyond fragile text source files?",
+      "summary": "Spun out from The Ethical Machine research track, the Machine-First Languaging (MFL) suite proposes shifting from text-file editing to explicit, semantically addressable computational structures governed by three foundational principles: Semantic Continuity (MFL-F1: meaning survives change), Semantic Portability (MFL-F2: meaning survives movement), and Semantic Addressability (MFL-F3: meaning is independently identifiable and actionable). Groundwork papers MFL-G1 and MFL-G2 trace contextual completeness and native semantic operations while the MFL Lab Architecture specifies ten provisional MLC domains and eight falsifiable benchmark experiments (E01–E08).",
+      "grounding": "Grounded in design science, historical software lineage, IERC's Ethical Voice Charter (dignity floor, halt authority, Intelligent Sufficiency), and TECA's post-authority persistence analysis. Explicitly marks preliminary external prototypes and simulated tests as unverified ([UNR]) until reproduced locally, and mandates a controlled benchmark (E08) explicitly designed to permit MFL to lose against conventional source code, JSON specs, or dependency graphs.",
+      "motifs": [
+        "Semantic Continuity (MFL-F1 · Meaning Survives Change)",
+        "Semantic Portability (MFL-F2 · Meaning Survives Movement)",
+        "Semantic Addressability (MFL-F3 · Independent Retrieval & Action)",
+        "Ten Provisional Foundational MLC Domains (MLC-01–MLC-10)",
+        "From Text Editing to Native Semantic Operations (MFL-G1 & G2)",
+        "Falsifiable Lab Benchmarks (E01–E08 · Must Permit MFL to Lose)"
+      ],
+      "standing": "Converted to 5s-research v1.2 (2026-12-26): pre-5s EM-00 drafts siloed as reference, full 5s-blueprint + VCP plate briefs + Stage 1A Seed Papers 1 & 2 drafted for Gate G1 review; MFL Lab v0.3.1 verified across E08-v2/v3 blind trials.",
+      "furtherStudy": [
+        "Intentional programming, projectional editing, and semantic AST representations",
+        "Temporal data models, rule-versioned event logs, and historical decision integrity",
+        "Human-authority boundaries and halt protocols in machine-authored software",
+        "Controlled empirical benchmarks of agentic software maintenance"
+      ],
+      "publicFiles": [
+        {
+          "label": "5s Seed Paper 1 · Who Will Shape the Machine?",
+          "kind": "markdown",
+          "path": "./public-works/ethical-machine/5s-01-who-will-shape-the-machine.md",
+          "note": "Stage 1A accessible introduction to the Creation Fork & ethical grounding (2026-12-26)"
+        },
+        {
+          "label": "5s Seed Paper 2 · What Survives When the Machine Builds?",
+          "kind": "markdown",
+          "path": "./public-works/ethical-machine/5s-02-what-survives-when-the-machine-builds.md",
+          "note": "Stage 1A MFL, Disappearance Test, prior-art credits & fair-loss testing (2026-12-26)"
+        },
+        {
+          "label": "5s-Research v1.2 Master Blueprint",
+          "kind": "markdown",
+          "path": "./public-works/ethical-machine/5s-blueprint.md",
+          "note": "Stages 1A–5B roadmap, VCP protocol & falsification criteria"
+        },
+        {
+          "label": "00 — MFL Lab: Research Architecture & Experiment Plan (E01–E08)",
+          "path": "./public-works/ethical-machine/00-mfl-lab-research-architecture.md",
+          "kind": "md",
+          "note": "Start here · 3-level architecture, 10 provisional MLC domains & Milestones 0.1–0.5"
+        },
+        {
+          "label": "MFL-F1 — What a Program Needs to Remember (Semantic Continuity)",
+          "path": "./public-works/ethical-machine/mfl-f1-what-a-program-needs.md",
+          "kind": "md",
+          "note": "Plain-register foundation · Paper 1: preserving historical truth across rule changes"
+        },
+        {
+          "label": "MFL-F2 — What Survives When the Builder Leaves (Semantic Portability)",
+          "path": "./public-works/ethical-machine/mfl-f2-what-survives.md",
+          "kind": "md",
+          "note": "Plain-register foundation · Paper 2: carrying meaning across environments & builders"
+        },
+        {
+          "label": "MFL-F3 — Semantic Addressability",
+          "path": "./public-works/ethical-machine/mfl-f3-semantic-addressability.md",
+          "kind": "md",
+          "note": "Plain-register foundation · Paper 3: independently identifiable & verifiable meaning"
+        },
+        {
+          "label": "MFL-G1 — Beyond the Source File (Groundwork Paper 1 of 2)",
+          "path": "./public-works/ethical-machine/mfl-g1-beyond-the-source-file.md",
+          "kind": "md",
+          "note": "Technical groundwork · contextual completeness & lifecycle cost"
+        },
+        {
+          "label": "MFL-G2 — From Text Editing to Semantic Operations (Groundwork Paper 2 of 2)",
+          "path": "./public-works/ethical-machine/mfl-g2-from-text-editing-to-semantic.md",
+          "kind": "md",
+          "note": "Technical groundwork · native lifecycle operations & human authority"
+        }
+      ],
+      "tags": [
+        "ethical-machine",
+        "mfl",
+        "machine-first-languaging",
+        "semantic-continuity",
+        "semantic-addressability",
+        "software-architecture",
+        "ai-governance"
+      ],
+      "kicker": "RESEARCH PAPER / MACHINE ETHICS",
+      "shortQuestion": "Can machines inherit meaning?",
+      "readMins": 12,
+      "featuredHero": true,
+      "heroOrder": 2,
+      "coverPlate": "./assets/plate-ethical-machine.jpg",
+      "plateFig": "Fig. 01 / Semantic continuity & human authority",
+      "plates": [
+        {
+          "src": "./assets/plate-ethical-machine.jpg",
+          "fig": "Fig. 01",
+          "caption": "The Ethical Machine & MFL Lab — preserving human semantic intent across machine-authored change."
+        }
+      ],
+      "branch": "Academic Research & Systems"
+    },
+    {
+      "id": "OG-021",
+      "title": "Sovereign Digital Continuity (SDC)",
+      "subtitle": "Compositional Reference Architecture for Persistent Identity, Value-Agnostic Proof, Contextual Discontinuity & Bounded AI-Agent Delegation",
+      "format": "Paper Series & Field Guide",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "systems-conceptual",
+      "stage": "working",
+      "disciplines": [
+        "Systems & Complexity",
+        "Intelligence & Technology",
+        "Philosophy & Ontology",
+        "Economics & Civilization"
+      ],
+      "question": "How can individuals maintain durable digital continuity, accumulate verifiable non-financialized participation proof, and govern autonomous AI agents without surrendering agency to platform custody or creating a coerced lifetime surveillance dossier?",
+      "summary": "Originating from the structural recentralization of self-hosted email, Sovereign Digital Continuity (SDC) proposes an account-first inversion: identity precedes account creation. Following a verified nine-system failure-mode and capability audit, SDC is framed as a Compositional Reference Architecture (SDC-CRA) specifying four chambers—Identity Continuity, Value-Agnostic Verifiable Participation, Exercised Utility, and Contextual Compartmentalization & Right to Discontinuity—composed over proven modular open primitives (KERI pre-rotation/ACDC, W3C VC 2.0/BBS, OAuth RFC 8693/9396, and credible-exit service separation).",
+      "grounding": "Built via 5s-research v1.2 (Gates G1–G4 locked; post-Reciprocity cross-study audit complete) with strict epistemic hygiene: observed prior-art capabilities across nine deployed systems are visibly segregated from SDC's proposed, unverified compositional targets ([PROPOSED — UNVERIFIED]). Six Category 1 Visual Concept Plates surface seven structural boundaries, supplemented by cross-study Gap 8 (Unlinkability vs. Sybil dampening under Joint Field Test F3 with OG-022); Stage 5B formalizes six invariants (including a strict one-way non-write provenance boundary and intentional unscored zones), three Category 2 Technical Figures, and six pre-registered analytical disconfirmation criteria—claiming zero software prototypes or empirical benchmarks.",
+      "motifs": [
+        "The Originating Inversion (Identity Precedes Accounts)",
+        "Compositional Reference Architecture (SDC-CRA)",
+        "Four-Chamber Continuity & Right to Discontinuity",
+        "Continuity-Anchored AI-Agent Delegation",
+        "Prior-Art Failure-Mode Topography (9 Systems · 7 Patterns)",
+        "Cryptographic Boundary vs. Socio-Legal Dignity Firewall"
+      ],
+      "standing": "Complete 5s-research v1.2 Conceptual Edition (December 2026 · Updated post-Reciprocity OG-022 cross-study audit): Four Idea Papers, Prior-Art Failure-Mode Field Guide, Flagship Summation Paper (Stage 5A), Flagship Peer Defense Paper (Stage 5B), and six rendered Category 1 Visual Concept Plates open in full here. Remains a standalone personal continuity & agent-delegation architecture with an explicit one-way upward interface to OG-022 (Joint Field Test F3); no software lab or empirical deployment claimed.",
+      "furtherStudy": [
+        "KERI pre-rotation, ACDC authority chains, and W3C Verifiable Credentials 2.0 / BBS selective disclosure",
+        "Authenticated AI-agent delegation (OAuth RFC 8693 Token Exchange & RFC 9396 Rich Authorization Requests)",
+        "Contextual Integrity (Nissenbaum), the virtue of forgetting (Mayer-Schönberger), and disclosure unraveling (Milgrom / Peppet)",
+        "Credible exit, adversarial interoperability, and institutional recentralization of open protocols"
+      ],
+      "publicFiles": [
+        {
+          "label": "01 — From Rented Accounts to Persistent Presence",
+          "path": "./public-works/sdc/01-origin-and-continuity.md",
+          "kind": "md",
+          "note": "Start here · Idea Paper 1: email paradox, originating inversion & Plate 1"
+        },
+        {
+          "label": "02 — Architecture of Continuity & Anatomy of Prior Failures",
+          "path": "./public-works/sdc/02-architecture-and-failure-modes.md",
+          "kind": "md",
+          "note": "Idea Paper 2 · Four chambers, 7 failure patterns & Plates 2–3"
+        },
+        {
+          "label": "03 — Contextual Compartmentalization & the Right to Discontinuity",
+          "path": "./public-works/sdc/03-compartmentalization-and-discontinuity.md",
+          "kind": "md",
+          "note": "Idea Paper 3 · Unraveling, deniable non-existence, dignity boundary & Plate 5"
+        },
+        {
+          "label": "04 — Continuity-Anchored Agentic Delegation",
+          "path": "./public-works/sdc/04-continuity-anchored-agentic-delegation.md",
+          "kind": "md",
+          "note": "Idea Paper 4 · KERI/VC 2.0/OAuth compositional stack, AI scenarios & Plate 4"
+        },
+        {
+          "label": "05 — Prior-Art Failure-Mode Field Guide & Compositional Selection Map",
+          "path": "./public-works/sdc/05-prior-art-failure-mode-field-guide.md",
+          "kind": "md",
+          "note": "Practitioner Field Guide · 9-system capability matrix & compositional selection"
+        },
+        {
+          "label": "06 — Flagship Summation Paper (Stage 5A)",
+          "path": "./public-works/sdc/06-summation-sovereign-digital-continuity.md",
+          "kind": "md",
+          "note": "Unified outer-ready synthesis · paired with Signature Plate 6"
+        },
+        {
+          "label": "07 — Flagship Peer Defense Paper (Stage 5B)",
+          "path": "./public-works/sdc/07-peer-defense-beyond-account-first-identity.md",
+          "kind": "md",
+          "note": "Formal armor · 6 invariants, 3 Technical Figures, 8 gaps (incl. Field Test F3) & 6 disconfirmation criteria"
+        }
+      ],
+      "tags": [
+        "sovereign-digital-continuity",
+        "sdc",
+        "digital-identity",
+        "ai-agents",
+        "provenance",
+        "privacy",
+        "keri",
+        "5s-research"
+      ],
+      "stream": "sovereignty-economics",
+      "kicker": "ARCHITECTURE SERIES / DIGITAL IDENTITY",
+      "shortQuestion": "Why do we rent our own digital existence?",
+      "readMins": 15,
+      "featuredHero": true,
+      "heroOrder": 4,
+      "coverPlate": "./assets/sdc-plate-1-architectural-inversion.jpg",
+      "plateFig": "Fig. 01 / Account-first architectural inversion",
+      "plates": [
+        {
+          "src": "./assets/sdc-plate-1-architectural-inversion.jpg",
+          "fig": "Plate 1",
+          "caption": "The Originating Inversion — Identity Precedes Accounts."
+        },
+        {
+          "src": "./assets/sdc-plate-2-four-chamber-continuity.jpg",
+          "fig": "Plate 2",
+          "caption": "Four-Chamber Continuity Architecture (SDC-CRA)."
+        },
+        {
+          "src": "./assets/sdc-plate-3-failure-mode-topography.jpg",
+          "fig": "Plate 3",
+          "caption": "Prior-Art Failure-Mode Topography Across Nine Deployed Systems."
+        },
+        {
+          "src": "./assets/sdc-plate-4-compositional-sdc-stack.jpg",
+          "fig": "Plate 4",
+          "caption": "Compositional Stack for Continuity-Anchored AI-Agent Delegation."
+        },
+        {
+          "src": "./assets/sdc-plate-5-discontinuity-anti-coercion-boundary.jpg",
+          "fig": "Plate 5",
+          "caption": "Contextual Compartmentalization & Anti-Coercion Discontinuity Boundary."
+        },
+        {
+          "src": "./assets/sdc-plate-6-signature-synthesis.jpg",
+          "fig": "Plate 6",
+          "caption": "Signature Synthesis — Sovereign Digital Continuity."
+        }
+      ],
+      "branch": "Academic Research & Systems"
+    },
+    {
+      "id": "OG-022",
+      "title": "Project Reciprocity & Observational Valuation (PR-001 · PR-OV)",
+      "subtitle": "Legitimate Access to Machine Abundance, Value-Agnostic Reciprocity, and Four-Lens Bounded Valuation Under Disruption",
+      "format": "Paper Series, Benchmark Report & Literature Notebook",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "systems-conceptual",
+      "stage": "working",
+      "disciplines": [
+        "Economics & Civilization",
+        "Systems & Complexity",
+        "Intelligence & Technology",
+        "Philosophy & Ontology"
+      ],
+      "question": "When machine-mediated production decouples output from human labor, what grounds legitimate access to collective abundance—and can a bounded, four-lens Observational Valuation layer surface overlooked or non-market value without collapsing into gaming, AI-on-AI reflexivity, or social-credit surveillance?",
+      "summary": "Paired with Sovereign Digital Continuity (SDC) as its value-agnostic provenance substrate, Project Reciprocity (PR-001) and Observational Valuation (PR-OV) separate an unconditioned capabilities floor and three-tier compute architecture (Edge Inference, Federated Commons, Frontier Public-Interest Utility) from an optional, expiring, human-contestable valuation layer behind a strict one-way Human Dignity Firewall (RP-14). Retiring naive scalar sums (V = D + S), PR-OV evaluates public artifacts through four independent, non-collapsing lenses—Personal, Communal, Market, and Societal—across bounded temporal windows governed by Axioms 11–13.",
+      "grounding": "Built via 5s-research v1.2 (Gates G1–G4 audited against IERC Ethical Voice Charter v0.7.2) with 39 verified primary sources, six historical case dossiers (OpenSSL/Heartbleed, left-pad, Log4Shell, core-js, XZ Utils, Optimism Retro Funding R3–R6), and reproducible zero-dependency Python benchmarks. Honors registered-report honesty: on routine pre-disclosure OSS fragility (H1), a transparent 3-variable static civic heuristic tied PR-OV (1.00/1.00), pruning opaque AI-triage claims; in a non-strawman synthetic red-team (R1–R3, seed 42), unbounded AI-on-AI collapsed (95.0% attacker capture) while bounded PR-OV with random human-anchor audits held capture to 5.4% (100% quiet-infrastructure recall, Spearman ρ = +0.892).",
+      "motifs": [
+        "Human Dignity Firewall (RP-14) & Informal Anti-Coercion Shields",
+        "Three-Tier Compute Reality & Universal Access Floor",
+        "Four Independent Non-Collapsing Lenses (Personal · Communal · Market · Societal)",
+        "Axioms 11–13: Contextual Valuation, Mandatory Expiration, Human Accountability",
+        "Static Civic Heuristics vs. Adversarial Reflexivity & Human-Anchor Audits",
+        "Unscored Zones: Turning Sensors Off in Intimate Care & Stewardship"
+      ],
+      "standing": "Complete 5s-research v1.2 Working Edition (December 2026): Five Core Idea Essays, Verified Literature & Evidence Notebook, Reproducible Empirical & Synthetic Red-Team Report, Flagship Summation Paper (Stage 5A), Flagship Peer Defense Paper (Stage 5B), three Category 1 Visual Concept Plates, one Category 2 Technical Figure, and two strictly separated Category 3 Empirical/Synthetic Figures open in full here. Open field tests (F1–F3) remain required prior to any live deployment.",
+      "furtherStudy": [
+        "Capabilities approach, partial orderings, and commons governance (Sen, Ostrom, Paine, George, Van Parijs, Benkler)",
+        "Plural orders of worth and motivational crowding out (Boltanski & Thévenot, Anderson, Mauss, Polanyi, Titmuss, Gneezy & Rustichini)",
+        "Retroactive public goods funding, GDP-B, and inference deflation dynamics (Buterin & Floersch, Brynjolfsson et al., Stanford HAI 2025, Epoch AI 2025, Jevons, Baumol)",
+        "Goodhart multitasking distortion, Sybil limits, and AI-on-AI reflexivity / model collapse (Hayek, Arrow, Holmström & Milgrom, Soros, Douceur, Calvano et al., Shumailov et al.)"
+      ],
+      "publicFiles": [
+        {
+          "label": "01 — Legitimate Access to Machine Abundance & Value-Agnostic Reciprocity",
+          "path": "./public-works/reciprocity/01-legitimate-access-and-value-agnostic-reciprocity.md",
+          "kind": "md",
+          "note": "Start here · Seed Paper 1 (Focus 1): account inversion, dignity firewall & Plate 1"
+        },
+        {
+          "label": "02 — Observational Valuation Under Disruption",
+          "path": "./public-works/reciprocity/02-observational-valuation-under-disruption.md",
+          "kind": "md",
+          "note": "Seed Paper 2 (Focus 2) · retiring V=D+S, four lenses, Axioms 11–13 & Plate 3"
+        },
+        {
+          "label": "03 — Universal Basic Computational Access & the Compute-Tier Paradox",
+          "path": "./public-works/reciprocity/03-compute-tier-paradox-and-basic-compute.md",
+          "kind": "md",
+          "note": "Expansion Essay 3 · Edge/Federated/Frontier physics, Jevons rebound & Plate 2"
+        },
+        {
+          "label": "04 — The Human Dignity Firewall in Practice",
+          "path": "./public-works/reciprocity/04-human-dignity-firewall-in-practice.md",
+          "kind": "md",
+          "note": "Expansion Essay 4 · informal disclosure unraveling, crowding out & 4 agency anchors"
+        },
+        {
+          "label": "05 — Applied Casebook: OSS, Care Work & Creative Commons Under AI Deflation",
+          "path": "./public-works/reciprocity/05-applied-casebook-oss-care-commons.md",
+          "kind": "md",
+          "note": "Expansion Essay 5 · three contrasting domains & knowing where sensors stay OFF"
+        },
+        {
+          "label": "06 — Verified Literature & Evidence Notebook",
+          "path": "./public-works/reciprocity/06-literature-and-evidence-notebook.md",
+          "kind": "md",
+          "note": "Compendium · 39 verified works across 6 clusters & 6 historical case dossiers"
+        },
+        {
+          "label": "07 — Empirical Benchmarks & Adversarial Red-Team Report (Stage 3B)",
+          "path": "./public-works/reciprocity/07-empirical-benchmarks-and-redteam-report.md",
+          "kind": "md",
+          "note": "Reproducible H1/H2/R1–R3 benchmarks, ablations & Category 2/3 Figures"
+        },
+        {
+          "label": "08 — Flagship Summation Paper: Reciprocity Without Surveillance (Stage 5A)",
+          "path": "./public-works/reciprocity/08-summation-reciprocity-without-surveillance.md",
+          "kind": "md",
+          "note": "Outer-ready synthesis & conclusion · paired with Visual Concept Plates 1–3"
+        },
+        {
+          "label": "09 — Flagship Peer Defense Paper: Multi-Lens Observational Valuation (Stage 5B)",
+          "path": "./public-works/reciprocity/09-peer-defense-observational-valuation.md",
+          "kind": "md",
+          "note": "Formal armor · vector model, pruned claims, top 5 steelmanned objections & F1–F3"
+        }
+      ],
+      "tags": [
+        "project-reciprocity",
+        "observational-valuation",
+        "pr-001",
+        "pr-ov",
+        "human-dignity-firewall",
+        "universal-basic-compute",
+        "public-goods",
+        "reflexivity",
+        "5s-research"
+      ],
+      "stream": "sovereignty-economics",
+      "kicker": "PAPER SERIES / ECONOMIC ARCHITECTURE",
+      "shortQuestion": "Who decides what has value?",
+      "readMins": 16,
+      "featuredHero": true,
+      "heroOrder": 3,
+      "coverPlate": "./assets/reciprocity-plate-1-two-layer-ledger.jpg",
+      "plateFig": "Fig. 01 / Two-layer dignity firewall & four lenses",
+      "plates": [
+        {
+          "src": "./assets/reciprocity-plate-1-two-layer-ledger.jpg",
+          "fig": "Plate 1",
+          "caption": "Two-Layer Reciprocity Ledger & Human Dignity Firewall (RP-14)."
+        },
+        {
+          "src": "./assets/reciprocity-plate-2-compute-tier-gradient.jpg",
+          "fig": "Plate 2",
+          "caption": "Three-Tier Compute Gradient: Edge Inference, Federated Commons, Frontier Utility."
+        },
+        {
+          "src": "./assets/reciprocity-plate-3-four-lenses-time.jpg",
+          "fig": "Plate 3",
+          "caption": "Four Independent Non-Collapsing Valuation Lenses Across Bounded Windows."
+        },
+        {
+          "src": "./assets/reciprocity-fig-cat2-architecture.png",
+          "fig": "Fig. 2.1",
+          "caption": "PR-OV System Architecture & One-Way Provenance Boundary."
+        },
+        {
+          "src": "./assets/reciprocity-fig-cat3-verified-deflation-retropgf.png",
+          "fig": "Fig. 3.1",
+          "caption": "Empirical Benchmark: Inference Deflation & Retro Funding Comparison."
+        },
+        {
+          "src": "./assets/reciprocity-fig-cat3-synthetic-redteam-reflexivity.png",
+          "fig": "Fig. 3.2",
+          "caption": "Synthetic Red-Team: Unbounded AI Reflexivity vs. Human-Anchor Audits."
+        }
+      ],
+      "branch": "Academic Research & Systems"
+    },
+    {
+      "id": "OG-016",
+      "title": "Technological Covenant Theory (TCT)",
+      "subtitle": "Moral Architecture, Computational Sovereignty, Ethical Stack, and Teleological Grounding",
+      "format": "Paper Series",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "philosophical-ontological",
+      "stage": "working",
+      "disciplines": [
+        "Philosophy & Ontology",
+        "Intelligence & Technology",
+        "Theology & Formation"
+      ],
+      "question": "Toward what ultimate end must converging intelligent systems (AI, blockchain, quantum) be governed so that governance does not collapse into morally empty compliance theater?",
+      "summary": "A four-paper theoretical compendium uniting four interdependent requirements: Moral Architecture (P1: Insight–Integrity–Intention Triad), Material Substrate (P2: Computational Sovereignty & Quantum Stewardship), Operational Mechanisms (P3: Ethical Stack + Layer 5 Human-in-the-Loop of Meaning), and Teleological Grounding (P4: Human Flourishing, Virtue-Telos Framework, and Compassionate Innovation).",
+      "grounding": "Draws on Aristotelian eudaimonia, capability ethics (Sen, Nussbaum), virtue ethics (MacIntyre, Vallor), and covenantal moral theology — arguing that architecture + institutions + culture are required together because governance without telos optimizes the wrong proxies.",
+      "motifs": [
+        "Insight–Integrity–Intention Triad (P1)",
+        "Computational Sovereignty (P2)",
+        "Ethical Stack & Layer 5 of Meaning (P3)",
+        "Five Dimensions of Flourishing: Agency · Dignity · Growth · Belonging · Purpose (P4)",
+        "Virtue-Telos & Compassionate Innovation"
+      ],
+      "standing": "Complete four-paper theoretical canon (P1–P4) plus Unified Canon Glossary (v1.0) cross-referencing every construct — all five open editions readable directly here.",
+      "furtherStudy": [
+        "Teleological ethics and philosophy of technology",
+        "Technomoral virtues and institutional ethics boards",
+        "Limits of procedural and compliance-only AI frameworks"
+      ],
+      "publicFiles": [
+        {
+          "label": "Paper 1 — The Moral Architecture of TCT",
+          "path": "./public-works/tct/tct-p1-moral-architecture.md",
+          "kind": "md",
+          "note": "Insight–Integrity–Intention Triad"
+        },
+        {
+          "label": "Paper 2 — Computational Sovereignty and the Quantum Divide",
+          "path": "./public-works/tct/tct-p2-computational-sovereignty.md",
+          "kind": "md",
+          "note": "Material substrate & quantum stewardship"
+        },
+        {
+          "label": "Paper 3 — Operational Governance Architecture: The Ethical Stack",
+          "path": "./public-works/tct/tct-p3-operationalizing-governance.md",
+          "kind": "md",
+          "note": "Operational mechanisms & Layer 5 Human-in-the-Loop of Meaning"
+        },
+        {
+          "label": "Paper 4 — Teleological Grounding: Governing for Human Flourishing",
+          "path": "./public-works/tct/tct-p4-teleological-grounding.md",
+          "kind": "md",
+          "note": "Virtue-Telos & Compassionate Innovation"
+        },
+        {
+          "label": "TCT Unified Canon Glossary (v1.0)",
+          "path": "./public-works/tct/tct-unified-canon-glossary.md",
+          "kind": "md",
+          "note": "Cross-reference across P1–P4"
+        }
+      ],
+      "tags": [
+        "covenant",
+        "ethics",
+        "teleology",
+        "flourishing",
+        "tct",
+        "virtue"
+      ],
+      "stream": "intelligence-systems",
+      "kicker": "PHILOSOPHICAL CANON / TECH ETHICS",
+      "shortQuestion": "What keeps technological power faithful to human ends?",
+      "readMins": 20,
+      "coverPlate": "./assets/plate-tct-covenant.jpg",
+      "plateFig": "Fig. 01 / Five-layer ethical stack & covenantal telos",
+      "plates": [
+        {
+          "src": "./assets/plate-tct-covenant.jpg",
+          "fig": "Fig. 01",
+          "caption": "Technological Covenant Theory — Moral Architecture, Sovereignty, Ethical Stack & Teleological Grounding."
+        }
+      ],
+      "branch": "Academic Research & Systems"
+    },
+    {
+      "id": "OG-007",
+      "title": "Simil-Rarity Studies",
+      "subtitle": "Finding, Testing, and Applying Unexpected Cross-Domain Connections",
+      "format": "Paper Series & Field Guide",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "systems-conceptual",
+      "stage": "working",
+      "disciplines": [
+        "Intelligence & Technology",
+        "Human & Behavioral",
+        "Systems & Complexity"
+      ],
+      "question": "How can people, teams, and AI systems systematically find meaningful connections between distant fields—and reliably separate genuine working insight from metaphor, coincidence, and hindsight?",
+      "summary": "A practical, auditable framework for cross-domain discovery. Defines a 'simil-rarity' by three clear tests—domain distance, a working relational mapping, and a checkable consequence—while ruling out surface metaphor, chance correlation, textbook restatements, and hindsight stories. Pairs the Three-Plane workflow (Possibility → Filtering → Realization + Feedback) with real-world case tests and a trace-first, human-guided Simil-Rarity Engine blueprint.",
+      "grounding": "Integrates structure-mapping, insight psychology, abduction, cybernetic feedback, and human-guided AI research into one plain-language screening and discovery toolkit—insisting that an opaque origin never excuses an opaque test, and that risk quarantine and human authorization always override novelty.",
+      "motifs": [
+        "Three-Condition Test (Distance · Relational Mapping · Checkable Consequence)",
+        "Five Explicit Exclusions (Cutting Metaphor & Hindsight)",
+        "Three-Plane Workflow (Infinite · Probable · Actual + Feedback)",
+        "Documented Transfers, Decoys & Adversarial Stress Tests",
+        "Trace-First Simil-Rarity Engine & Human-Guided AI Guardrails"
+      ],
+      "standing": "Locked v2.2 trilogy + Dec 22 reformed 5s-research Working Edition (Two-Turn Explore Freely -> Judge Strictly habit, Stage 5A Summation Paper + Signature Plate 5); awaiting G4 sign-off and Stage 5B defense upgrade.",
+      "furtherStudy": [
+        "Structure-mapping and cross-domain analogical transfer",
+        "Human-guided AI discovery and interpretability",
+        "Abductive hypothesis generation and decision traceability",
+        "Risk governance for emergent cross-domain systems"
+      ],
+      "publicFiles": [
+        {
+          "label": "5s Stage 5A · Flagship Summation Paper (Working Edition PDF)",
+          "kind": "pdf",
+          "path": "./public-works/simil-rarities/5s-00-summation-paper-working-edition.pdf",
+          "note": "Dec 22 reformed 5s synthesis with Signature Plate 5"
+        },
+        {
+          "label": "5s Stage 4 · The Four Questions Field Card (Two-Turn Reformed)",
+          "kind": "markdown",
+          "path": "./public-works/simil-rarities/5s-05-four-questions-two-turn-field-card.md",
+          "note": "Decoupled Explore Freely -> Judge Strictly & Symmetrically habit"
+        },
+        {
+          "label": "5s Summation — Simil-Rarities: The Three Planes of Discovery & Judging Cross-Field Leaps",
+          "path": "./public-works/simil-rarities/5s-00-summation-paper.md",
+          "kind": "md",
+          "note": "Start here · Dec 22 5s Working Edition · includes Visual Concept Plates 1–5"
+        },
+        {
+          "label": "5s Idea Paper 1 — The Three Planes of Discovery",
+          "path": "./public-works/simil-rarities/5s-01-idea-paper-1-three-planes-of-discovery.md",
+          "kind": "md",
+          "note": "Infinite, Probable & Actual planes + Plates 1–2"
+        },
+        {
+          "label": "5s Idea Paper 2 — Two Black Boxes, One Discipline",
+          "path": "./public-works/simil-rarities/5s-02-idea-paper-2-two-black-boxes-one-discipline.md",
+          "kind": "md",
+          "note": "Human insight, probabilistic AI & 'Explore freely, judge strictly' + Plate 3"
+        },
+        {
+          "label": "5s Idea Paper 3 — When Distant Leaps Lie",
+          "path": "./public-works/simil-rarities/5s-03-idea-paper-3-when-distant-leaps-lie.md",
+          "kind": "md",
+          "note": "Failure boundaries, surface mirages & catching transfers that break + Plate 4"
+        },
+        {
+          "label": "5s Idea Paper 4 — From Real Connection to Right Action",
+          "path": "./public-works/simil-rarities/5s-04-idea-paper-4-from-real-connection.md",
+          "kind": "md",
+          "note": "Human stewardship, risk quarantine & authorization boundaries + Plate 4"
+        },
+        {
+          "label": "5s Field Card — The Four Questions Practitioner Guide",
+          "path": "./public-works/simil-rarities/5s-05-the-four-questions-practitioner-field-guide.md",
+          "kind": "md",
+          "note": "Compact desk reference for evaluating cross-field leaps"
+        },
+        {
+          "label": "Book — The Hidden Logic of Simil-Rarities (Harmonized Public Edition)",
+          "path": "./public-works/simil-rarities/05-the-hidden-logic-book.md",
+          "kind": "md",
+          "note": "Full narrative companion · 12 chapters, epilogue & verified appendices"
+        },
+        {
+          "label": "Companion Guide 01 — Core Concept & Quick Guide",
+          "path": "./public-works/simil-rarities/01-core-concept-and-three-plane-model.md",
+          "kind": "md",
+          "note": "Plain-language 3-condition test & exclusions"
+        },
+        {
+          "label": "Companion Guide 02 — Background, Origins & Intellectual Lineage",
+          "path": "./public-works/simil-rarities/02-background-origins-and-intellectual-lineage.md",
+          "kind": "md",
+          "note": "How the idea began & matured (2025–2026)"
+        },
+        {
+          "label": "Companion Guide 03 — Cases, Stress Tests & Evidence",
+          "path": "./public-works/simil-rarities/03-cases-stress-tests-and-evidence.md",
+          "kind": "md",
+          "note": "8 real transfers, 4 decoys & 2 stress tests"
+        },
+        {
+          "label": "Companion Guide 04 — Practical Application & The Simil-Rarity Engine",
+          "path": "./public-works/simil-rarities/04-practical-application-and-engine.md",
+          "kind": "md",
+          "note": "Trace-first SRE guardrails & governance"
+        }
+      ],
+      "tags": [
+        "cross-domain",
+        "analogy",
+        "discovery",
+        "simil-rarities",
+        "human-guided-ai",
+        "systems"
+      ],
+      "stream": "intelligence-systems",
+      "kicker": "5S WORKING EDITION / DISCOVERY SCIENCE",
+      "shortQuestion": "When is a distant leap insight—and when is it a mirage?",
+      "readMins": 14,
+      "featuredHero": true,
+      "heroOrder": 5,
+      "coverPlate": "./assets/simil-rarities-plate-1-three-planes.png",
+      "plateFig": "Fig. 01 / The Three Planes of Discovery",
+      "plates": [
+        {
+          "src": "./assets/simil-rarities-plate-1-three-planes.png",
+          "fig": "Plate 1",
+          "caption": "The Three Planes of Discovery: Infinite, Probable, and Actual."
+        },
+        {
+          "src": "./assets/simil-rarities-plate-2-distant-structure.png",
+          "fig": "Plate 2",
+          "caption": "Distant Structural Correspondence vs. Surface Mirage."
+        },
+        {
+          "src": "./assets/simil-rarities-plate-3-two-black-boxes.png",
+          "fig": "Plate 3",
+          "caption": "Two Black Boxes, One Discipline — Explore Freely, Judge Strictly."
+        },
+        {
+          "src": "./assets/simil-rarities-plate-4-failure-boundaries.png",
+          "fig": "Plate 4",
+          "caption": "Failure Boundaries & Human Stewardship Authorization."
+        },
+        {
+          "src": "./assets/simil-rarities-plate-5-signature-synthesis.png",
+          "fig": "Plate 5",
+          "caption": "Signature Synthesis Plate — Complete Simil-Rarities Arc."
+        }
+      ],
+      "branch": "Academic Research & Systems"
+    },
+    {
+      "id": "OG-017",
+      "title": "The Architecture of Enduring Control",
+      "subtitle": "Why Old Control Persists After Power Ends — and What Meaningful Agency Requires",
+      "format": "Paper Series",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "systems-conceptual",
+      "stage": "working",
+      "disciplines": [
+        "Systems & Complexity",
+        "Human & Behavioral",
+        "Economics & Civilization"
+      ],
+      "question": "Why can a person, family, community, or institution remain shaped by an old form of control even after that control has been removed — and how do we weigh evidence fairly to tell what the past still causes?",
+      "summary": "Anchored by a single clear conviction: taking away someone's power to control you does not automatically remove their influence; real change means removing unjust control and rebuilding the ability to direct your own life. Paper 2 (Intent and Effect) offers plain, even-handed evidentiary questions that work equally across colonial regimes, dictatorships, caste systems, controlling churches, or forced labor.",
+      "grounding": "Dedicated to plain-language rigor serving ordinary readers — refusing both extremes ('the past explains everything' and 'the past explains nothing') and committing to refine claims openly whenever evidence gives a clearer picture.",
+      "motifs": [
+        "Control Beyond Formal Orders",
+        "Intent vs. Enduring Effect",
+        "Fair Evidentiary Questions (Paper 2)",
+        "Different Bells (Paper 3)",
+        "Rebuilding Self-Directed Agency"
+      ],
+      "standing": "Six-paper series with a Master Outline & Glossary, stable Paper 2 manuscript (Intent and Effect, Oct 2026), Paper 3 (Different Bells), and Paper 4 working draft.",
+      "furtherStudy": [
+        "Institutional persistence and path dependence",
+        "Causal inference in historical and social analysis",
+        "Psychology of internalized control and agency recovery"
+      ],
+      "publicFiles": [
+        {
+          "label": "Master Outline & Glossary",
+          "path": "./public-works/enduring-control/master-outline-and-glossary.md",
+          "kind": "md",
+          "note": "Series anchor & communication standard"
+        },
+        {
+          "label": "Paper 2 — Intent and Effect: How to Tell What the Past Still Causes",
+          "path": "./public-works/enduring-control/paper-2-intent-and-effect.md",
+          "kind": "md",
+          "note": "Stable manuscript · Oct 2026"
+        },
+        {
+          "label": "Paper 3 — Different Bells",
+          "path": "./public-works/enduring-control/paper-3-different-bells.md",
+          "kind": "md",
+          "note": "Applied method examination"
+        }
+      ],
+      "tags": [
+        "control",
+        "agency",
+        "institutions",
+        "evidence",
+        "history",
+        "systems"
+      ],
+      "stream": "sovereignty-economics",
+      "kicker": "PAPER SERIES / SYSTEMS & HISTORY",
+      "shortQuestion": "Why does old control persist long after formal power ends?",
+      "readMins": 14,
+      "branch": "Academic Research & Systems"
+    },
+    {
+      "id": "OG-011",
+      "title": "The Hitchhiker's Guide to Human Actuality",
+      "subtitle": "Volume I (10 Citation-Verified Essays & Interludes) — Absurd-Aware Hopeful Humanism",
+      "format": "Essay Series",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "philosophical-ontological",
+      "stage": "working",
+      "disciplines": [
+        "Philosophy & Ontology",
+        "Human & Behavioral",
+        "Intelligence & Technology"
+      ],
+      "question": "Why do we habitually confuse intelligence with wisdom, efficiency with goodness, information with understanding, and progress with flourishing — and how can a practical philosophy make those confusions correctable?",
+      "summary": "Structured as one argument told three times: Volume I (The Dissection) reads Douglas Adams closely to name what his comedy diagnoses; Volume II (The Treatise) defends a constructive philosophy of flourishing under technological uncertainty; Volume III hands those findings to ordinary readers. Opening essays explore 'Don't Panic: Hope as a Primary Function' and '42 & The Problem with Knowing Too Much.'",
+      "grounding": "Practical existential and epistemological philosophy written with literary warmth and zero academic pretension — keeping close reading honest before building constructive theses, objections, and lived practices.",
+      "motifs": [
+        "The Four Confusions (Intelligence/Wisdom · Efficiency/Goodness · Information/Understanding · Progress/Flourishing)",
+        "Hope as a Primary Function ('Don't Panic')",
+        "Answers Without Questions ('42')",
+        "Flourishing Under Technological Uncertainty"
+      ],
+      "standing": "Volume I revision baseline staged and citation-verified (2026-12-26): all 10 pieces audited with primary sources, faulty references replaced, Marvin continuity fixed; ready for steward review and synthesis essay.",
+      "furtherStudy": [
+        "Philosophy of hope, wisdom, and practical reason",
+        "Comedy and satire as philosophical diagnosis",
+        "Human meaning in an age of machine capability"
+      ],
+      "publicFiles": [
+        {
+          "label": "Essay 1 - Don't Panic - Hope as a Primary Function",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/01-essay-1-don-t-panic-hope-as-a-primary-function.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        },
+        {
+          "label": "Essay 2 - The Problem with Knowing Too Much",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/02-essay-2-the-problem-with-knowing-too-much.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        },
+        {
+          "label": "Essay 3 - The Vogon Problem",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/03-essay-3-the-vogon-problem.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        },
+        {
+          "label": "Interlude I - The Future Is on Display",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/04-interlude-i-the-future-is-on-display.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        },
+        {
+          "label": "Essay 4 - The Babel Fish",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/05-essay-4-the-babel-fish.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        },
+        {
+          "label": "Interlude II - Brain the Size of a Planet",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/06-interlude-ii-brain-the-size-of-a-planet.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        },
+        {
+          "label": "Essay 5 - A Proper Sense of Proportion",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/07-essay-5-a-proper-sense-of-proportion.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        },
+        {
+          "label": "Essay 6 - The Infinite Improbability of Being Here",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/08-essay-6-the-infinite-improbability-of-being-here.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        },
+        {
+          "label": "Interlude III - A Reservation at the End of the Universe",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/09-interlude-iii-a-reservation-at-the-end-of-the-universe.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        },
+        {
+          "label": "Essay 7 - So Long, and Thanks for All the Fish",
+          "kind": "markdown",
+          "path": "./public-works/hitchhikers-actualis/10-essay-7-so-long-and-thanks-for-all-the-fish.md",
+          "note": "Verified & citation-audited Vol. I revision (2026-12-26)"
+        }
+      ],
+      "tags": [
+        "philosophy",
+        "hope",
+        "wisdom",
+        "douglas-adams",
+        "human-actuality",
+        "essays"
+      ],
+      "stream": "ontology-philosophy",
+      "kicker": "ESSAY SERIES / PRACTICAL PHILOSOPHY",
+      "shortQuestion": "Why do we keep mistaking intelligence for wisdom?",
+      "readMins": 10,
+      "coverPlate": "./assets/plate-human-actuality.jpg",
+      "plateFig": "Fig. 01 / Armillary & compass of practical wisdom",
+      "plates": [
+        {
+          "src": "./assets/plate-human-actuality.jpg",
+          "fig": "Fig. 01",
+          "caption": "The Hitchhiker's Guide to Human Actuality — Hope, Wisdom & Flourishing."
+        }
+      ],
+      "branch": "Philosophy & Cultural Essays"
+    },
+    {
+      "id": "OG-008",
+      "title": "Apriori-Infinitude & the Null/Nox Calculus",
+      "subtitle": "Foundational Charter, Four-Strata Architecture, and Philosophical Foundations ('Of Infinite Sets and Their Probable Fields')",
+      "format": "Paper Series & Interactive Explorer",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "philosophical-ontological",
+      "stage": "working",
+      "disciplines": [
+        "Philosophy & Ontology",
+        "Systems & Complexity"
+      ],
+      "question": "How do finite, bounded realities arise, stabilize, and maintain intelligibility and equilibrium within an unbounded ontological horizon?",
+      "summary": "Consolidates three working manuscripts under schema RD-010.1: Part I (Foundational Charter — normative scope, epistemic standards, finite mathematical core, five research planes), Part II (Four-Strata Architecture — formal bridge across Strata 0–3 and Planes P1–P5), and Part III (Philosophical Foundations — intelligibility, pre-observational possibility, structured accommodation, comparative ancestry, and red-team objections).",
+      "grounding": "Strict claim-level epistemic discipline tagging every proposition explicitly as [P] mathematically proven under stated assumptions, [N] numerically verified, [C] conceptual, or [Open] not yet established — pending independent Mathematical Proof Ledger verification.",
+      "motifs": [
+        "Four-Strata Architecture (Strata 0–3)",
+        "Five Research Planes (P1–P5)",
+        "Bounded Localization & Compensatory Equilibrium",
+        "Epistemic Tagging ([P] · [N] · [C] · [Open])",
+        "Pre-Observational Possibility & Intelligibility"
+      ],
+      "standing": "Working Open Edition (December 2026): Complete 5s-research Stage 1-5A public suite (four Idea Papers, Flagship Summation Paper, and verified interactive 4-Regime & Nox Explorer) alongside Reconciled Working Monograph RD-010.1, paired with formal Stage 5B Peer Defense NN-C01.",
+      "furtherStudy": [
+        "Philosophy of mathematics and ontology of finitude",
+        "Equilibrium, constraint intervals, and composable Markov kernels",
+        "Formal foundations of emergence and intelligibility"
+      ],
+      "publicFiles": [
+        {
+          "label": "Interactive — The 4-Regime & Nox Explorer",
+          "path": "./public-works/null-nox/null-nox-4-regime-explorer.html",
+          "kind": "html",
+          "note": "Live 4-regime simulator, presets & CX-P5-001 / M1 transfer traps"
+        },
+        {
+          "label": "01 — Between Brittle Limits and Anything Goes",
+          "path": "./public-works/null-nox/01-between-brittle-limits-and-anything-goes.md",
+          "kind": "md",
+          "note": "Start here · Idea Paper 1: founding problem, 4 strata & 4 regimes"
+        },
+        {
+          "label": "02 — What Survives the Jump? (Transfer Boundaries)",
+          "path": "./public-works/null-nox/02-what-survives-the-jump.md",
+          "kind": "md",
+          "note": "Idea Paper 2 · P2 dynamics, P3 continuous, P4 quantum & P5 coarse-graining"
+        },
+        {
+          "label": "03 — Verification, Budgets, and the AI Frontier",
+          "path": "./public-works/null-nox/03-verification-budgets-and-ai-frontier.md",
+          "kind": "md",
+          "note": "Idea Paper 3 · 3-layer monitor, galactic limits, hard safety & IAWA"
+        },
+        {
+          "label": "04 — Putting Null/Nox to Work (Practical Playbook)",
+          "path": "./public-works/null-nox/04-putting-null-nox-to-work.md",
+          "kind": "md",
+          "note": "Idea Paper 4 · Worked 5-state numbers, 5 design rules & domain playbooks"
+        },
+        {
+          "label": "05 — Flagship Summation Paper (Stage 5A)",
+          "path": "./public-works/null-nox/05-summation-bounded-adaptation-and-transfer-boundaries.md",
+          "kind": "md",
+          "note": "Unified synthesis · paired with NN-C01 Stage 5B Peer Defense"
+        },
+        {
+          "label": "RD-010.1 — Foundational Charter, Four-Strata Architecture & Philosophical Foundations",
+          "path": "./public-works/null-nox/apriori-infinitude-null-nox-rd-010.1.md",
+          "kind": "md",
+          "note": "Reconciled working monograph · Nov 2026"
+        }
+      ],
+      "tags": [
+        "ontology",
+        "metaphysics",
+        "mathematics",
+        "equilibrium",
+        "null-nox",
+        "apriori-infinitude"
+      ],
+      "stream": "ontology-philosophy",
+      "kicker": "INTERACTIVE ESSAY / 01 — 05",
+      "shortQuestion": "How do bounded systems adapt without collapsing?",
+      "readMins": 14,
+      "interactiveSpotlight": true,
+      "coverPlate": "./assets/null-nox-plate-2-four-regimes.jpg",
+      "plateFig": "Fig. 02 / Four regimes of bounded adaptation",
+      "plates": [
+        {
+          "src": "./assets/null-nox-plate-1-four-strata.jpg",
+          "fig": "Plate 1",
+          "caption": "The Four Epistemic Strata of Apriori-Infinitude."
+        },
+        {
+          "src": "./assets/null-nox-plate-2-four-regimes.jpg",
+          "fig": "Plate 2",
+          "caption": "The Four Regimes of Bounded Adaptation & Compensatory Equilibrium."
+        },
+        {
+          "src": "./assets/null-nox-plate-3-transfer-boundaries.jpg",
+          "fig": "Plate 3",
+          "caption": "Cross-Plane Transfer Boundaries (P2–P5) & Verification Budgets."
+        }
+      ],
+      "branch": "Academic Research & Systems"
+    },
+    {
+      "id": "OG-010",
+      "title": "Experientially Integrative Theology (EIT)",
+      "subtitle": "Working Charter of Theological Identity, Convictions, Anthropology, and Scholarly Method",
+      "format": "Charter",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "theological-formational",
+      "stage": "working",
+      "disciplines": [
+        "Theology & Formation",
+        "Philosophy & Ontology",
+        "Human & Behavioral"
+      ],
+      "question": "How do God's revelation, disciplined understanding, lived human experience, and whole-person formation in Christ cohere in faithful scholarship and embodied life?",
+      "summary": "Defines Experientially Integrative Theology as a Scripture-governed, historically attentive, and interdisciplinary approach to theological inquiry shaped by military service, leadership, chaplaincy, missionary work, pastoral ministry, and scholarship. Includes the Working Charter (v0.1), Personal Statement of Theological Identity, and Experientially Integrative Anthropology.",
+      "grounding": "Explicitly framed as a living scholarly charter — not a denominational confession, an exhaustive systematic theology, or a claim to have founded a new school — treating scholarship itself as a form of discipleship.",
+      "motifs": [
+        "Scripture-Governed Integrative Inquiry",
+        "Revelation · Understanding · Experience · Embodiment",
+        "Experientially Integrative Anthropology",
+        "Practitioner-Theologian Posture",
+        "Scholarship as Discipleship"
+      ],
+      "standing": "Working Draft v0.1 (November 2026) with companion Identity Statement and Anthropology texts available directly in the Open Reader.",
+      "furtherStudy": [
+        "Theological epistemology and historical theology",
+        "Biblical anthropology and whole-person formation",
+        "Dialogue between theology, chaplaincy, and behavioral sciences"
+      ],
+      "publicFiles": [
+        {
+          "label": "EIT Working Theological Charter (v0.1)",
+          "path": "./public-works/eit/eit-working-charter-v0.1.md",
+          "kind": "md",
+          "note": "Nov 24, 2026 · Core charter"
+        },
+        {
+          "label": "Personal Statement of Theological Identity & Scholarly Methodology",
+          "path": "./public-works/eit/theological-identity-and-methodology.md",
+          "kind": "md",
+          "note": "Methodological convictions"
+        },
+        {
+          "label": "Experientially Integrative Anthropology",
+          "path": "./public-works/eit/experientially-integrative-anthropology.md",
+          "kind": "md",
+          "note": "Companion anthropological study"
+        }
+      ],
+      "tags": [
+        "theology",
+        "anthropology",
+        "revelation",
+        "formation",
+        "eit",
+        "charter"
+      ],
+      "stream": "theology-formation",
+      "kicker": "WORKING CHARTER / THEOLOGY",
+      "shortQuestion": "How do revelation, understanding, and lived experience cohere?",
+      "readMins": 12,
+      "coverPlate": "./assets/plate-formation-olive.jpg",
+      "plateFig": "Fig. 01 / Integrative rootedness in embodied life",
+      "plates": [
+        {
+          "src": "./assets/plate-formation-olive.jpg",
+          "fig": "Fig. 01",
+          "caption": "Experientially Integrative Theology — Scholarship as Discipleship."
+        }
+      ],
+      "branch": "Ministry & Formation"
+    },
+    {
+      "id": "OG-005",
+      "title": "Trinamic Formation & Gospel-Centered Community",
+      "subtitle": "From Seeker to Disciple: Growing in Christ and Helping Others Grow",
+      "format": "Guide",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "theological-formational",
+      "stage": "working",
+      "disciplines": [
+        "Theology & Formation",
+        "Leadership & Organization",
+        "Human & Behavioral"
+      ],
+      "question": "How does Christian formation unfold when identity in Christ precedes ministry activity and discipleship grows through recurring layers of discovery, refinement, and integration?",
+      "summary": "Unites the GCC Theological & Formational Foundations ('the gospel is God's invitation to come home; identity before activity') with the practical GCC Discipleship Framework (Draft 4.5), presenting the Trinamic architecture and 'Layers, Not Levels' model for multiplying gospel-centered communities.",
+      "grounding": "Rooted in historic gospel convictions, grace through faith rather than institutional performance, and practical mentorship for ordinary believers and small churches.",
+      "motifs": [
+        "Identity Before Activity",
+        "Trinamic Architecture (Discovery · Refinement · Integration)",
+        "Layers, Not Levels",
+        "Decorating the Invitation Through Love & Truth",
+        "Mentorship & Missional Reproduction"
+      ],
+      "standing": "Draft 4.5 (Copyediting) + Founding Theological & Formational Archive (2015–2026), both open for direct reading.",
+      "furtherStudy": [
+        "Practical theology of spiritual formation and mentorship",
+        "Missional ecclesiology and small-church vitality",
+        "Relational discipleship vs. programmatic models"
+      ],
+      "publicFiles": [
+        {
+          "label": "GCC Theological & Formational Foundations (2015–2026)",
+          "path": "./public-works/gcmc/gcc-theological-foundations.md",
+          "kind": "md",
+          "note": "Biblical convictions & shared life"
+        },
+        {
+          "label": "Growing in Christ & Helping Others Grow (Draft 4.5)",
+          "path": "./public-works/gcmc/growing-in-christ-draft-4.5.md",
+          "kind": "md",
+          "note": "Complete GCC Discipleship Framework"
+        }
+      ],
+      "tags": [
+        "discipleship",
+        "ecclesiology",
+        "trinamic",
+        "community",
+        "gcmc",
+        "guide"
+      ],
+      "stream": "theology-formation",
+      "kicker": "FORMATION GUIDE / ECCLESIOLOGY",
+      "shortQuestion": "Can a community grow by design without becoming a machine?",
+      "readMins": 15,
+      "coverPlate": "./assets/plate-formation-olive.jpg",
+      "plateFig": "Fig. 01 / Deep-rooted community & trinamic growth",
+      "plates": [
+        {
+          "src": "./assets/plate-formation-olive.jpg",
+          "fig": "Fig. 01",
+          "caption": "Trinamic Formation — Identity Before Activity, Layers Not Levels."
+        }
+      ],
+      "branch": "Ministry & Formation"
+    },
+    {
+      "id": "OG-018",
+      "title": "Core Identity Revolution (CORE · V)",
+      "subtitle": "Know What Matters. Choose Your Direction. Put It Into Practice.",
+      "format": "Book",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "theological-formational",
+      "stage": "completed",
+      "disciplines": [
+        "Human & Behavioral",
+        "Philosophy & Ontology",
+        "Leadership & Organization"
+      ],
+      "question": "How can ordinary people clarify their core identity, anchor their decisions in lived values, and translate conviction into steady daily practice?",
+      "summary": "A complete CORE · V Field Guide and Living Workbook organized around five enduring pillars — Values, Truth, Adaptability, Community, and Growth — pairing narrative vignettes with structured personal reflection exercises.",
+      "grounding": "Explicitly framed as developmental education (not clinical therapy or counseling), honoring personal ownership of one's reflections and practical formation in everyday life.",
+      "motifs": [
+        "Values · Truth · Adaptability · Community · Growth",
+        "CORE · V Field Guide & Living Workbook",
+        "LifePrint Reflection Practice",
+        "Identity-Driven Direction"
+      ],
+      "standing": "Print Edition 1.0 review draft (October 2026, 5.5 × 8 in color interior) available directly in the Open Reader as a readable/downloadable PDF.",
+      "furtherStudy": [
+        "Personal identity formation and values clarification",
+        "Adult developmental education and habit formation",
+        "Cohort-based reflective learning"
+      ],
+      "publicFiles": [
+        {
+          "label": "Core Identity Revolution — Field Guide & Living Workbook (PDF)",
+          "path": "./public-works/core-identity-revolution/core-identity-revolution-book.pdf",
+          "kind": "pdf",
+          "note": "Print Edition 1.0 · Review draft · Oct 2026"
+        }
+      ],
+      "tags": [
+        "identity",
+        "values",
+        "workbook",
+        "core-v",
+        "book",
+        "formation"
+      ],
+      "stream": "theology-formation",
+      "kicker": "FIELD GUIDE & BOOK / FORMATION",
+      "shortQuestion": "How do lived values anchor everyday human direction?",
+      "readMins": 25,
+      "branch": "Ministry & Formation"
+    },
+    {
+      "id": "OG-020",
+      "title": "Healing a Collective Trauma — Companion Papers",
+      "subtitle": "The Self-Made Inheritance & The Price of the Victim's Crown",
+      "format": "Paper Series",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "philosophical-ontological",
+      "stage": "working",
+      "disciplines": [
+        "Human & Behavioral",
+        "Philosophy & Ontology",
+        "Culture & Language"
+      ],
+      "question": "How do communities heal from real historical injury while building enduring agency — without allowing a real wound to become an identity-trapping crown?",
+      "summary": "Two rigorous companion papers forming the intellectual spine of the book's 'Unfair Mandate': Paper I (The Self-Made Inheritance) examines agency, work, dignity, and Black capacity through Douglass, Washington, Du Bois, and modern mobility research; Paper II (The Price of the Victim's Crown) examines moral authority, incentives, and agency recovery through Sowell, Shelby Steele, Loury, and Claude Steele.",
+      "grounding": "Disciplined intellectual honesty: both papers argue a clear thesis and deliberately close by presenting the strongest objections against their own case.",
+      "motifs": [
+        "The Unfair Mandate",
+        "The Self-Made Inheritance (Capacity & Dignity)",
+        "The Price of the Victim's Crown (Agency & Incentives)",
+        "Steel-Manning Strongest Objections"
+      ],
+      "standing": "Complete Companion Papers PDF available directly in the Open Reader alongside ongoing main-book manuscript work.",
+      "furtherStudy": [
+        "Intellectual history of agency, dignity, and social capital",
+        "Self-efficacy, locus of control, and collective resilience",
+        "Ethics of historical repair and forward agency"
+      ],
+      "publicFiles": [
+        {
+          "label": "Healing a Collective Trauma — Companion Papers I & II (PDF)",
+          "path": "./public-works/healing-collective-trauma/companion-papers.pdf",
+          "kind": "pdf",
+          "note": "Complete companion papers"
+        }
+      ],
+      "tags": [
+        "agency",
+        "dignity",
+        "trauma",
+        "culture",
+        "moral-authority",
+        "essays"
+      ],
+      "stream": "ontology-philosophy",
+      "kicker": "COMPANION PAPERS / CULTURAL ETHICS",
+      "shortQuestion": "How do communities heal injury without losing agency?",
+      "readMins": 16,
+      "branch": "Culture & Collective Healing"
+    },
+    {
+      "id": "OG-019",
+      "title": "The Migration of Motivation (MotivOS)",
+      "subtitle": "Draft 2 Manuscript, MotivOS Offering Kit & 5s-Research Backbone",
+      "format": "Book & Practical Kit",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "systems-conceptual",
+      "stage": "working",
+      "disciplines": [
+        "Leadership & Organization",
+        "Human & Behavioral",
+        "Systems & Complexity"
+      ],
+      "question": "Why do the same leadership behaviors inspire one person, overwhelm another, and frustrate a third — even when all three are capable and committed?",
+      "summary": "Practical leadership and organizational framework showing why motivation migrates across responsibilities—not fixed roles—and how leaders match focus across four honest fuels (Need, Desire, Care, Calling) and the Ambassador Transfer without coercion or hollow hype. Includes the 18,845-word Draft 2 book manuscript, the 3-tool MotivOS Offering Kit (Motivation Map Diagnostic, Focus-Matching Playbook, Targeting Session Worksheet), and the verified 5s-research backbone.",
+      "grounding": "Disciplined chapter architecture: every chapter asks what existing leadership literature already solves well, what remains unexplained, and how MotivOS explains that specific gap — arguing for a different axis rather than claiming superiority.",
+      "motifs": [
+        "Participation → Contribution → Ownership → Stewardship",
+        "Direct → Coach → Empower → Commission",
+        "Source of Motivation vs. Amount of Motivation",
+        "MotivOS Architecture"
+      ],
+      "standing": "Draft 2 manuscript (18,845 words), MotivOS Offering Kit (6,646 words), and 5s-research backbone completed 2026-12-26; awaiting steward review.",
+      "furtherStudy": [
+        "Self-determination theory and motivational internalization",
+        "Situational leadership and autonomy-supportive management",
+        "Stewardship theory in organizational life"
+      ],
+      "publicFiles": [
+        {
+          "label": "The Migration of Motivation — Full Draft 2 Manuscript",
+          "kind": "markdown",
+          "path": "./public-works/motivos/the-migration-of-motivation-draft-2.md",
+          "note": "18,845-word revised book manuscript integrating verified 5s-research backbone"
+        },
+        {
+          "label": "MotivOS Kit 1 · The Motivation Map Diagnostic",
+          "kind": "markdown",
+          "path": "./public-works/motivos/motivos-kit-01-motivation-map.md",
+          "note": "Responsibility-scoped self-read & leader-read diagnostic + pre-triage"
+        },
+        {
+          "label": "MotivOS Kit 2 · Focus-Matching Playbook",
+          "kind": "markdown",
+          "path": "./public-works/motivos/motivos-kit-02-focus-matching-playbook.md",
+          "note": "Plain-English leader playbook, 1-on-1 scripts & Ambassador Transfer"
+        },
+        {
+          "label": "MotivOS Kit 3 · Targeting Session Facilitator Guide & Worksheet",
+          "kind": "markdown",
+          "path": "./public-works/motivos/motivos-kit-03-targeting-session-worksheet.md",
+          "note": "60–90 min live session guide + printable participant map"
+        },
+        {
+          "label": "5s Stage 5A · Summation Paper",
+          "kind": "markdown",
+          "path": "./public-works/motivos/5a-summation-paper.md",
+          "note": "Accessible synthesis of the MotivOS research framework"
+        },
+        {
+          "label": "5s Stage 5B · Field Architecture & Peer Defense",
+          "kind": "markdown",
+          "path": "./public-works/motivos/5b-field-architecture-defense.md",
+          "note": "Formal constructs, 13 verified primary citations & honest limits"
+        }
+      ],
+      "tags": [
+        "leadership",
+        "motivation",
+        "ownership",
+        "stewardship",
+        "motivos",
+        "book"
+      ],
+      "stream": "organizations-culture",
+      "kicker": "BOOK ARCHITECTURE / LEADERSHIP",
+      "shortQuestion": "Where does human motivation actually come from?",
+      "readMins": 11,
+      "branch": "Leadership & Organizations"
+    },
+    {
+      "id": "OG-003",
+      "title": "Human Capacity Architecture (CAA)",
+      "subtitle": "Protocol, Simulated Dry Run, and Practitioner Toolkit (v1.2.1)",
+      "format": "Program",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "empirical-applied",
+      "stage": "developing",
+      "disciplines": [
+        "Human & Behavioral",
+        "Leadership & Organization",
+        "Systems & Complexity"
+      ],
+      "question": "How do organizations convert the human capability they already employ into useful, sustainable organizational capability by removing structural friction across Capacity, Access, Agency, and Alignment?",
+      "summary": "Operationalizes the Capacity → Access → Agency → Evidence → Alignment → Development → Contribution → Multiplication chain through a repeatable team diagnostic workshop, Capacity Recovery protocol, and dependency-confirmed Utility Trap safeguards.",
+      "grounding": "Explicit pre-pilot methodological honesty: the v1.0 Complete Study Report documents a simulated dry run checking internal decision logic only — explicitly stating it does not report live participant data or claim psychometric validity yet.",
+      "motifs": [
+        "Capacity–Access–Alignment (CAA v1.2.1)",
+        "Developmental vs. Structural Friction",
+        "Capacity Release vs. True Capacity Recovery",
+        "Utility Trap Protocol (Dependency-Confirmed)"
+      ],
+      "standing": "Gate 1 — Pre-Pilot Feasibility & Measurement (October 2026). Full Study Report PDF and Practitioner Toolkit v1.2.1 are open for inspection and pilot adaptation.",
+      "furtherStudy": [
+        "Work design, structural empowerment, and bottleneck diagnostics",
+        "Discriminant validity in organizational assessment protocols",
+        "Human capability utilization without employee labeling"
+      ],
+      "publicFiles": [
+        {
+          "label": "HCA Complete Study Report v1.0 (PDF)",
+          "path": "./public-works/hca/hca-complete-study-report-v1.0.pdf",
+          "kind": "pdf",
+          "note": "Gate 1 pre-pilot report & simulated dry run"
+        },
+        {
+          "label": "CAA Practitioner Toolkit v1.2.1 (Workshop & Protocol)",
+          "path": "./public-works/hca/caa-practitioner-toolkit-v1.2.1.md",
+          "kind": "md",
+          "note": "Facilitator guide, workbook & scoring design"
+        }
+      ],
+      "tags": [
+        "human-capacity",
+        "work-design",
+        "alignment",
+        "diagnostics",
+        "caa",
+        "program"
+      ],
+      "stream": "organizations-culture",
+      "kicker": "DIAGNOSTIC PROGRAM / ORGANIZATIONS",
+      "shortQuestion": "What blocks capable people from turning skill into contribution?",
+      "readMins": 15,
+      "branch": "Leadership & Organizations"
+    },
+    {
+      "id": "OG-002",
+      "title": "Linguistic Cultural Resilience",
+      "subtitle": "Language, Dynamic Continuity, and the Persistence of Jewish Cultural Identity",
+      "format": "Monograph",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "empirical-applied",
+      "stage": "working",
+      "disciplines": [
+        "Culture & Language",
+        "Systems & Complexity",
+        "Theology & Formation"
+      ],
+      "question": "Can an identity-bearing language remain culturally consequential — carrying authority, transmitting inherited material, and generating new expression — long after it ceases to be a community's everyday vernacular?",
+      "summary": "Challenges the vernacular-only vitality yardstick (Fishman, 1991) through the Hebrew case, developing Dynamic Continuity, Core-Periphery Functional Migration, and a four-dimensional resilience model to explain how sacred/authoritative and vernacular languages coevolve across centuries of dispersion.",
+      "grounding": "Historical-comparative sociolinguistic methodology with explicit source-authority testing; framed transparently as a non-exclusive mechanism inviting comparative tests against Armenian, Irish, Welsh, and Occitan cases.",
+      "motifs": [
+        "Beyond Vernacular-Only Vitality (Fishman Critique)",
+        "Language as Cultural Infrastructure",
+        "Dynamic Continuity",
+        "Core-Periphery Functional Migration"
+      ],
+      "standing": "Draft Chapters 1–4 (Introduction, Literature Review, Methodology, Findings I) open for reading directly here; comparative non-Hebrew case tests planned next.",
+      "furtherStudy": [
+        "Comparative diaspora sociolinguistics (Armenian, Irish, Welsh, Occitan)",
+        "Reversing language shift and sacred-vernacular diglossia",
+        "Cultural transmission across generational disruption"
+      ],
+      "publicFiles": [
+        {
+          "label": "Chapter 1 — Introduction",
+          "path": "./public-works/linguistic-cultural-resilience/chapter-1-introduction.md",
+          "kind": "md",
+          "note": "Premise & critique of vernacular-only yardstick"
+        },
+        {
+          "label": "Chapter 2 — Literature Review",
+          "path": "./public-works/linguistic-cultural-resilience/chapter-2-literature-review.md",
+          "kind": "md",
+          "note": "Sociolinguistic & cultural-persistence lineage"
+        },
+        {
+          "label": "Chapter 3 — Methodology",
+          "path": "./public-works/linguistic-cultural-resilience/chapter-3-methodology.md",
+          "kind": "md",
+          "note": "Historical-comparative & source-authority protocol"
+        },
+        {
+          "label": "Chapter 4 — Findings I",
+          "path": "./public-works/linguistic-cultural-resilience/chapter-4-findings.md",
+          "kind": "md",
+          "note": "Initial analysis of the Hebrew case"
+        }
+      ],
+      "tags": [
+        "sociolinguistics",
+        "culture",
+        "hebrew",
+        "resilience",
+        "continuity"
+      ],
+      "stream": "organizations-culture",
+      "kicker": "SOCIOLINGUISTIC MONOGRAPH / CULTURE",
+      "shortQuestion": "How does a language survive centuries without everyday speech?",
+      "readMins": 18,
+      "coverPlate": "./assets/plate-linguistic-cyanotype.jpg",
+      "plateFig": "Fig. 01 / Dynamic continuity & branching cultural roots",
+      "plates": [
+        {
+          "src": "./assets/plate-linguistic-cyanotype.jpg",
+          "fig": "Fig. 01",
+          "caption": "Cyanotype Plate — Core-Periphery Functional Migration & Cultural Persistence."
+        }
+      ],
+      "branch": "Culture & Collective Healing"
+    },
+    {
+      "id": "OG-001",
+      "title": "Leader-Enacted Strategic Planning (Nonprofit Efficiency)",
+      "subtitle": "Operational Efficiency Outcomes in Strategic Planning Implemented by Nonprofit Leaders",
+      "format": "Doctoral Study",
+      "year": "2025",
+      "visibility": "public",
+      "inquiryMode": "empirical-applied",
+      "stage": "completed",
+      "disciplines": [
+        "Leadership & Organization",
+        "Systems & Complexity"
+      ],
+      "question": "How does transformational servant leadership influence Leader-Enacted Strategic Planning (LESP) and operational efficiency within a resource-constrained, volunteer-based nonprofit organization?",
+      "summary": "Qualitative single-case doctoral study (Liberty University DSL capstone) examining Abundance Land & Life (ALL-In) in the Philippines via 12 leader interviews, 15 stakeholder surveys, and 48 archival documents (2021–2024). Finds that transformational servant leadership builds deep trust and mission alignment, yet can inadvertently limit capacity through responsibility concentration unless paired with relational, non-bureaucratic systems.",
+      "grounding": "Triangulated qualitative single-case design (QDA Miner thematic coding, 8 primary themes). Explicitly scoped per doctoral capstone boundaries: single-organization study not claimed as statistically generalizable to all nonprofits.",
+      "motifs": [
+        "Leader-Enacted Strategic Planning (LESP)",
+        "Transformational Servant Leadership Paradox",
+        "Mission-Centered vs. Corporate Efficiency",
+        "Eight Empirical Nonprofit Planning Themes"
+      ],
+      "standing": "Doctoral Research Project capstone manuscript (DSL, Liberty University School of Business) readable in full here as the empirical anchor of the leadership & OD thread.",
+      "furtherStudy": [
+        "Multi-case comparative studies of volunteer-driven nonprofits",
+        "Relational systematization in mission-driven institutions",
+        "Leadership capacity concentration and delegation"
+      ],
+      "publicFiles": [
+        {
+          "label": "Doctoral Research Project — Full Manuscript (ADRP)",
+          "path": "./public-works/adrp-lesp/lesp-doctoral-study.md",
+          "kind": "md",
+          "note": "Qualitative single-case study · Liberty University DSL"
+        }
+      ],
+      "tags": [
+        "leadership",
+        "nonprofit",
+        "strategic-planning",
+        "doctoral",
+        "lesp",
+        "philippines"
+      ],
+      "stream": "organizations-culture",
+      "kicker": "DOCTORAL STUDY / NONPROFIT LEADERSHIP",
+      "shortQuestion": "When does servant leadership unintentionally bottleneck a mission?",
+      "readMins": 30,
+      "branch": "Leadership & Organizations"
+    }
+  ],
+  "connections": [
+    {
+      "from": "OG-016",
+      "to": "OG-009",
+      "type": "interdisciplinary",
+      "note": "TCT's teleological grounding in human flourishing and the Insight–Integrity–Intention Triad directly underpins Intelligence Ecology's noncompensable Tier 1 dignity gates."
+    },
+    {
+      "from": "OG-007",
+      "to": "OG-009",
+      "type": "interdisciplinary",
+      "note": "Simil-Rarity cross-domain discovery provides an epistemological mechanism for how computational layers uncover transferable intelligence patterns across distant fields."
+    },
+    {
+      "from": "OG-008",
+      "to": "OG-007",
+      "type": "interdisciplinary",
+      "note": "Both examine how structured coherence and emergence arise under constraint — Null/Nox ontologically, Simil-Rarities cognitively."
+    },
+    {
+      "from": "OG-011",
+      "to": "OG-009",
+      "type": "interdisciplinary",
+      "note": "Human Actuality's four confusions (intelligence vs. wisdom, efficiency vs. goodness) explain in plain philosophy why IERC refuses to equate raw compute with human flourishing."
+    },
+    {
+      "from": "OG-017",
+      "to": "OG-009",
+      "type": "intradisciplinary",
+      "note": "Enduring Control's analysis of how systems preserve influence after formal authority ends informs IERC's safeguards against vendor lock-in and institutional capture."
+    },
+    {
+      "from": "OG-017",
+      "to": "OG-020",
+      "type": "interdisciplinary",
+      "note": "Enduring Control supplies the fair evidentiary framework for telling what past harm still causes; Healing a Collective Trauma explores how people reclaim agency without turning a wound into a crown."
+    },
+    {
+      "from": "OG-010",
+      "to": "OG-005",
+      "type": "intradisciplinary",
+      "note": "Experientially Integrative Theology provides the Scripture-governed method and anthropology lived out practically in Trinamic Formation and GCMC."
+    },
+    {
+      "from": "OG-016",
+      "to": "OG-010",
+      "type": "interdisciplinary",
+      "note": "TCT's covenantal ethics and virtue-telos posture share the same theological-philosophical root of relational faithfulness articulated in EIT."
+    },
+    {
+      "from": "OG-011",
+      "to": "OG-010",
+      "type": "interdisciplinary",
+      "note": "Human Actuality's exploration of hope and lived wisdom converses directly with EIT's integration of revealed truth, understanding, and embodied life."
+    },
+    {
+      "from": "OG-018",
+      "to": "OG-005",
+      "type": "intradisciplinary",
+      "note": "Core Identity Revolution translates identity-before-activity into a structured Values–Truth–Adaptability–Community–Growth living workbook."
+    },
+    {
+      "from": "OG-018",
+      "to": "OG-019",
+      "type": "interdisciplinary",
+      "note": "CORE · V clarifies personal identity and values; The Ownership Continuum traces how internally anchored motivation grows from participation into stewardship."
+    },
+    {
+      "from": "OG-019",
+      "to": "OG-003",
+      "type": "interdisciplinary",
+      "note": "The Ownership Continuum examines internal vs. external motivation while Human Capacity Architecture diagnoses the structural friction that blocks capable people from acting."
+    },
+    {
+      "from": "OG-001",
+      "to": "OG-003",
+      "type": "intradisciplinary",
+      "note": "The doctoral study's finding that servant leadership can inadvertently concentrate responsibility directly motivates HCA's Capacity–Access–Alignment diagnostic."
+    },
+    {
+      "from": "OG-001",
+      "to": "OG-019",
+      "type": "interdisciplinary",
+      "note": "LESP's tension between relational trust and systematic execution connects directly to MotivOS's shift from directing to empowering and commissioning."
+    },
+    {
+      "from": "OG-002",
+      "to": "OG-005",
+      "type": "interdisciplinary",
+      "note": "Dynamic Continuity in linguistic-cultural survival parallels how living faith communities preserve core gospel identity while adapting across generations."
+    },
+    {
+      "from": "OG-021",
+      "to": "OG-009",
+      "type": "interdisciplinary",
+      "note": "Sovereign Digital Continuity operationalizes Intelligence Ecology's noncompensable Tier 1 dignity and safety gates at the personal identity and AI-agent delegation layer."
+    },
+    {
+      "from": "OG-021",
+      "to": "OG-016",
+      "type": "interdisciplinary",
+      "note": "TCT's Computational Sovereignty (P2) and Layer 5 Human-in-the-Loop of Meaning (P3) supply the moral architecture grounding SDC's human continuity root and dignity firewall."
+    },
+    {
+      "from": "OG-021",
+      "to": "OG-017",
+      "type": "intradisciplinary",
+      "note": "Enduring Control diagnoses how institutional influence outlives formal authority; SDC diagnoses open-protocol recentralization and builds credible exit and discontinuity boundaries."
+    },
+    {
+      "from": "OG-021",
+      "to": "OG-002",
+      "type": "interdisciplinary",
+      "note": "Linguistic Cultural Resilience's Dynamic Continuity across institutional dispersion parallels SDC's separation of enduring continuity roots from transient platforms and active keys."
+    },
+    {
+      "from": "OG-022",
+      "to": "OG-021",
+      "type": "intradisciplinary",
+      "note": "Bidirectional companion pair: SDC (OG-021) supplies the value-agnostic KERI/VC 2.0/BBS provenance substrate and contextual discontinuity boundary beneath PR-001's Human Dignity Firewall (RP-14) and PR-OV's bounded four-lens valuation (OG-022); both independently corroborate socio-legal anti-unraveling firewalls and share Field Test F3 (reconciling pairwise unlinkability with Sybil/lineage defense)."
+    },
+    {
+      "from": "OG-022",
+      "to": "OG-009",
+      "type": "interdisciplinary",
+      "note": "IERC's noncompensable Tier-1 Human Dignity and Safety gates (Ethical Voice Charter v0.7.2) directly anchor PR-001's Human Dignity Firewall (RP-14) and four agency-anchor protections."
+    },
+    {
+      "from": "OG-022",
+      "to": "OG-008",
+      "type": "interdisciplinary",
+      "note": "Null/Nox's priced compensatory equilibrium and cross-plane transfer boundaries parallel PR-OV's refusal to collapse four independent valuation lenses into one composite scalar."
+    },
+    {
+      "from": "OG-022",
+      "to": "OG-017",
+      "type": "intradisciplinary",
+      "note": "The Architecture of Enduring Control diagnoses post-authority institutional capture—informing PR-001's three-tier compute governance and anti-unraveling non-disclosure shields."
+    },
+    {
+      "from": "OG-023",
+      "to": "OG-009",
+      "type": "intradisciplinary",
+      "note": "MFL Lab operationalizes Intelligence Ecology's Intelligent Sufficiency (F04) and Ethical Voice Charter (dignity floor and halt authority) at the software-meaning and machine-authoring layer."
+    },
+    {
+      "from": "OG-023",
+      "to": "OG-016",
+      "type": "interdisciplinary",
+      "note": "TCT's Layer 5 Human-in-the-Loop of Meaning (P3) and Computational Sovereignty (P2) directly ground MFL's separation of human authority and semantic intent from executable code."
+    },
+    {
+      "from": "OG-023",
+      "to": "OG-021",
+      "type": "intradisciplinary",
+      "note": "SDC preserves personal identity continuity across transient platforms; MFL preserves computational identity and historical rule integrity across software change and migration."
+    },
+    {
+      "from": "OG-023",
+      "to": "OG-017",
+      "type": "interdisciplinary",
+      "note": "Enduring Control's Origin Test and post-authority persistence analysis inform MFL-G1's critique of opaque source-file lock-in when builders depart."
+    },
+    {
+      "from": "OG-011",
+      "to": "OG-023",
+      "type": "interdisciplinary",
+      "note": "Hitchhiker's Guide to Human Actuality voices the cultural/humanist side of The Ethical Machine's dignity-before-intelligence thesis."
     }
   ]
 }
