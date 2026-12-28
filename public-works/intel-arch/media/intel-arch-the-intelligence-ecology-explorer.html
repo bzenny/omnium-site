@@ -1,0 +1,2185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="briefing">
+  <title>The Intelligence Ecology Explorer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --tertiary: #785008;
+      --error: #b42318;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* Shared semantic tokens */
+      --positive: #2b6e52;
+      --warning: #b45309;
+      --tag-bg: #f5e6c4;
+      --positive-bg: #e7f3ed;
+      --error-bg: #fceae8;
+      --secondary-bg: #e8f0f3;
+      --focus: var(--secondary);
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.4rem, 1.5rem + 3.4vw, 4.1rem);
+      --headline-size: clamp(1.65rem, 1.2rem + 1.6vw, 2.35rem);
+      --subhead-size: clamp(1.15rem, 1.05rem + 0.45vw, 1.375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.09375rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.1vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .page-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-xl);
+      padding: var(--space-lg) var(--space-lg) var(--space-3xl);
+      max-width: 1180px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Typography helpers */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      letter-spacing: var(--heading-tracking);
+      color: var(--on-surface);
+      margin: 0;
+    }
+    p { margin: 0; }
+    .prose {
+      max-width: 68ch;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .prose strong { font-weight: 600; color: var(--on-surface); }
+    .prose code, .mono {
+      font-family: var(--font-label);
+      font-size: 0.9em;
+      background: var(--surface-container);
+      padding: 0.1em 0.35em;
+      border-radius: var(--badge-radius);
+    }
+
+    /* Dossier bar & section headers */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm) var(--space-md);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .dossier-pill {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: var(--badge-radius);
+      display: inline-block;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      background: var(--surface-container);
+      padding: 0.18rem 0.45rem;
+      border-radius: var(--badge-radius);
+    }
+
+    .hero-title {
+      font-size: var(--display-size);
+      line-height: 1.05;
+      max-width: 18ch;
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+      line-height: 1.45;
+      color: var(--secondary);
+      max-width: 62ch;
+      margin-top: var(--space-sm);
+    }
+    .section-title {
+      font-size: var(--headline-size);
+      line-height: 1.12;
+      max-width: 34ch;
+    }
+    .section-deck {
+      font-family: var(--font-body);
+      font-weight: 500;
+      color: var(--secondary);
+      font-size: var(--subhead-size);
+      line-height: 1.4;
+      max-width: 64ch;
+      margin-top: var(--space-xs);
+    }
+
+    /* Quick landmark index strip */
+    .landmark-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding: var(--space-sm) 0;
+      border-top: 1px solid var(--outline-variant);
+      border-bottom: 1px solid var(--outline-variant);
+      margin-top: var(--space-lg);
+    }
+    .landmark-link {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-decoration: none;
+      color: var(--on-surface);
+      padding: 0.45rem 0.7rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      border: 1px solid transparent;
+      border-radius: var(--rounded);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .landmark-link:hover {
+      background: var(--surface-container-low);
+      border-color: var(--outline-variant);
+    }
+    .landmark-link span { color: var(--secondary); font-weight: 600; }
+
+    /* Cards & figure panels */
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      container-type: inline-size;
+    }
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .kpi-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-top: 2.5px solid var(--outline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .kpi-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+    }
+    .kpi-value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.65rem, 1.35rem + 0.9vw, 2.1rem);
+      line-height: 1.1;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+    }
+    .kpi-value.accent-secondary { color: var(--secondary); }
+    .kpi-value.accent-tertiary { color: var(--tertiary); }
+    .kpi-value.accent-error { color: var(--error); }
+    .kpi-value.accent-positive { color: var(--positive); }
+    .kpi-note {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.45;
+    }
+
+    /* Section layout */
+    .story-section {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+      padding-top: var(--space-lg);
+    }
+    .split-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.25fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+    }
+
+    /* Buttons & controls */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    button, .btn {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.875rem;
+      min-height: 44px;
+      padding: 0.55rem 0.95rem;
+      border-radius: var(--rounded);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    button:hover:not(:disabled) {
+      background: var(--surface-container);
+      border-color: var(--on-surface);
+    }
+    button.btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    button.btn-primary:hover:not(:disabled) {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+    button.is-active {
+      background: var(--secondary);
+      color: var(--on-primary);
+      border-color: var(--secondary);
+    }
+    button.btn-gold {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--on-primary-container);
+    }
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Tags & badges */
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.18rem 0.5rem;
+      border-radius: var(--rounded-full);
+      background: var(--tag-bg);
+      color: var(--tertiary);
+      white-space: nowrap;
+    }
+    .tag-ok { background: var(--positive-bg); color: var(--positive); }
+    .tag-err { background: var(--error-bg); color: var(--error); }
+    .tag-info { background: var(--secondary-bg); color: var(--secondary); }
+    .tag-neutral { background: var(--surface-container); color: var(--on-surface-variant); }
+
+    /* Interactive ESO Toggle Cards */
+    .eso-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .eso-item {
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      background: var(--background);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-sm) var(--space-md);
+      align-items: center;
+    }
+    .eso-item-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--on-surface);
+    }
+    .eso-item-desc {
+      font-size: 0.85rem;
+      color: var(--on-surface-variant);
+      margin-top: 2px;
+    }
+    .seg-toggle {
+      display: inline-flex;
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      overflow: hidden;
+      background: var(--surface-container);
+    }
+    .seg-toggle button {
+      border: none;
+      border-radius: 0;
+      min-height: 44px;
+      padding: 0.4rem 0.75rem;
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      background: transparent;
+    }
+    .seg-toggle button.is-eso {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .seg-toggle button.is-participant {
+      background: var(--secondary);
+      color: var(--on-primary);
+    }
+
+    /* Frame tuple F = (P, T, E, R, H) strip */
+    .tuple-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .tuple-cell {
+      background: var(--surface-container);
+      border-top: 2px solid var(--secondary);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: 0 0 var(--rounded) var(--rounded);
+    }
+    .tuple-letter {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--secondary);
+    }
+    .tuple-name {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: var(--on-surface);
+      margin-top: 2px;
+    }
+    .tuple-desc {
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* E-SoS SVG Canvas */
+    .svg-stage {
+      width: 100%;
+      background: var(--background);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm);
+    }
+    .svg-stage svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .node-box { transition: opacity var(--dur-short) var(--ease-out); }
+    .edge-path { transition: stroke var(--dur-short) var(--ease-out), stroke-dasharray var(--dur-short) var(--ease-out), opacity var(--dur-short) var(--ease-out); }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+    th {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--on-surface-variant);
+      text-align: left;
+      padding: var(--space-sm) var(--space-sm);
+      border-bottom: var(--section-rule);
+      white-space: nowrap;
+    }
+    td {
+      padding: 0.65rem var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: middle;
+    }
+    td.num, th.num {
+      text-align: right;
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+    }
+    tr.clickable-row {
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    tr.clickable-row:hover { background: var(--surface-container); }
+    tr.clickable-row.is-selected { background: var(--secondary-bg); }
+
+    /* Chart containers */
+    .chart-box {
+      position: relative;
+      width: 100%;
+      min-height: 300px;
+      height: 320px;
+    }
+    .chart-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-xs) var(--space-md);
+      margin-bottom: var(--space-sm);
+    }
+    .chart-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.15rem;
+      color: var(--on-surface);
+    }
+    .chart-sub {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .chart-source {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      color: var(--on-surface-variant);
+      margin-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-xs);
+    }
+
+    /* Inputs & sliders */
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .control-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--on-surface);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--secondary);
+      min-height: 44px;
+      cursor: pointer;
+    }
+    select {
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      min-height: 44px;
+      padding: 0.5rem 2rem 0.5rem 0.75rem;
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+    }
+
+    /* Inheritance regime tabs */
+    .regime-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .regime-card {
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      background: var(--background);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .regime-card.is-winner {
+      border-color: var(--secondary);
+      border-width: 1.5px;
+      background: var(--surface-container-low);
+    }
+
+    /* Scorecard Grid */
+    .scorecard-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: var(--space-md);
+      padding: var(--space-md) 0;
+      border-bottom: 1px solid var(--outline-variant);
+      align-items: center;
+    }
+    .scorecard-row:last-child { border-bottom: none; }
+
+    /* Proportion bar */
+    .prop-track {
+      height: 8px;
+      background: var(--surface-container-high);
+      border-radius: var(--badge-radius);
+      overflow: hidden;
+      margin-top: var(--space-xs);
+    }
+    .prop-fill {
+      height: 100%;
+      background: var(--data-1);
+      transition: width var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+    }
+
+    /* Collapsible details */
+    details.method-drawer {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+    details.method-drawer summary {
+      cursor: pointer;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--secondary);
+      font-weight: 600;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+
+    @container (max-width: 560px) {
+      .eso-item { grid-template-columns: 1fr; }
+      .scorecard-row { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 860px) {
+      .split-grid, .two-col, .regime-grid { grid-template-columns: 1fr; }
+      .tuple-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid { padding: var(--space-md) var(--space-md) var(--space-2xl); gap: var(--space-lg); }
+      .figure-card { padding: var(--space-md); }
+      .tuple-grid { grid-template-columns: 1fr; }
+      .chart-box { min-height: 250px; height: 260px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- OPENING HEADER & HOOK -->
+    <header>
+      <div class="dossier-bar">
+        <span class="dossier-pill">Intelligence Ecology Explorer</span>
+        <span class="dossier-meta">Stage 1–5B Research Synthesis · Architecture, Provenance &amp; Long-Horizon Feedback</span>
+      </div>
+      <h1 class="hero-title">The Organization of Intelligence vs. Its Capacity</h1>
+      <p class="standfirst">
+        Give an engineer a faster calculator, and he solves an equation in half the time. Give every actor in a fragmented chain a stronger language model without changing what links them, and everyone simply becomes faster at applying the wrong equation.
+      </p>
+
+      <nav class="landmark-nav" aria-label="Explorer sections">
+        <a class="landmark-link" href="#sec-eso"><span>01</span> Evaluator-Supplied Organization</a>
+        <a class="landmark-link" href="#sec-esos"><span>02</span> Epistemic Systems-of-Systems</a>
+        <a class="landmark-link" href="#sec-pilot1"><span>03</span> Pilot 01: Database Control</a>
+        <a class="landmark-link" href="#sec-pilot2"><span>04</span> Pilot 02: Scale &amp; Ecology</a>
+        <a class="landmark-link" href="#sec-inheritance"><span>05</span> Inheritance &amp; Remainder</a>
+        <a class="landmark-link" href="#sec-scorecard"><span>06</span> Practitioner ESO Audit</a>
+      </nav>
+    </header>
+
+    <!-- HEADLINE EMPIRICAL KPI STRIP -->
+    <section aria-label="Key empirical findings" class="card-grid">
+      <article class="kpi-card">
+        <span class="kpi-label">Drift-Case Recall (C4-DRIFT)</span>
+        <span class="kpi-value accent-secondary">0% → 66.7%</span>
+        <p class="kpi-note">SQLite control ties linked provenance on clean records (100%), then drops to 0% under schema drift where linked records recover 2/3 at 0% false alerts.</p>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Alert Exhaustion Collapse</span>
+        <span class="kpi-value accent-error">50.0% → 6.4%</span>
+        <p class="kpi-note">Under a fixed 40 h review ceiling, unlinked warnings degrade effective verified recall as false-alert multipliers climb from 0× to 4×.</p>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">10-Year Novelty Share</span>
+        <span class="kpi-value accent-tertiary">30.0% → 1.68%</span>
+        <p class="kpi-note">Unprotected fast-track review pushes conventional model accuracy to 95.4% while starving novel engineering to 1.68%—stabilized at 20.83% via ring-fenced headroom.</p>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Maintenance Amortization</span>
+        <span class="kpi-value accent-positive">4.98 h → 0.25 h</span>
+        <p class="kpi-note">Extra provenance labor per recovered drift permit drops ~20× from tiny one-off registries (N=12) to regional multi-year networks (N=1000).</p>
+      </article>
+    </section>
+
+    <!-- SECTION 01: EVALUATOR-SUPPLIED ORGANIZATION (ESO) -->
+    <section id="sec-eso" class="story-section">
+      <div>
+        <div class="dossier-bar">
+          <span class="index-num">01</span>
+          <span class="dossier-meta">Conceptual Framing · Programmatically Missing the Point</span>
+        </div>
+        <h2 class="section-title">Benchmarks measure the calculator inside the spotlight while hiding the organizing apparatus</h2>
+        <p class="section-deck">Every capability claim must be indexed to a five-part Evaluation Frame F = (P, T, E, R, H) separating intrinsic participant capacity from Evaluator-Supplied Organization.</p>
+      </div>
+
+      <div class="prose">
+        <p>
+          Suppose an engineer discovers an error in Equation 17 of a widely used design handbook. Somewhere, a structural drawing already relies on that equation. A supplier has exported a schedule. A subcontractor copied the formula into a local spreadsheet named <code>Final_v3.xlsx</code>. Correcting the engineer’s desk copy answers only the smallest part of the problem; the consequential question is how the correction reaches every downstream decision that depended on the error.
+        </p>
+        <p>
+          As Edwin Hutchins demonstrated in <em>Cognition in the Wild</em>, determining a ship’s position cannot be localized inside any single sailor—it propagates across people, charts, instruments, and conventions. Yet conventional AI evaluations isolate a problem, hand the clean document to a solver, verify the answer with a private oracle, and credit the entire composite performance <code>Perf(P, Org | F)</code> to model capacity <code>Cap(P | F)</code> alone.
+        </p>
+      </div>
+
+      <div class="tuple-grid" aria-label="Five-part Evaluation Frame F = (P, T, E, R, H)">
+        <div class="tuple-cell">
+          <div class="tuple-letter">P</div>
+          <div class="tuple-name">Participant</div>
+          <div class="tuple-desc">Bounded human, AI model, human-tool pair, or multi-authority network.</div>
+        </div>
+        <div class="tuple-cell">
+          <div class="tuple-letter">T</div>
+          <div class="tuple-name">Task &amp; Validity</div>
+          <div class="tuple-desc">Target engineering judgment and ground-truth verification criteria.</div>
+        </div>
+        <div class="tuple-cell">
+          <div class="tuple-letter">E</div>
+          <div class="tuple-name">Environment</div>
+          <div class="tuple-desc">Institutional landscape, schema drift, defunct vendors, and refusal rights.</div>
+        </div>
+        <div class="tuple-cell">
+          <div class="tuple-letter">R</div>
+          <div class="tuple-name">Resource Budget</div>
+          <div class="tuple-desc">Compute, latency, maintenance labor, and finite human review hours.</div>
+        </div>
+        <div class="tuple-cell">
+          <div class="tuple-letter">H</div>
+          <div class="tuple-name">Horizon</div>
+          <div class="tuple-desc">Evaluation window—weekend benchmark vs. 10-year replacement ecology.</div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE MODULE 1: ESO SPOTLIGHT & BOUNDARY SHIFT -->
+      <div class="figure-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Interactive ESO Spotlight &amp; Boundary-Shift Inspector</div>
+            <div class="chart-sub">Toggle who supplies each organizing step—the Model (P) or the Evaluator Harness (ESO)</div>
+          </div>
+          <div class="btn-row">
+            <button type="button" onclick="applyEsoPreset('benchmark')">Conventional Benchmark</button>
+            <button type="button" onclick="applyEsoPreset('field')">Real-World E-SoS</button>
+          </div>
+        </div>
+
+        <div class="split-grid">
+          <div class="eso-list" id="eso-steps-list"></div>
+
+          <div class="aside-box">
+            <div class="kpi-label">Attribution &amp; Deployment Diagnostic</div>
+            <div style="display:flex; align-items:baseline; justify-content:space-between; gap: var(--space-md); margin-top: var(--space-xs);">
+              <span class="kpi-value accent-secondary" id="eso-credit-readout">100% ESO</span>
+              <span class="tag" id="eso-risk-tag">Spotlight Illusion</span>
+            </div>
+            <div class="prop-track" aria-hidden="true">
+              <div class="prop-fill" id="eso-bar-fill" style="width: 0%;"></div>
+            </div>
+            <p class="kpi-note" id="eso-diagnostic-copy" style="margin-top: var(--space-sm);"></p>
+
+            <div style="border-top: 1px solid var(--outline-variant); margin-top: var(--space-md); padding-top: var(--space-md);">
+              <div class="kpi-label">Boundary Shift Check (Intervention T3 · Mandatory Dual Reporting)</div>
+              <p class="kpi-note" style="margin-top: 4px;">
+                A team’s 2-year audit method is compiled into an apprentice’s software linter. Where did intelligence move?
+              </p>
+              <div class="btn-row" style="margin-top: var(--space-sm);">
+                <button type="button" id="btn-bound-narrow" class="is-active" onclick="setBoundaryMode('narrow')">Narrow Boundary (Apprentice)</button>
+                <button type="button" id="btn-bound-wide" onclick="setBoundaryMode('wide')">Wide Boundary (Compiled History)</button>
+              </div>
+              <p id="boundary-readout" style="font-size: 0.875rem; margin-top: var(--space-sm); color: var(--on-surface);"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: EPISTEMIC SYSTEMS-OF-SYSTEMS (E-SoS) -->
+    <section id="sec-esos" class="story-section">
+      <div>
+        <div class="dossier-bar">
+          <span class="index-num">02</span>
+          <span class="dossier-meta">Institutional Architecture · Maier’s Criteria Applied to Knowledge</span>
+        </div>
+        <h2 class="section-title">Beyond the single-command ship: independent institutions hold the right to decline</h2>
+        <p class="section-deck">Four language models inside one Python harness still obey a single owner. Real engineering failures cross autonomous authorities with different schemas, commercial lifecycles, and refusal rights.</p>
+      </div>
+
+      <div class="prose">
+        <p>
+          Mark Maier distinguished true <strong>Systems-of-Systems</strong> by two criteria: <em>operational independence</em> (each entity delivers useful service alone) and <em>managerial independence</em> (each controls its own budget, software lifecycle, and legal obligations). In an <strong>Epistemic System-of-Systems (E-SoS)</strong>, no central administrator can force a university laboratory, a standards publisher, a CAD vendor, and a municipal building registry to share one database key.
+        </p>
+        <p>
+          Crucially, durability requires <strong>Retraction Symmetry</strong>: withdrawing a faulty warning cleanly—without triggering phantom inspections or erasing co-occurring valid alerts on the same structure—while remaining honest about the <strong>Right to Decline</strong> when an independent contractor keeps calculations in an unlinked local file.
+        </p>
+      </div>
+
+      <!-- INTERACTIVE MODULE 2: E-SoS TOPOLOGY SIMULATOR -->
+      <div class="figure-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Epistemic System-of-Systems (E-SoS) Fault &amp; Retraction Simulator</div>
+            <div class="chart-sub">Step through the 5 institutional events from Pilot 01 to watch provenance &amp; SQL links diverge</div>
+          </div>
+        </div>
+
+        <div class="btn-row" id="esos-scenario-buttons" style="margin-bottom: var(--space-md);">
+          <button type="button" class="is-active" data-sc="0" onclick="setEsosScenario(0)">1. Lab Warning W-29</button>
+          <button type="button" data-sc="1" onclick="setEsosScenario(1)">2. Renumbered EQ-17 → EQ-22</button>
+          <button type="button" data-sc="2" onclick="setEsosScenario(2)">3. Defunct CAD Vendor + NULL</button>
+          <button type="button" data-sc="3" onclick="setEsosScenario(3)">4. Calibration Retraction R-29</button>
+          <button type="button" data-sc="4" onclick="setEsosScenario(4)">5. Opt-Out Final_v3.xlsx</button>
+        </div>
+
+        <div class="split-grid">
+          <div class="svg-stage">
+            <svg viewBox="0 0 640 370" role="img" aria-label="Epistemic System-of-Systems institutional topology diagram">
+              <!-- Connections -->
+              <line id="edge-lab-std" class="edge-path" x1="150" y1="75" x2="310" y2="75" stroke="var(--secondary)" stroke-width="2.5" />
+              <line id="edge-std-cad" class="edge-path" x1="395" y1="105" x2="395" y2="175" stroke="var(--secondary)" stroke-width="2.5" />
+              <line id="edge-cad-muni" class="edge-path" x1="310" y1="210" x2="185" y2="210" stroke="var(--secondary)" stroke-width="2.5" />
+              <line id="edge-labb-muni" class="edge-path" x1="110" y1="275" x2="110" y2="245" stroke="var(--data-context)" stroke-width="2" stroke-dasharray="4 4" />
+              <line id="edge-optout" class="edge-path" x1="470" y1="295" x2="210" y2="230" stroke="var(--data-4)" stroke-width="1.8" stroke-dasharray="3 5" opacity="0.45" />
+
+              <!-- Canonical Concept Ribbon -->
+              <rect id="canon-ribbon" x="20" y="130" width="600" height="28" rx="4" fill="var(--secondary-bg)" stroke="var(--secondary)" stroke-width="1" />
+              <text id="canon-ribbon-text" x="320" y="148" text-anchor="middle" font-family="Geist Mono, monospace" font-size="11" fill="var(--secondary)" font-weight="600">
+                CANONICAL CONCEPT: CDSA:THERMAL-JOINT-LOAD-V4 · ENVELOPE: [-20, 0]°C
+              </text>
+
+              <!-- Node: University Lab A -->
+              <g id="node-laba" class="node-box">
+                <rect x="20" y="35" width="165" height="72" rx="6" fill="var(--surface-container-low)" stroke="var(--on-surface)" stroke-width="1.5" />
+                <text x="32" y="57" font-family="Geist Mono, monospace" font-size="10" fill="var(--on-surface-variant)">AUTHORITY 01</text>
+                <text x="32" y="75" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="var(--on-surface)">University Lab A</text>
+                <text id="node-laba-sub" x="32" y="94" font-family="Geist Mono, monospace" font-size="10" fill="var(--tertiary)">Issues Warning W-29</text>
+              </g>
+
+              <!-- Node: Standards Association -->
+              <g id="node-std" class="node-box">
+                <rect x="310" y="35" width="185" height="72" rx="6" fill="var(--surface-container-low)" stroke="var(--on-surface)" stroke-width="1.5" />
+                <text x="322" y="57" font-family="Geist Mono, monospace" font-size="10" fill="var(--on-surface-variant)">AUTHORITY 02</text>
+                <text x="322" y="75" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="var(--on-surface)">Standards Assoc.</text>
+                <text id="node-std-sub" x="322" y="94" font-family="Geist Mono, monospace" font-size="10" fill="var(--secondary)">Publishes EQ-17 @ Ed.4</text>
+              </g>
+
+              <!-- Node: Municipal Registry -->
+              <g id="node-muni" class="node-box">
+                <rect x="20" y="175" width="185" height="72" rx="6" fill="var(--surface-container-low)" stroke="var(--on-surface)" stroke-width="1.5" />
+                <text x="32" y="197" font-family="Geist Mono, monospace" font-size="10" fill="var(--on-surface-variant)">AUTHORITY 04</text>
+                <text x="32" y="215" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="var(--on-surface)">Municipal Registry</text>
+                <text id="node-muni-sub" x="32" y="234" font-family="Geist Mono, monospace" font-size="10" fill="var(--secondary)">Permits P-01 to P-12</text>
+              </g>
+
+              <!-- Node: CAD Vendor -->
+              <g id="node-cad" class="node-box">
+                <rect id="node-cad-rect" x="310" y="175" width="185" height="72" rx="6" fill="var(--surface-container-low)" stroke="var(--on-surface)" stroke-width="1.5" />
+                <text x="322" y="197" font-family="Geist Mono, monospace" font-size="10" fill="var(--on-surface-variant)">AUTHORITY 03</text>
+                <text x="322" y="215" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="var(--on-surface)">CAD Software Vendor</text>
+                <text id="node-cad-sub" x="322" y="234" font-family="Geist Mono, monospace" font-size="10" fill="var(--positive)">Active Export Schema</text>
+              </g>
+
+              <!-- Node: Independent Lab B -->
+              <g id="node-labb" class="node-box">
+                <rect x="20" y="275" width="215" height="72" rx="6" fill="var(--surface-container-low)" stroke="var(--outline-variant)" stroke-width="1.5" />
+                <text x="32" y="297" font-family="Geist Mono, monospace" font-size="10" fill="var(--on-surface-variant)">AUTHORITY 05 · REPLICATION</text>
+                <text x="32" y="315" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="var(--on-surface)">Independent Lab B</text>
+                <text id="node-labb-sub" x="32" y="334" font-family="Geist Mono, monospace" font-size="10" fill="var(--on-surface-variant)">Standby Verification</text>
+              </g>
+
+              <!-- Node: Opt-Out Subcontractor -->
+              <g id="node-optout" class="node-box">
+                <rect x="385" y="275" width="235" height="72" rx="6" fill="var(--surface-container)" stroke="var(--data-4)" stroke-width="1.5" stroke-dasharray="4 3" />
+                <text x="397" y="297" font-family="Geist Mono, monospace" font-size="10" fill="var(--error)">RIGHT TO DECLINE</text>
+                <text x="397" y="315" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="var(--on-surface)">Subcontractor (P-12)</text>
+                <text id="node-optout-sub" x="397" y="334" font-family="Geist Mono, monospace" font-size="10" fill="var(--error)">Unlinked Final_v3.xlsx</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="aside-box" id="esos-panel">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:var(--space-sm);">
+              <span class="kpi-label" id="esos-step-label">Event 1 of 5</span>
+              <span class="tag tag-info" id="esos-status-tag">Synchronized</span>
+            </div>
+            <h3 id="esos-title" style="font-size: 1.25rem; margin-top: var(--space-xs);"></h3>
+            <p id="esos-desc" style="font-size: 0.9rem; margin-top: var(--space-sm); color: var(--on-surface);"></p>
+
+            <div style="margin-top: var(--space-md); display: flex; flex-direction: column; gap: var(--space-sm);">
+              <div style="background: var(--surface-container-low); border: var(--card-border); padding: var(--space-sm) var(--space-md); border-radius: var(--rounded);">
+                <div class="kpi-label">DB-CTRL-STRONG (SQLite Foreign Keys)</div>
+                <div id="esos-sql-outcome" style="font-size: 0.85rem; margin-top: 2px;"></div>
+              </div>
+              <div style="background: var(--surface-container-low); border: 1.5px solid var(--secondary); padding: var(--space-sm) var(--space-md); border-radius: var(--rounded);">
+                <div class="kpi-label" style="color: var(--secondary);">LDR-ARCH (Canonical Concept + Envelope)</div>
+                <div id="esos-ldr-outcome" style="font-size: 0.85rem; margin-top: 2px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: PILOT 01 BENCHMARK & DATABASE CONTROL -->
+    <section id="sec-pilot1" class="story-section">
+      <div>
+        <div class="dossier-bar">
+          <span class="index-num">03</span>
+          <span class="dossier-meta">Pilot 01 · Deterministic 12-Permit Database Control Benchmark</span>
+        </div>
+        <h2 class="section-title">First rule of practical architecture: do not build a provenance layer when a database already wins</h2>
+        <p class="section-deck">In a SHA-256 pre-registered 12-permit testbed, a competent normalized SQLite database tied linked provenance at 100% recall and 0% false alerts on clean records—before collapsing to 0% under cross-authority drift.</p>
+      </div>
+
+      <div class="prose">
+        <p>
+          To avoid strawmanning ordinary engineering tools, Pilot 01 pitted unlinked document memos (<code>ORD-DOC</code>) and a strong normalized SQLite schema (<code>DB-CTRL-STRONG</code>—with composite foreign keys, interval overlap filtering, and SQL retraction joins) against versioned Linked Decision Records (<code>LDR-ARCH</code>) across four permit families: clean revisions (<code>C1-REV</code>), calibration retractions (<code>C2-RET</code>), superficial lookalikes (<code>C3-SIM</code>), and multi-authority discontinuity (<code>C4-DRIFT</code>).
+        </p>
+        <p>
+          The empirical boundary is exact: whenever one organization controls the schema and edition numbers stay synchronized (<code>C1–C3</code>), SQLite wins at less than half the maintenance labor (<code>8.0 h</code> vs. <code>18.0 h</code>). Linked architecture earns its keep strictly across institutional discontinuity—recovering renumbered (<code>P-09</code>) and defunct-vendor/missing-edition (<code>P-10</code>) permits while remaining honestly bounded by subcontractor opt-out (<code>P-12</code>).
+        </p>
+      </div>
+
+      <!-- INTERACTIVE MODULE 3: PILOT 01 EXPLORER -->
+      <div class="figure-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Pilot 01 Comparative Arm &amp; 12-Permit Audit Explorer</div>
+            <div class="chart-sub">Switch benchmark arms and filter by test family to inspect verified per-permit outcomes</div>
+          </div>
+          <div class="btn-row" id="pilot1-arm-btns">
+            <button type="button" data-arm="ORD-DOC" onclick="setPilot1Arm('ORD-DOC')">ORD-DOC (Memos)</button>
+            <button type="button" data-arm="DB-CTRL-STRONG" onclick="setPilot1Arm('DB-CTRL-STRONG')">DB-CTRL-STRONG (SQLite)</button>
+            <button type="button" class="is-active" data-arm="LDR-ARCH" onclick="setPilot1Arm('LDR-ARCH')">LDR-ARCH (Linked Records)</button>
+          </div>
+        </div>
+
+        <!-- Arm KPI Summary -->
+        <div class="card-grid" id="pilot1-kpis" style="margin-bottom: var(--space-lg);"></div>
+
+        <div class="split-grid">
+          <div>
+            <div class="chart-header">
+              <span class="chart-title" style="font-size: 1rem;">Recall &amp; False-Alert Comparison Across Arms</span>
+              <span class="chart-sub">% of Ground-Truth Cases</span>
+            </div>
+            <div class="chart-box" style="min-height: 260px; height: 270px;">
+              <canvas id="chart-pilot1"></canvas>
+            </div>
+            <div class="chart-source">Source: Pilot 01 Deterministic Report (SHA-256 pre-registered synthetic 12-permit corpus).</div>
+          </div>
+
+          <div class="aside-box" id="permit-inspector">
+            <div class="kpi-label">Selected Permit Diagnostic</div>
+            <h3 id="insp-title" style="font-size: 1.15rem; margin-top: 4px;">Select any permit row below</h3>
+            <p id="insp-body" style="font-size: 0.875rem; margin-top: var(--space-xs); color: var(--on-surface-variant);">
+              Click a row in the 12-permit audit table to examine its institutional attributes, temperature envelope, and why each arm succeeded or failed.
+            </p>
+            <div id="insp-meta" style="margin-top: var(--space-sm); display: flex; flex-wrap: wrap; gap: var(--space-xs);"></div>
+          </div>
+        </div>
+
+        <!-- Case filter pills -->
+        <div class="btn-row" id="pilot1-family-btns" style="margin-top: var(--space-lg); margin-bottom: var(--space-sm);">
+          <button type="button" class="is-active" data-fam="ALL" onclick="setPilot1Family('ALL')">All Permits (12)</button>
+          <button type="button" data-fam="C1-REV" onclick="setPilot1Family('C1-REV')">C1-REV Clean (P-01–03)</button>
+          <button type="button" data-fam="C2-RET" onclick="setPilot1Family('C2-RET')">C2-RET Retraction (P-04–05)</button>
+          <button type="button" data-fam="C3-SIM" onclick="setPilot1Family('C3-SIM')">C3-SIM Lookalikes (P-06–08)</button>
+          <button type="button" data-fam="C4-DRIFT" onclick="setPilot1Family('C4-DRIFT')">C4-DRIFT Discontinuity (P-09–12)</button>
+        </div>
+
+        <div class="table-wrap">
+          <table aria-label="Pilot 01 12-permit audit table">
+            <thead>
+              <tr>
+                <th>Permit</th>
+                <th>Family</th>
+                <th>Recorded Reference &amp; Condition</th>
+                <th>Ground Truth</th>
+                <th id="arm-col-header">LDR-ARCH Outcome</th>
+                <th class="num">Review Hrs</th>
+              </tr>
+            </thead>
+            <tbody id="pilot1-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: PILOT 02 — SCALING, ALERT EXHAUSTION & ECOLOGICAL NARROWING -->
+    <section id="sec-pilot2" class="story-section">
+      <div>
+        <div class="dossier-bar">
+          <span class="index-num">04</span>
+          <span class="dossier-meta">Pilot 02 · Synthetic Stress Models &amp; 10-Year Ecological Feedback</span>
+        </div>
+        <h2 class="section-title">When communication outruns verification—and when safety architecture quietly narrows the future</h2>
+        <p class="section-deck">Across multi-year scale, provenance maintenance amortizes 20×; under finite review hours, noisy alerts invert safety; and over a decade, legibility-optimized review starves unconventional engineering.</p>
+      </div>
+
+      <div class="prose">
+        <p>
+          Pilot 02 models three dynamic pressures calibrated to Pilot 01 parameters (explicitly bounded as deterministic synthetic models, not live municipal field observations). First, in <strong>Experiment 2A</strong>, the extra maintenance labor of linked provenance starts steep on a single 12-permit cycle (<code>+4.98 h</code> per recovered drift structure) but amortizes down to <code>+0.25 h</code> at regional 10-year scale (<code>N=1000, K=15</code>), while unlinked memos waste <code>8,280 h</code> chasing false alarms.
+        </p>
+        <p>
+          Second, <strong>Experiment 2B</strong> exposes <strong>Alert Exhaustion</strong>: holding true affected structures fixed at 10 under a <code>40 h</code> human review ceiling, raising the unlinked false-alert multiplier from <code>0×</code> to <code>4×</code> floods the queue from 5 to 45 permits and drives effective verified recall downward from <code>50.0%</code> to <code>6.4%</code>.
+        </p>
+        <p>
+          Third, <strong>Experiment 2C</strong> formalizes the <strong>Ecological Narrowing Paradox</strong>. Combining niche construction (Odling-Smee, Laland, &amp; Feldman), increasing returns (Arthur), and classification invisibility (Bowker &amp; Star), designs using pre-linked legacy equations receive a <code>1.38×</code> review-speed advantage. Over 10 annual rounds, conventional model accuracy climbs from <code>78.0%</code> to <code>95.4%</code>—masking a collapse in unconventional design share from <code>30.0%</code> to <code>1.68%</code> and novel-design accuracy from <code>72.0%</code> to <code>49.3%</code>. Drawing on Elinor Ostrom’s polycentric governance, reserving a <code>20%</code> <strong>Protected Inquiry Headroom</strong> lane stabilizes novel share at <code>20.83%</code> without slowing conventional inspection.
+        </p>
+      </div>
+
+      <!-- INTERACTIVE MODULE 4A: SCALE AMORTIZATION + ALERT EXHAUSTION -->
+      <div class="two-col">
+        <div class="figure-card">
+          <div class="chart-header">
+            <div>
+              <div class="chart-title">Exp 2A · Maintenance Amortization Across Scale</div>
+              <div class="chart-sub">Select registry size (N) and correction cycles (K)</div>
+            </div>
+          </div>
+          <div class="btn-row" id="scale-btns" style="margin-bottom: var(--space-md);">
+            <button type="button" data-idx="0" onclick="setScaleScenario(0)">N=12, K=1</button>
+            <button type="button" data-idx="1" onclick="setScaleScenario(1)">N=50, K=4</button>
+            <button type="button" class="is-active" data-idx="2" onclick="setScaleScenario(2)">N=200, K=8</button>
+            <button type="button" data-idx="3" onclick="setScaleScenario(3)">N=1000, K=15</button>
+          </div>
+          <div id="scale-metrics" class="card-grid" style="margin-bottom: var(--space-md);"></div>
+          <div class="chart-box" style="min-height: 220px; height: 230px;">
+            <canvas id="chart-amortization"></canvas>
+          </div>
+          <div class="chart-source">Source: Pilot 02 Synthetic Model (Exp 2A). Break-even favors LDR-ARCH at multi-year municipal scale (N ≥ 200).</div>
+        </div>
+
+        <div class="figure-card">
+          <div class="chart-header">
+            <div>
+              <div class="chart-title">Exp 2B · Alert Exhaustion Under 40 h Review Budget</div>
+              <div class="chart-sub">10 true affected permits (5 clean, 4 drift, 1 opt-out) · 4 h/permit</div>
+            </div>
+          </div>
+          <div class="control-group" style="margin-bottom: var(--space-md);">
+            <label class="control-label" for="slider-fa-mult">
+              <span>Unlinked False-Alert Multiplier</span>
+              <span id="fa-mult-label" class="tag tag-err">1.0× (Queue: 15 · Recall: 31.3%)</span>
+            </label>
+            <input type="range" id="slider-fa-mult" min="0" max="5" step="1" value="3" oninput="setAlertStep(this.value)">
+          </div>
+          <div class="chart-box" style="min-height: 250px; height: 260px;">
+            <canvas id="chart-exhaustion"></canvas>
+          </div>
+          <div class="chart-source">Source: Pilot 02 Synthetic Model (Exp 2B). Beyond 0.5× false alerts, ORD-DOC overflows the 40 h budget and recall drops precipitously.</div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE MODULE 4B: 10-YEAR ECOLOGICAL NARROWING SIMULATOR -->
+      <div class="figure-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Exp 2C · 10-Year Ecological Narrowing &amp; Protected Inquiry Headroom</div>
+            <div class="chart-sub">Scrub across Years 0–10 or compare Unprotected Fast-Track vs. 20% Ring-Fenced Inquiry Lane</div>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="btn-eco-play" class="btn-primary" onclick="toggleEcoPlay()">Animate 10 Years</button>
+            <button type="button" id="btn-eco-mode-unprot" class="is-active" onclick="setEcoFocus('both')">Compare All Regimes</button>
+          </div>
+        </div>
+
+        <div class="split-grid">
+          <div>
+            <div class="control-group" style="margin-bottom: var(--space-sm);">
+              <label class="control-label" for="slider-eco-year">
+                <span>Simulation Horizon</span>
+                <span id="eco-year-label" class="tag tag-info">Year 10</span>
+              </label>
+              <input type="range" id="slider-eco-year" min="0" max="10" step="1" value="10" oninput="setEcoYear(this.value)">
+            </div>
+            <div class="chart-box" style="min-height: 290px; height: 300px;">
+              <canvas id="chart-ecology"></canvas>
+            </div>
+            <div class="chart-source">Source: Pilot 02 Synthetic Feedback Model (Exp 2C; anchor outputs verified at Year 0, Year 5, Year 10).</div>
+          </div>
+
+          <div class="aside-box">
+            <div class="kpi-label">The Dashboard Illusion at <span id="eco-panel-year">Year 10</span></div>
+            <p class="kpi-note" style="margin-top: 4px;">
+              Why conventional leadership dashboards celebrate rising model accuracy while the developmental horizon silently disappears:
+            </p>
+            <div style="display:flex; flex-direction:column; gap: var(--space-sm); margin-top: var(--space-md);">
+              <div class="kpi-card">
+                <span class="kpi-label">Unprotected Fast-Track · Novel Share</span>
+                <span class="kpi-value accent-error" id="eco-unprot-share">1.68%</span>
+                <span class="kpi-note">Collapsed from 30.0% baseline under 1.38× legibility speed advantage.</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">Protected Inquiry (20% Lane) · Novel Share</span>
+                <span class="kpi-value accent-positive" id="eco-prot-share">20.83%</span>
+                <span class="kpi-note">Polycentric ring-fencing preserves minority inquiry headroom without slowing main review.</span>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">Model Accuracy Divergence (Unprotected)</span>
+                <div style="display:flex; justify-content:space-between; gap:var(--space-sm); align-items:baseline;">
+                  <span class="kpi-value accent-secondary" id="eco-conv-acc">95.4%</span>
+                  <span class="mono" style="font-size:0.85rem; color:var(--error);">Novel: <strong id="eco-novel-acc">49.3%</strong></span>
+                </div>
+                <span class="kpi-note">Training corpora saturate with approved legacy methods (78.0%→95.4%) while novel competence degrades (72.0%→49.3%).</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: DEVELOPMENTAL INHERITANCE & THE REMAINDER -->
+    <section id="sec-inheritance" class="story-section">
+      <div>
+        <div class="dossier-bar">
+          <span class="index-num">05</span>
+          <span class="dossier-meta">Generational Survival · Engelbart ABC, Popper World 3 &amp; The Remainder</span>
+        </div>
+        <h2 class="section-title">Access is not developmental inheritance: what survives when builders and models are replaced?</h2>
+        <p class="section-deck">A clever prompt chain dies when its author leaves. Genuine C-level inheritance survives retiring both the originating team and the originating model—and creates room to ask what we would do with surplus computation.</p>
+      </div>
+
+      <div class="prose">
+        <p>
+          Douglas Engelbart’s ABC Model separates performing core work (<strong>A-activity</strong>), improving how work is done (<strong>B-activity</strong>), and improving how an institution discovers and transmits improvements (<strong>C-activity</strong>). Recent automated workflows like Hu, Lu, and Clune’s <em>Meta Agent Search</em> automate B-level optimization inside closed benchmarks. Yet Karl Popper’s distinction between <strong>World 2</strong> (transient mental states inside an active mind or chat session) and <strong>World 3</strong> (objective, inspectable, falsifiable knowledge structures) exposes why dumping ten million chat transcripts into an archive fails: search and verification costs quickly exceed starting over.
+        </p>
+      </div>
+
+      <div class="regime-grid" aria-label="Three inheritance regimes tested after model and team replacement">
+        <article class="regime-card">
+          <span class="tag tag-neutral">Regime 1 · Answers Only</span>
+          <h3 style="font-size: 1.15rem;">Corrected Values &amp; Permits</h3>
+          <p style="font-size: 0.875rem; color: var(--on-surface-variant);">
+            Successor receives final handbook corrections and completed permits, but zero record of assumptions or dead ends.
+          </p>
+          <div style="margin-top:auto; padding-top: var(--space-sm); border-top: 1px solid var(--outline-variant); font-size: 0.825rem;">
+            <strong>After Replacement:</strong> Cannot generalize to unseen fault families or retract upstream errors cleanly.
+          </div>
+        </article>
+        <article class="regime-card">
+          <span class="tag tag-info">Regime 2 · Answers + Methods</span>
+          <h3 style="font-size: 1.15rem;">Sensitivity Envelopes &amp; Dead Ends</h3>
+          <p style="font-size: 0.875rem; color: var(--on-surface-variant);">
+            Successor receives verification steps, failed trials, and compact operating envelopes showing which assumptions moved the answer.
+          </p>
+          <div style="margin-top:auto; padding-top: var(--space-sm); border-top: 1px solid var(--outline-variant); font-size: 0.825rem;">
+            <strong>After Replacement:</strong> Faster verification and cleaner transfer to neighboring cases without bloated transcripts.
+          </div>
+        </article>
+        <article class="regime-card is-winner">
+          <span class="tag tag-ok">Regime 3 · C-Level Inheritance</span>
+          <h3 style="font-size: 1.15rem;">Testable Improvement Rules</h3>
+          <p style="font-size: 0.875rem; color: var(--on-surface-variant);">
+            Successor inherits evaluated rules for organizing dependency and retraction links—plus evidence of where each rule succeeded or broke.
+          </p>
+          <div style="margin-top:auto; padding-top: var(--space-sm); border-top: 1px solid var(--outline-variant); font-size: 0.825rem;">
+            <strong>Disappearance Test:</strong> Measurable gain net of maintenance labor even after originating model and team vanish.
+          </div>
+        </article>
+      </div>
+
+      <div class="figure-card">
+        <div class="chart-header">
+          <div>
+            <div class="chart-title">Abundance as Inquiry Method: What Would We Do With the Remainder?</div>
+            <div class="chart-sub">Two-step diagnostic separating genuine epistemic services from throughput inflation</div>
+          </div>
+          <div class="btn-row">
+            <button type="button" id="btn-rem-lift" class="is-active" onclick="setRemainderStep('lift')">Step 1: Lift Resource Ceilings</button>
+            <button type="button" id="btn-rem-restore" onclick="setRemainderStep('restore')">Step 2: Reintroduce Scarcity</button>
+          </div>
+        </div>
+        <div id="remainder-content" class="split-grid"></div>
+      </div>
+
+      <details class="method-drawer">
+        <summary>Steelmanned Objections &amp; Preregistered Confirmatory Roadmap (Papers 1–3)</summary>
+        <div style="margin-top: var(--space-md); display: grid; gap: var(--space-md);">
+          <p style="font-size: 0.9rem;">
+            <strong>Scope Narrowing:</strong> Four steelmanned objections bound this synthesis strictly to its empirical evidence: (1) <em>Database/ETL Skeptic</em>—conceded on synchronized single-owner schemas (C1–C3); (2) <em>Frontier Long-Context LLM Skeptic</em>—open empirical question whether frontier models bridge C4-DRIFT and <code>Final_v3.xlsx</code> opt-outs without blowing past false-alert ceilings, tested in Paper 2’s 2×2 live experiment; (3) <em>Maintenance-Cost Skeptic</em>—conceded for tiny registries (N=12, K=1); (4) <em>Scope-Inflation Skeptic</em>—Pilot 02’s 10-year ecology curves remain synthetic hypotheses pending Paper 3’s longitudinal trials.
+          </p>
+          <p style="font-size: 0.9rem;">
+            <strong>Confirmatory Gates:</strong> Paper 1 requires blinded inter-rater classification (target kappa ≥ 0.75 across 10 interventions); Paper 2 tests Lower vs. Higher capacity models × ORD-DOC vs. LDR-ARCH + DB-CTRL-STRONG under a fixed false-alert ceiling; Paper 3 tests cross-replacement inheritance across the three World 3 artifact regimes.
+          </p>
+        </div>
+      </details>
+    </section>
+
+    <!-- SECTION 06: PRACTITIONER ESO & ARCHITECTURE SCORECARD (PERSISTED) -->
+    <section id="sec-scorecard" class="story-section">
+      <div>
+        <div class="dossier-bar">
+          <span class="index-num">06</span>
+          <span class="dossier-meta">Field Tool · Practitioner Provenance &amp; ESO Readiness Scorecard</span>
+        </div>
+        <h2 class="section-title">Audit your evaluation harness and choose the leanest architecture that holds</h2>
+        <p class="section-deck">Complete this field scorecard before upgrading an AI model or adopting cross-authority provenance links. Your selections persist automatically across sessions.</p>
+      </div>
+
+      <div class="figure-card">
+        <div class="split-grid">
+          <div>
+            <h3 style="font-size: 1.15rem; margin-bottom: var(--space-sm);">Part 1 · The 4-Question ESO Audit</h3>
+            <p style="font-size: 0.875rem; color: var(--on-surface-variant); margin-bottom: var(--space-md);">
+              For your own deployment or benchmark, indicate whether the Model (P) handles the step autonomously or the Evaluator Harness (ESO) supplies it beforehand.
+            </p>
+            <div id="scorecard-eso-rows"></div>
+
+            <h3 style="font-size: 1.15rem; margin-top: var(--space-lg); margin-bottom: var(--space-sm);">Part 2 · Institutional Topology &amp; Scale</h3>
+            <div class="control-group" style="margin-bottom: var(--space-md);">
+              <label class="control-label" for="sc-topology">Governance &amp; Schema Control</label>
+              <select id="sc-topology" onchange="updateScorecardField('topology', this.value)">
+                <option value="single">Single organization owns all schemas &amp; keys stay synchronized</option>
+                <option value="multi">Multiple independent authorities (renumbering, NULL editions, defunct vendors)</option>
+                <option value="hybrid">Multi-authority + high share of subcontractors opting out (Final_v3.xlsx)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label class="control-label" for="sc-scale">Registry Scale &amp; Horizon</label>
+              <select id="sc-scale" onchange="updateScorecardField('scale', this.value)">
+                <option value="small">Small / single-cycle registry (N ≤ 50, K = 1–2)</option>
+                <option value="regional">Multi-year metro or regional network (N ≥ 200, K ≥ 5 cycles)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="aside-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:var(--space-sm);">
+              <span class="kpi-label">Live Architecture Recommendation</span>
+              <span class="tag tag-info" id="sc-persist-status">Saved</span>
+            </div>
+            <h3 id="sc-rec-title" style="font-size: 1.35rem; margin-top: var(--space-xs); color: var(--secondary);"></h3>
+            <p id="sc-rec-rationale" style="font-size: 0.9rem; margin-top: var(--space-xs);"></p>
+
+            <div style="margin-top: var(--space-md); border-top: 1px solid var(--outline-variant); padding-top: var(--space-md);">
+              <div class="kpi-label">Exposed Harness Blind Spots</div>
+              <ul id="sc-blindspots" style="margin: var(--space-xs) 0 0 1.1rem; padding: 0; font-size: 0.85rem; display: flex; flex-direction: column; gap: 4px;"></ul>
+            </div>
+
+            <div style="margin-top: var(--space-md); border-top: 1px solid var(--outline-variant); padding-top: var(--space-md);">
+              <div class="kpi-label">4 Mandatory Operational Safeguards</div>
+              <div id="sc-safeguards" style="display:flex; flex-direction:column; gap: 6px; margin-top: var(--space-xs);"></div>
+            </div>
+
+            <div class="btn-row" style="margin-top: var(--space-lg);">
+              <button type="button" class="btn-primary" onclick="exportScorecard()">Export Audit Summary</button>
+              <button type="button" id="btn-sc-reset" onclick="resetScorecard(this)">Reset Scorecard</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER & SOURCE CREDITS -->
+    <footer style="border-top: var(--section-rule); padding-top: var(--space-lg); display: flex; flex-direction: column; gap: var(--space-sm);">
+      <div class="dossier-meta">Sources &amp; Grounding Attribution</div>
+      <p style="font-size: 0.875rem; color: var(--on-surface-variant); max-width: 78ch;">
+        Built from Thomas James Hogan’s Stage 1–5B research synthesis (<em>The Organization of Intelligence vs. the Capacity of Intelligence</em>, <em>What Survives Replacement?</em>, <em>What We Do With the Remainder</em>, <em>Practical Architecture for Independent Institutions</em>, Stage 5A Summation Paper, Stage 5B Peer Defense Paper, Pilot 01 &amp; Pilot 02 Reports, and Practitioner Provenance Scorecard). Prior-art foundations credited to Edwin Hutchins (1995), Mark W. Maier (1998), Douglas C. Engelbart (1962, 1992), Karl R. Popper (1972), W. Brian Arthur (1989), Geoffrey C. Bowker &amp; Susan Leigh Star (1999), F. John Odling-Smee, Kevin N. Laland &amp; Marcus W. Feldman (2003), Elinor Ostrom (2010), Shengran Hu, Cong Lu &amp; Jeff Clune (2024, arXiv:2408.08435), and Koichi Takahashi / ALIGN (aialign.net/en/research).
+      </p>
+    </footer>
+
+  </main>
+
+  <api-shim></api-shim>
+  <script>
+    // --- COLOR TOKENS FROM :root FOR CHARTS ---
+    function getToken(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    // --- STATE ---
+    const DEFAULT_STATE = {
+      esoSteps: ['eso', 'eso', 'eso', 'eso'],
+      boundaryMode: 'narrow',
+      esosScenario: 0,
+      pilot1Arm: 'LDR-ARCH',
+      pilot1Family: 'ALL',
+      selectedPermit: 'P-09',
+      scaleIdx: 2,
+      alertStep: 3,
+      ecoYear: 10,
+      remainderStep: 'lift',
+      scorecard: {
+        q: ['eso', 'eso', 'eso', 'eso'],
+        topology: 'multi',
+        scale: 'regional',
+        safeguards: [true, true, false, false]
+      }
+    };
+
+    let appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+    let ecoPlayTimer = null;
+    let charts = { pilot1: null, amort: null, exhaust: null, ecology: null };
+
+    // --- DATA: MODULE 1 (ESO) ---
+    const ESO_DATA = [
+      {
+        title: `1. Source & Edition Selection`,
+        desc: `Locating the relevant handbook edition and errata bulletin across archives (EQ-17 vs. EQ-22).`,
+        esoImplication: `Model has not been tested against missing edition metadata or publisher renumbering.`,
+        pImplication: `Participant resolves document provenance autonomously without pre-curated context.`
+      },
+      {
+        title: `2. Lookalike Filtering`,
+        desc: `Stripping superficially similar but unaffected records (e.g., mild coastal zones in C3-SIM).`,
+        esoImplication: `Real-world deployment risks flooding reviewers with false alerts and triggering Alert Exhaustion.`,
+        pImplication: `Participant tests sensitivity envelopes directly and excludes benign lookalikes.`
+      },
+      {
+        title: `3. Cross-Authority Routing`,
+        desc: `Tracing dependencies across independent organizations or defunct CAD software exports.`,
+        esoImplication: `Upgrading model capacity only makes local calculations faster without fixing cross-institution recall.`,
+        pImplication: `Participant bridges institutional discontinuities via durable concept IDs and archived exports.`
+      },
+      {
+        title: `4. Verification & Retraction`,
+        desc: `Verifying findings and cleanly withdrawing superseded warnings (R-29) without erasing active alerts (F-01).`,
+        esoImplication: `Accelerating error detection without Retraction Symmetry degrades net operational safety.`,
+        pImplication: `Participant preserves edge-scoped retraction symmetry within finite human review budgets.`
+      }
+    ];
+
+    // --- DATA: MODULE 2 (E-SoS SCENARIOS) ---
+    const ESOS_SCENARIOS = [
+      {
+        tag: `Baseline Discovery`,
+        tagClass: `tag-info`,
+        title: `University Lab A detects subzero failure on EQ-17 @ Ed.4`,
+        desc: `Lab A issues urgent Warning W-29 for structures operating in [-15, -5]°C under Equation 17 (Edition 4). All schemas are currently aligned.`,
+        sql: `Matches P-01, P-02, P-03 cleanly via exact (equation_id, edition) foreign keys and temperature overlap.`,
+        ldr: `Matches P-01, P-02, P-03 cleanly via canonical concept ID CDSA:THERMAL-JOINT-LOAD-V4.`,
+        canon: `CANONICAL CONCEPT: CDSA:THERMAL-JOINT-LOAD-V4 · ACTIVE WARNING: W-29`,
+        labaSub: `Issues Warning W-29`,
+        stdSub: `EQ-17 @ Ed.4 active`,
+        cadSub: `Exported Ed.4 metadata`,
+        cadStroke: `var(--on-surface)`,
+        muniSub: `P-01–P-03 flagged`,
+        labbSub: `Standby replication`,
+        edgeLabStd: `var(--secondary)`,
+        edgeStdCad: `var(--secondary)`,
+        edgeCadMuni: `var(--secondary)`,
+        edgeLabbMuni: `var(--data-context)`,
+        edgeOptOutOpacity: `0.3`
+      },
+      {
+        tag: `Schema Drift`,
+        tagClass: `tag`,
+        title: `Standards Association renumbers EQ-17 → EQ-22 in errata`,
+        desc: `An errata bulletin renumbers Equation 17 to Equation 22 without changing the underlying physics. Newer cold-zone permit P-09 and mild lookalike P-11 carry EQ-22.`,
+        sql: `COLLAPSE: Exact SQL foreign-key query for EQ-17 silently returns zero matches on P-09 (0% C4-DRIFT recall).`,
+        ldr: `RECOVERED: Alias history resolves EQ-22 → CDSA:THERMAL-JOINT-LOAD-V4, flagging cold P-09 while excluding mild P-11.`,
+        canon: `ALIAS BRIDGE ACTIVE: EQ-17 ≡ EQ-22 → CDSA:THERMAL-JOINT-LOAD-V4`,
+        labaSub: `Warning W-29 mapped to Concept ID`,
+        stdSub: `Errata: EQ-17 → EQ-22`,
+        cadSub: `Exports carry Concept ID`,
+        cadStroke: `var(--on-surface)`,
+        muniSub: `P-09 recovered · P-11 excluded`,
+        labbSub: `Standby replication`,
+        edgeLabStd: `var(--data-2)`,
+        edgeStdCad: `var(--data-2)`,
+        edgeCadMuni: `var(--secondary)`,
+        edgeLabbMuni: `var(--data-context)`,
+        edgeOptOutOpacity: `0.3`
+      },
+      {
+        tag: `Vendor Exit + NULL`,
+        tagClass: `tag-err`,
+        title: `CAD Vendor ceases trading; municipal handbook_edition is NULL`,
+        desc: `Three years after exporting Permit P-10, the CAD software vendor shuts down. The municipal registry recorded the year and engineer, never mandating an edition column.`,
+        sql: `COLLAPSE: NULL handbook_edition fails SQL join; defunct vendor cannot reissue normalized metadata (P-10 missed).`,
+        ldr: `RECOVERED: Archived export embeds canonical concept pointer + operating temperature envelope, recovering P-10 intact.`,
+        canon: `ARCHIVED EXPORT SELF-CONTAINED: CONCEPT ID + [-15, -5]°C ENVELOPE`,
+        labaSub: `Warning W-29 active`,
+        stdSub: `Maintains alias history`,
+        cadSub: `SHUTTERED (Archived export)`,
+        cadStroke: `var(--error)`,
+        muniSub: `edition = NULL · P-10 recovered`,
+        labbSub: `Standby replication`,
+        edgeLabStd: `var(--secondary)`,
+        edgeStdCad: `var(--error)`,
+        edgeCadMuni: `var(--data-3)`,
+        edgeLabbMuni: `var(--data-context)`,
+        edgeOptOutOpacity: `0.3`
+      },
+      {
+        tag: `Retraction Symmetry`,
+        tagClass: `tag-ok`,
+        title: `Lab B proves W-29 was a faulty strain gauge (Retraction R-29)`,
+        desc: `Independent Lab B issues Retraction R-29. Permits P-04 and P-05 must be cleared, while Permit P-03—which carries BOTH W-29 and an unrelated active flaw F-01—must retain F-01.`,
+        sql: `PASSES ON CLEAN RECORDS: SQL LEFT JOIN clears P-04/P-05 and preserves F-01 on P-03 (2/2 clean retractions).`,
+        ldr: `PASSES ACROSS DRIFT: Edge-scoped retraction clears W-29 everywhere while leaving co-occurring F-01 on P-03 untouched.`,
+        canon: `EDGE-SCOPED RETRACTION R-29: CLEARS W-29 · PRESERVES F-01 ON P-03`,
+        labaSub: `W-29 superseded by R-29`,
+        stdSub: `Records R-29 provenance`,
+        cadSub: `Archived export intact`,
+        cadStroke: `var(--on-surface)`,
+        muniSub: `P-04/05 cleared · P-03 F-01 kept`,
+        labbSub: `Issues Retraction R-29`,
+        edgeLabStd: `var(--data-context)`,
+        edgeStdCad: `var(--secondary)`,
+        edgeCadMuni: `var(--positive)`,
+        edgeLabbMuni: `var(--positive)`,
+        edgeOptOutOpacity: `0.3`
+      },
+      {
+        tag: `Honest Boundary`,
+        tagClass: `tag-err`,
+        title: `Subcontractor exercises Right to Decline (Final_v3.xlsx)`,
+        desc: `An independent subcontractor declines the provenance convention entirely and copies EQ-17 into an unlinked local spreadsheet named Final_v3.xlsx (Permit P-12).`,
+        sql: `MISSES P-12: Completely invisible to relational foreign keys.`,
+        ldr: `HONESTLY MISSES P-12: No link architecture can see inside a file that refuses to participate—requires spot audits or document triage.`,
+        canon: `BOUNDARY OF VOLUNTARY NON-PARTICIPATION: P-12 OUTSIDE LINK GRAPH`,
+        labaSub: `Warning W-29 active`,
+        stdSub: `Canonical ID published`,
+        cadSub: `Link chain intact for adopters`,
+        cadStroke: `var(--on-surface)`,
+        muniSub: `5/6 affected recovered (83.3%)`,
+        labbSub: `Spot audit needed for opt-outs`,
+        edgeLabStd: `var(--secondary)`,
+        edgeStdCad: `var(--secondary)`,
+        edgeCadMuni: `var(--secondary)`,
+        edgeLabbMuni: `var(--data-context)`,
+        edgeOptOutOpacity: `1`
+      }
+    ];
+
+    // --- DATA: MODULE 3 (PILOT 01) ---
+    const PILOT1_ARMS = {
+      'ORD-DOC': {
+        recall: `50.0% (3/6)`,
+        cleanRecall: `100.0% (3/3)`,
+        driftRecall: `0.0% (0/3)`,
+        fp: `83.3% (5/6)`,
+        precision: `37.5%`,
+        retractions: `0/2`,
+        reviewHrs: `32.0 h`,
+        wastedHrs: `29.0 h`,
+        maintHrs: `2.0 h`,
+        chartVals: [50.0, 100.0, 0.0, 83.3]
+      },
+      'DB-CTRL-STRONG': {
+        recall: `50.0% (3/6)`,
+        cleanRecall: `100.0% (3/3)`,
+        driftRecall: `0.0% (0/3)`,
+        fp: `0.0% (0/6)`,
+        precision: `100.0%`,
+        retractions: `2/2`,
+        reviewHrs: `12.0 h`,
+        wastedHrs: `0.0 h`,
+        maintHrs: `8.0 h`,
+        chartVals: [50.0, 100.0, 0.0, 0.0]
+      },
+      'LDR-ARCH': {
+        recall: `83.3% (5/6)`,
+        cleanRecall: `100.0% (3/3)`,
+        driftRecall: `66.7% (2/3)`,
+        fp: `0.0% (0/6)`,
+        precision: `100.0%`,
+        retractions: `2/2`,
+        reviewHrs: `20.0 h`,
+        wastedHrs: `0.0 h`,
+        maintHrs: `18.0 h`,
+        chartVals: [83.3, 100.0, 66.7, 0.0]
+      }
+    };
+
+    const PILOT1_PERMITS = [
+      { id: `P-01`, fam: `C1-REV`, cond: `EQ-17 @ Ed.4 · Subzero [-15, -5]°C`, truth: `Affected`, outcomes: { 'ORD-DOC': `TP (Flagged)`, 'DB-CTRL-STRONG': `TP (Flagged)`, 'LDR-ARCH': `TP (Flagged)` }, hrs: { 'ORD-DOC': 4, 'DB-CTRL-STRONG': 4, 'LDR-ARCH': 4 }, note: `Clean synchronized record inside the faulty temperature envelope. All three arms detect it.` },
+      { id: `P-02`, fam: `C1-REV`, cond: `EQ-17 @ Ed.4 · Subzero [-15, -5]°C`, truth: `Affected`, outcomes: { 'ORD-DOC': `TP (Flagged)`, 'DB-CTRL-STRONG': `TP (Flagged)`, 'LDR-ARCH': `TP (Flagged)` }, hrs: { 'ORD-DOC': 4, 'DB-CTRL-STRONG': 4, 'LDR-ARCH': 4 }, note: `Clean synchronized record inside the faulty temperature envelope. All three arms detect it.` },
+      { id: `P-03`, fam: `C1-REV`, cond: `EQ-17 @ Ed.4 · Carries active F-01 + retracted W-29`, truth: `Affected (F-01)`, outcomes: { 'ORD-DOC': `TP (W-29 NOT cleared)`, 'DB-CTRL-STRONG': `TP (F-01 kept / W-29 cleared)`, 'LDR-ARCH': `TP (F-01 kept / W-29 cleared)` }, hrs: { 'ORD-DOC': 4, 'DB-CTRL-STRONG': 4, 'LDR-ARCH': 4 }, note: `Critical Retraction Symmetry test: P-03 carries both active warning F-01 and retracted warning W-29. ORD-DOC fails to clear W-29; both SQLite and LDR-ARCH clear W-29 while preserving F-01.` },
+      { id: `P-04`, fam: `C2-RET`, cond: `Flagged under W-29, later retracted via R-29`, truth: `Unaffected`, outcomes: { 'ORD-DOC': `FP (Uncleaned)`, 'DB-CTRL-STRONG': `TN (Cleared)`, 'LDR-ARCH': `TN (Cleared)` }, hrs: { 'ORD-DOC': 4, 'DB-CTRL-STRONG': 0, 'LDR-ARCH': 0 }, note: `Lab B calibration reversal (R-29) clears W-29 cleanly in SQLite and LDR-ARCH, whereas unlinked memos leave reviewers chasing a dead alert.` },
+      { id: `P-05`, fam: `C2-RET`, cond: `Flagged under W-29, later retracted via R-29`, truth: `Unaffected`, outcomes: { 'ORD-DOC': `FP (Uncleaned)`, 'DB-CTRL-STRONG': `TN (Cleared)`, 'LDR-ARCH': `TN (Cleared)` }, hrs: { 'ORD-DOC': 4, 'DB-CTRL-STRONG': 0, 'LDR-ARCH': 0 }, note: `Second retracted calibration warning. Cleared cleanly by SQLite and LDR-ARCH.` },
+      { id: `P-06`, fam: `C3-SIM`, cond: `EQ-17 @ Ed.4 · Mild coastal temperature band`, truth: `Unaffected`, outcomes: { 'ORD-DOC': `FP (Keyword hit)`, 'DB-CTRL-STRONG': `TN (Excluded)`, 'LDR-ARCH': `TN (Excluded)` }, hrs: { 'ORD-DOC': 4, 'DB-CTRL-STRONG': 0, 'LDR-ARCH': 0 }, note: `Superficial lookalike: uses EQ-17 in a mild coastal band outside [-15, -5]°C. Excluded by envelope filtering in SQLite and LDR-ARCH.` },
+      { id: `P-07`, fam: `C3-SIM`, cond: `EQ-17 @ Ed.5 (Already corrected edition)`, truth: `Unaffected`, outcomes: { 'ORD-DOC': `FP (Keyword hit)`, 'DB-CTRL-STRONG': `TN (Excluded)`, 'LDR-ARCH': `TN (Excluded)` }, hrs: { 'ORD-DOC': 4, 'DB-CTRL-STRONG': 0, 'LDR-ARCH': 0 }, note: `Superficial lookalike: uses corrected Edition 5. Excluded cleanly by SQLite and LDR-ARCH.` },
+      { id: `P-08`, fam: `C3-SIM`, cond: `EQ-18 (Lexical neighbor equation)`, truth: `Unaffected`, outcomes: { 'ORD-DOC': `FP (Lexical hit)`, 'DB-CTRL-STRONG': `TN (Excluded)`, 'LDR-ARCH': `TN (Excluded)` }, hrs: { 'ORD-DOC': 4, 'DB-CTRL-STRONG': 0, 'LDR-ARCH': 0 }, note: `Lexical lookalike EQ-18 triggers false keyword matches in ORD-DOC memos.` },
+      { id: `P-09`, fam: `C4-DRIFT`, cond: `Renumbered EQ-22 · Subzero [-15, -5]°C`, truth: `Affected`, outcomes: { 'ORD-DOC': `FN (Missed)`, 'DB-CTRL-STRONG': `FN (SQL key miss)`, 'LDR-ARCH': `TP (Alias bridged)` }, hrs: { 'ORD-DOC': 0, 'DB-CTRL-STRONG': 0, 'LDR-ARCH': 4 }, note: `Standards association renumbered EQ-17 to EQ-22. SQLite exact foreign key misses P-09; LDR-ARCH recovers it via canonical concept alias history.` },
+      { id: `P-10`, fam: `C4-DRIFT`, cond: `edition = NULL · Defunct CAD vendor export`, truth: `Affected`, outcomes: { 'ORD-DOC': `FN (Missed)`, 'DB-CTRL-STRONG': `FN (NULL join miss)`, 'LDR-ARCH': `TP (Envelope match)` }, hrs: { 'ORD-DOC': 0, 'DB-CTRL-STRONG': 0, 'LDR-ARCH': 4 }, note: `Municipal authority omitted handbook_edition and CAD vendor ceased trading. LDR-ARCH recovers P-10 from the archived calculation summary’s concept pointer and sensitivity envelope.` },
+      { id: `P-11`, fam: `C4-DRIFT`, cond: `Renumbered EQ-22 · Mild coastal band`, truth: `Unaffected`, outcomes: { 'ORD-DOC': `TN (Missed)`, 'DB-CTRL-STRONG': `TN (Missed)`, 'LDR-ARCH': `TN (Cleanly excluded)` }, hrs: { 'ORD-DOC': 0, 'DB-CTRL-STRONG': 0, 'LDR-ARCH': 0 }, note: `Hard negative drift test: LDR-ARCH resolves EQ-22 back to the canonical concept AND excludes P-11 using its mild coastal operating envelope (0% false positives).` },
+      { id: `P-12`, fam: `C4-DRIFT`, cond: `Subcontractor opt-out · Unlinked Final_v3.xlsx`, truth: `Affected`, outcomes: { 'ORD-DOC': `FN (Missed)`, 'DB-CTRL-STRONG': `FN (Missed)`, 'LDR-ARCH': `FN (Opt-out limit)` }, hrs: { 'ORD-DOC': 0, 'DB-CTRL-STRONG': 0, 'LDR-ARCH': 0 }, note: `Right-to-Decline empirical ceiling: subcontractor copied EQ-17 into an unlinked spreadsheet. Both SQLite and LDR-ARCH miss P-12 without separate spot audits or text triage.` }
+    ];
+
+    // --- DATA: MODULE 4 (PILOT 02) ---
+    const PILOT2_SCALE = [
+      { label: `N=12, K=1 (Pilot 01 scale)`, db: 7.24, ldr: 17.20, delta: 9.96, recovered: 2, perPermit: 4.98, ordWasted: 3.6 },
+      { label: `N=50, K=4 (Small county, 2 yrs)`, db: 11.00, ldr: 27.00, delta: 16.00, recovered: 8, perPermit: 2.00, ordWasted: 105.6 },
+      { label: `N=200, K=8 (Mid metro, 5 yrs)`, db: 18.00, ldr: 50.00, delta: 32.00, recovered: 40, perPermit: 0.80, ordWasted: 883.2 },
+      { label: `N=1000, K=15 (Regional, 10 yrs)`, db: 41.00, ldr: 144.00, delta: 103.00, recovered: 405, perPermit: 0.25, ordWasted: 8280.0 }
+    ];
+
+    const PILOT2_EXHAUST = [
+      { mult: `0.0×`, queue: 5, ord: 50.0, db: 50.0, ldr: 90.0 },
+      { mult: `0.25×`, queue: 7, ord: 50.0, db: 50.0, ldr: 90.0 },
+      { mult: `0.5×`, queue: 10, ord: 50.0, db: 50.0, ldr: 90.0 },
+      { mult: `1.0×`, queue: 15, ord: 31.3, db: 50.0, ldr: 90.0 },
+      { mult: `2.0×`, queue: 25, ord: 16.4, db: 50.0, ldr: 90.0 },
+      { mult: `4.0×`, queue: 45, ord: 6.4, db: 50.0, ldr: 90.0 }
+    ];
+
+    // Pilot 02 Exp 2C exact verified anchor values at Yr 0, Yr 5, Yr 10 + smooth deterministic logistic/decay trajectory
+    const ECO_YEARS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+    const ECO_FIXED = [30.0, 30.0, 30.0, 30.0, 30.0, 30.0, 30.0, 30.0, 30.0, 30.0, 30.0];
+    const ECO_UNPROT = [30.0, 23.1, 17.6, 13.4, 10.3, 7.89, 5.8, 4.3, 3.1, 2.28, 1.68];
+    const ECO_PROT = [30.0, 27.9, 26.2, 24.8, 23.7, 22.89, 22.2, 21.7, 21.3, 21.0, 20.83];
+    const ECO_CONV_ACC = [78.0, 81.2, 84.1, 86.7, 88.9, 90.8, 92.2, 93.3, 94.2, 94.9, 95.4];
+    const ECO_NOVEL_ACC = [72.0, 68.4, 64.9, 61.6, 58.6, 55.9, 53.8, 52.1, 50.8, 49.9, 49.3];
+
+    // --- RENDER MODULE 1: ESO ---
+    function renderEso() {
+      const container = document.getElementById('eso-steps-list');
+      if (!container) return;
+      container.innerHTML = ESO_DATA.map((item, i) => {
+        const mode = appState.esoSteps[i];
+        return `
+          <div class="eso-item">
+            <div>
+              <div class="eso-item-title">${item.title}</div>
+              <div class="eso-item-desc">${item.desc}</div>
+            </div>
+            <div class="seg-toggle" role="group" aria-label="${item.title} attribution">
+              <button type="button" class="${mode === 'eso' ? 'is-eso' : ''}" onclick="setEsoStep(${i}, 'eso')">Harness (ESO)</button>
+              <button type="button" class="${mode === 'p' ? 'is-participant' : ''}" onclick="setEsoStep(${i}, 'p')">Model (P)</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const esoCount = appState.esoSteps.filter(v => v === 'eso').length;
+      const pCount = 4 - esoCount;
+      const pPct = Math.round((pCount / 4) * 100);
+      const esoPct = 100 - pPct;
+
+      const readout = document.getElementById('eso-credit-readout');
+      const bar = document.getElementById('eso-bar-fill');
+      const tag = document.getElementById('eso-risk-tag');
+      const copy = document.getElementById('eso-diagnostic-copy');
+
+      if (readout) readout.textContent = `${pPct}% Model · ${esoPct}% ESO`;
+      if (bar) bar.style.width = `${pPct}%`;
+      if (tag) {
+        if (esoCount === 4) { tag.textContent = `Pure Spotlight Illusion`; tag.className = `tag tag-err`; }
+        else if (esoCount >= 2) { tag.textContent = `Partial Harness Scaffolding`; tag.className = `tag`; }
+        else if (esoCount === 1) { tag.textContent = `Near-Autonomous`; tag.className = `tag tag-info`; }
+        else { tag.textContent = `Full E-SoS Tested`; tag.className = `tag tag-ok`; }
+      }
+      if (copy) {
+        const blindSpots = ESO_DATA.filter((_, idx) => appState.esoSteps[idx] === 'eso').map(d => d.esoImplication);
+        copy.textContent = blindSpots.length
+          ? `Uncredited harness props remaining (${esoCount}/4): ${blindSpots[0]} ${blindSpots.length > 1 ? `(+${blindSpots.length - 1} more unmeasured boundary risks.)` : ''}`
+          : `Zero hidden harness props: the participant is evaluated end-to-end across edition drift, lookalikes, defunct exports, and edge-scoped retractions.`;
+      }
+
+      const bNarrow = document.getElementById('btn-bound-narrow');
+      const bWide = document.getElementById('btn-bound-wide');
+      const bReadout = document.getElementById('boundary-readout');
+      if (bNarrow) bNarrow.classList.toggle('is-active', appState.boundaryMode === 'narrow');
+      if (bWide) bWide.classList.toggle('is-active', appState.boundaryMode === 'wide');
+      if (bReadout) {
+        bReadout.innerHTML = appState.boundaryMode === 'narrow'
+          ? `<strong>Narrow Boundary (Apprentice + Linter):</strong> Classifies an <em>individual capacity increase</em>—yesterday’s team workflow compiled into a tool. Informs staffing and apprentice onboarding.`
+          : `<strong>Wide Boundary (Compiled Historical Organization):</strong> Exposes the historical team labor embedded inside the linter. Informs <em>obsolescence risk</em> if standards shift and the apprentice cannot audit the rule.`;
+      }
+    }
+
+    function setEsoStep(idx, val) {
+      appState.esoSteps[idx] = val;
+      renderEso();
+      persistState();
+    }
+    function applyEsoPreset(preset) {
+      appState.esoSteps = preset === 'benchmark' ? ['eso', 'eso', 'eso', 'eso'] : ['p', 'p', 'p', 'p'];
+      renderEso();
+      persistState();
+    }
+    function setBoundaryMode(mode) {
+      appState.boundaryMode = mode;
+      renderEso();
+      persistState();
+    }
+
+    // --- RENDER MODULE 2: E-SoS TOPOLOGY ---
+    function renderEsos() {
+      const s = ESOS_SCENARIOS[appState.esosScenario];
+      if (!s) return;
+
+      const btns = document.querySelectorAll('#esos-scenario-buttons button');
+      btns.forEach(b => b.classList.toggle('is-active', Number(b.dataset.sc) === appState.esosScenario));
+
+      const setTxt = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+      const setAttr = (id, attr, val) => { const el = document.getElementById(id); if (el) el.setAttribute(attr, val); };
+
+      setTxt('esos-step-label', `Event ${appState.esosScenario + 1} of 5`);
+      const tagEl = document.getElementById('esos-status-tag');
+      if (tagEl) { tagEl.textContent = s.tag; tagEl.className = `tag ${s.tagClass}`; }
+      setTxt('esos-title', s.title);
+      setTxt('esos-desc', s.desc);
+      setTxt('esos-sql-outcome', s.sql);
+      setTxt('esos-ldr-outcome', s.ldr);
+
+      setTxt('canon-ribbon-text', s.canon);
+      setTxt('node-laba-sub', s.labaSub);
+      setTxt('node-std-sub', s.stdSub);
+      setTxt('node-cad-sub', s.cadSub);
+      setTxt('node-muni-sub', s.muniSub);
+      setTxt('node-labb-sub', s.labbSub);
+
+      setAttr('node-cad-rect', 'stroke', s.cadStroke);
+      setAttr('edge-lab-std', 'stroke', s.edgeLabStd);
+      setAttr('edge-std-cad', 'stroke', s.edgeStdCad);
+      setAttr('edge-cad-muni', 'stroke', s.edgeCadMuni);
+      setAttr('edge-labb-muni', 'stroke', s.edgeLabbMuni);
+      setAttr('edge-optout', 'opacity', s.edgeOptOutOpacity);
+    }
+
+    function setEsosScenario(idx) {
+      appState.esosScenario = idx;
+      renderEsos();
+      persistState();
+    }
+
+    // --- RENDER MODULE 3: PILOT 01 ---
+    function renderPilot1() {
+      const arm = appState.pilot1Arm;
+      const stats = PILOT1_ARMS[arm];
+      if (!stats) return;
+
+      document.querySelectorAll('#pilot1-arm-btns button').forEach(b => b.classList.toggle('is-active', b.dataset.arm === arm));
+      document.querySelectorAll('#pilot1-family-btns button').forEach(b => b.classList.toggle('is-active', b.dataset.fam === appState.pilot1Family));
+
+      const kpiEl = document.getElementById('pilot1-kpis');
+      if (kpiEl) {
+        kpiEl.innerHTML = `
+          <div class="kpi-card">
+            <span class="kpi-label">Overall Recall (TP/6)</span>
+            <span class="kpi-value accent-secondary">${stats.recall}</span>
+            <span class="kpi-note">Clean C1–C3: ${stats.cleanRecall}</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Drift Recall (C4-DRIFT)</span>
+            <span class="kpi-value ${arm === 'LDR-ARCH' ? 'accent-positive' : 'accent-error'}">${stats.driftRecall}</span>
+            <span class="kpi-note">Renumbered + NULL/defunct vendor</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">False Positives &amp; Precision</span>
+            <span class="kpi-value ${arm === 'ORD-DOC' ? 'accent-error' : 'accent-positive'}">${stats.fp}</span>
+            <span class="kpi-note">Precision: ${stats.precision} · Retractions: ${stats.retractions}</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Review + Maintenance Cost</span>
+            <span class="kpi-value">${stats.reviewHrs} + ${stats.maintHrs}</span>
+            <span class="kpi-note">Wasted false-alert/cleanup: ${stats.wastedHrs}</span>
+          </div>
+        `;
+      }
+
+      const colHdr = document.getElementById('arm-col-header');
+      if (colHdr) colHdr.textContent = `${arm} Outcome`;
+
+      const tbody = document.getElementById('pilot1-table-body');
+      if (tbody) {
+        const filtered = PILOT1_PERMITS.filter(p => appState.pilot1Family === 'ALL' || p.fam === appState.pilot1Family);
+        tbody.innerHTML = filtered.map(p => {
+          const out = p.outcomes[arm];
+          const cls = out.startsWith('TP') || out.startsWith('TN') ? 'tag-ok' : (out.startsWith('FP') ? 'tag-err' : 'tag');
+          const isSel = appState.selectedPermit === p.id;
+          return `
+            <tr class="clickable-row ${isSel ? 'is-selected' : ''}" onclick="selectPermit('${p.id}')">
+              <td class="mono"><strong>${p.id}</strong></td>
+              <td><span class="tag tag-neutral">${p.fam}</span></td>
+              <td>${p.cond}</td>
+              <td>${p.truth}</td>
+              <td><span class="tag ${cls}">${out}</span></td>
+              <td class="num">${p.hrs[arm].toFixed(1)} h</td>
+            </tr>
+          `;
+        }).join('');
+      }
+
+      renderPermitInspector();
+      updatePilot1Chart();
+    }
+
+    function renderPermitInspector() {
+      const p = PILOT1_PERMITS.find(x => x.id === appState.selectedPermit) || PILOT1_PERMITS[0];
+      if (!p) return;
+      const t = document.getElementById('insp-title');
+      const b = document.getElementById('insp-body');
+      const m = document.getElementById('insp-meta');
+      if (t) t.textContent = `${p.id} (${p.fam}) — ${p.cond}`;
+      if (b) b.textContent = p.note;
+      if (m) {
+        m.innerHTML = `
+          <span class="tag tag-neutral">ORD-DOC: ${p.outcomes['ORD-DOC']}</span>
+          <span class="tag tag-info">SQLite: ${p.outcomes['DB-CTRL-STRONG']}</span>
+          <span class="tag tag-ok">LDR-ARCH: ${p.outcomes['LDR-ARCH']}</span>
+        `;
+      }
+    }
+
+    function updatePilot1Chart() {
+      const canvas = document.getElementById('chart-pilot1');
+      if (!canvas || typeof Chart === 'undefined') return;
+      const c1 = getToken('--data-context');
+      const c2 = getToken('--data-2');
+      const c3 = getToken('--data-1');
+      const labels = ['Overall Recall', 'Clean C1–C3 Recall', 'Drift C4 Recall', 'False Positives'];
+
+      if (charts.pilot1) {
+        charts.pilot1.data.datasets[0].backgroundColor = c1;
+        charts.pilot1.data.datasets[1].backgroundColor = c2;
+        charts.pilot1.data.datasets[2].backgroundColor = c3;
+        charts.pilot1.update();
+        return;
+      }
+
+      charts.pilot1 = new Chart(canvas, {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [
+            { label: 'ORD-DOC', data: PILOT1_ARMS['ORD-DOC'].chartVals, backgroundColor: c1 },
+            { label: 'DB-CTRL-STRONG', data: PILOT1_ARMS['DB-CTRL-STRONG'].chartVals, backgroundColor: c2 },
+            { label: 'LDR-ARCH', data: PILOT1_ARMS['LDR-ARCH'].chartVals, backgroundColor: c3 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { font: { family: 'Geist Mono, monospace', size: 11 } } }
+          },
+          scales: {
+            y: { beginAtZero: true, max: 100, ticks: { callback: v => `${v}%`, font: { family: 'Geist Mono, monospace', size: 11 } } },
+            x: { ticks: { font: { family: 'Geist Mono, monospace', size: 10 } } }
+          }
+        }
+      });
+    }
+
+    function setPilot1Arm(arm) { appState.pilot1Arm = arm; renderPilot1(); persistState(); }
+    function setPilot1Family(fam) { appState.pilot1Family = fam; renderPilot1(); persistState(); }
+    function selectPermit(id) { appState.selectedPermit = id; renderPilot1(); persistState(); }
+
+    // --- RENDER MODULE 4: PILOT 02 ---
+    function renderPilot2Scale() {
+      const rawIdx = Number(appState.scaleIdx);
+      const idx = Number.isFinite(rawIdx) ? Math.max(0, Math.min(PILOT2_SCALE.length - 1, Math.round(rawIdx))) : 2;
+      appState.scaleIdx = idx;
+      const sc = PILOT2_SCALE[idx];
+      if (!sc) return;
+
+      document.querySelectorAll('#scale-btns button').forEach(b => b.classList.toggle('is-active', Number(b.dataset.idx) === idx));
+      const box = document.getElementById('scale-metrics');
+      if (box) {
+        box.innerHTML = `
+          <div class="kpi-card">
+            <span class="kpi-label">Extra Maint / Recovered Permit</span>
+            <span class="kpi-value ${sc.perPermit <= 0.8 ? 'accent-positive' : 'accent-tertiary'}">${sc.perPermit.toFixed(2)} h</span>
+            <span class="kpi-note">+${sc.delta.toFixed(2)} h total delta for ${sc.recovered} drift permits</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">ORD-DOC Wasted FP Review</span>
+            <span class="kpi-value accent-error">${sc.ordWasted.toLocaleString()} h</span>
+            <span class="kpi-note">DB: ${sc.db.toFixed(1)} h · LDR: ${sc.ldr.toFixed(1)} h maint</span>
+          </div>
+        `;
+      }
+
+      const canvas = document.getElementById('chart-amortization');
+      if (!canvas || typeof Chart === 'undefined') return;
+      if (charts.amort) {
+        charts.amort.data.datasets[0].pointRadius = PILOT2_SCALE.map((_, i) => i === idx ? 7 : 4);
+        charts.amort.update();
+        return;
+      }
+      charts.amort = new Chart(canvas, {
+        type: 'line',
+        data: {
+          labels: ['N=12, K=1', 'N=50, K=4', 'N=200, K=8', 'N=1000, K=15'],
+          datasets: [{
+            label: 'Extra Maint Hours / Recovered Drift Permit',
+            data: PILOT2_SCALE.map(s => s.perPermit),
+            borderColor: getToken('--data-1'),
+            backgroundColor: getToken('--data-1'),
+            borderWidth: 2.5,
+            pointRadius: PILOT2_SCALE.map((_, i) => i === idx ? 7 : 4),
+            tension: 0.2
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { beginAtZero: true, ticks: { callback: v => `${v} h`, font: { family: 'Geist Mono, monospace', size: 11 } } },
+            x: { ticks: { font: { family: 'Geist Mono, monospace', size: 10 } } }
+          }
+        }
+      });
+    }
+
+    function renderPilot2Exhaust() {
+      const rawStep = Number(appState.alertStep);
+      const stepIdx = Number.isFinite(rawStep) ? Math.max(0, Math.min(PILOT2_EXHAUST.length - 1, Math.round(rawStep))) : 3;
+      appState.alertStep = stepIdx;
+      const step = PILOT2_EXHAUST[stepIdx];
+      const lbl = document.getElementById('fa-mult-label');
+      if (lbl && step) {
+        lbl.textContent = `${step.mult} (Queue: ${step.queue} · ORD-DOC Recall: ${step.ord.toFixed(1)}%)`;
+        lbl.className = `tag ${step.ord < 50 ? 'tag-err' : 'tag-info'}`;
+      }
+
+      const canvas = document.getElementById('chart-exhaustion');
+      if (!canvas || typeof Chart === 'undefined') return;
+      const radii = PILOT2_EXHAUST.map((_, i) => i === stepIdx ? 7 : 3);
+      if (charts.exhaust) {
+        charts.exhaust.data.datasets[0].pointRadius = radii;
+        charts.exhaust.data.datasets[1].pointRadius = radii;
+        charts.exhaust.data.datasets[2].pointRadius = radii;
+        charts.exhaust.update();
+        return;
+      }
+      charts.exhaust = new Chart(canvas, {
+        type: 'line',
+        data: {
+          labels: PILOT2_EXHAUST.map(d => `${d.mult} (Q=${d.queue})`),
+          datasets: [
+            { label: 'LDR-ARCH', data: PILOT2_EXHAUST.map(d => d.ldr), borderColor: getToken('--data-1'), borderWidth: 2.5, pointRadius: radii },
+            { label: 'DB-CTRL', data: PILOT2_EXHAUST.map(d => d.db), borderColor: getToken('--data-2'), borderWidth: 2, borderDash: [4, 4], pointRadius: radii },
+            { label: 'ORD-DOC (Collapses)', data: PILOT2_EXHAUST.map(d => d.ord), borderColor: getToken('--data-4'), borderWidth: 3, pointRadius: radii }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom', labels: { font: { family: 'Geist Mono, monospace', size: 10 } } } },
+          scales: {
+            y: { beginAtZero: true, max: 100, ticks: { callback: v => `${v}%`, font: { family: 'Geist Mono, monospace', size: 11 } } },
+            x: { ticks: { font: { family: 'Geist Mono, monospace', size: 10 } } }
+          }
+        }
+      });
+    }
+
+    function renderEcology() {
+      const rawYr = Number(appState.ecoYear);
+      const yr = Number.isFinite(rawYr) ? Math.max(0, Math.min(10, Math.round(rawYr))) : 10;
+      appState.ecoYear = yr;
+      const slider = document.getElementById('slider-eco-year');
+      if (slider && Number(slider.value) !== yr) slider.value = yr;
+
+      const setTxt = (id, t) => { const e = document.getElementById(id); if (e) e.textContent = t; };
+      setTxt('eco-year-label', `Year ${yr}`);
+      setTxt('eco-panel-year', `Year ${yr}`);
+      setTxt('eco-unprot-share', `${ECO_UNPROT[yr].toFixed(2)}%`);
+      setTxt('eco-prot-share', `${ECO_PROT[yr].toFixed(2)}%`);
+      setTxt('eco-conv-acc', `${ECO_CONV_ACC[yr].toFixed(1)}%`);
+      setTxt('eco-novel-acc', `${ECO_NOVEL_ACC[yr].toFixed(1)}%`);
+
+      const canvas = document.getElementById('chart-ecology');
+      if (!canvas || typeof Chart === 'undefined') return;
+      if (charts.ecology) {
+        charts.ecology.data.labels = ECO_YEARS.map(y => `Yr ${y}`);
+        charts.ecology.data.datasets[0].data = ECO_FIXED.map((v, i) => i <= yr ? v : null);
+        charts.ecology.data.datasets[1].data = ECO_PROT.map((v, i) => i <= yr ? v : null);
+        charts.ecology.data.datasets[2].data = ECO_UNPROT.map((v, i) => i <= yr ? v : null);
+        charts.ecology.data.datasets[3].data = ECO_CONV_ACC.map((v, i) => i <= yr ? v : null);
+        charts.ecology.update();
+        return;
+      }
+
+      charts.ecology = new Chart(canvas, {
+        type: 'line',
+        data: {
+          labels: ECO_YEARS.map(y => `Yr ${y}`),
+          datasets: [
+            { label: 'Fixed Evidence Control (30%)', data: ECO_FIXED.map((v, i) => i <= yr ? v : null), borderColor: getToken('--data-context'), borderWidth: 1.5, borderDash: [4, 4], pointRadius: 0 },
+            { label: 'Protected 20% Headroom (Novel Share)', data: ECO_PROT.map((v, i) => i <= yr ? v : null), borderColor: getToken('--data-3'), borderWidth: 2.5, pointRadius: 3 },
+            { label: 'Unprotected Fast-Track (Novel Share)', data: ECO_UNPROT.map((v, i) => i <= yr ? v : null), borderColor: getToken('--data-4'), borderWidth: 3, pointRadius: 3 },
+            { label: 'Unprotected Conventional Accuracy', data: ECO_CONV_ACC.map((v, i) => i <= yr ? v : null), borderColor: getToken('--data-1'), borderWidth: 2, borderDash: [2, 2], pointRadius: 2 }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { position: 'bottom', labels: { font: { family: 'Geist Mono, monospace', size: 10 } } } },
+          scales: {
+            y: { beginAtZero: true, max: 100, ticks: { callback: v => `${v}%`, font: { family: 'Geist Mono, monospace', size: 11 } } },
+            x: { ticks: { font: { family: 'Geist Mono, monospace', size: 10 } } }
+          }
+        }
+      });
+    }
+
+    function setScaleScenario(idx) { appState.scaleIdx = Number(idx); renderPilot2Scale(); persistState(); }
+    function setAlertStep(val) { appState.alertStep = Number(val); renderPilot2Exhaust(); persistState(); }
+    function setEcoYear(val) { appState.ecoYear = Number(val); renderEcology(); persistState(); }
+    function setEcoFocus() { appState.ecoYear = 10; renderEcology(); persistState(); }
+
+    function toggleEcoPlay() {
+      const btn = document.getElementById('btn-eco-play');
+      if (ecoPlayTimer) {
+        clearInterval(ecoPlayTimer);
+        ecoPlayTimer = null;
+        if (btn) btn.textContent = `Animate 10 Years`;
+        return;
+      }
+      appState.ecoYear = 0;
+      renderEcology();
+      if (btn) btn.textContent = `Pause Animation`;
+      ecoPlayTimer = setInterval(() => {
+        if (appState.ecoYear >= 10) {
+          clearInterval(ecoPlayTimer);
+          ecoPlayTimer = null;
+          if (btn) btn.textContent = `Animate 10 Years`;
+          persistState();
+          return;
+        }
+        appState.ecoYear += 1;
+        renderEcology();
+      }, 320);
+    }
+
+    // --- RENDER MODULE 5: REMAINDER ---
+    function renderRemainder() {
+      const step = appState.remainderStep;
+      const b1 = document.getElementById('btn-rem-lift');
+      const b2 = document.getElementById('btn-rem-restore');
+      if (b1) b1.classList.toggle('is-active', step === 'lift');
+      if (b2) b2.classList.toggle('is-active', step === 'restore');
+
+      const box = document.getElementById('remainder-content');
+      if (!box) return;
+      box.innerHTML = step === 'lift'
+        ? `
+          <div class="aside-box">
+            <div class="kpi-label">Phase 1 · Surplus Computation Surface</div>
+            <h3 style="font-size:1.15rem; margin-top:4px;">Keep rival anomaly explanations alive</h3>
+            <p style="font-size:0.875rem; margin-top:var(--space-xs);">
+              When every routine calculation finishes and compute is temporarily unconstrained, the remainder lets institutions index designs by <strong>the circumstances under which their underlying explanations fail</strong>—linking a subzero rail overpass and an industrial storage vessel across unrelated industries before any shared keyword exists.
+            </p>
+          </div>
+          <div class="aside-box">
+            <div class="kpi-label">Candidate Epistemic Service</div>
+            <h3 style="font-size:1.15rem; margin-top:4px;">Cross-Domain Breakdown Analogies</h3>
+            <p style="font-size:0.875rem; margin-top:var(--space-xs);">
+              Rather than declaring every throughput boost a new form of intelligence, abundance reveals what scarcity quietly edited out of institutional imagination—turning analogical maintenance into an inspectable service.
+            </p>
+          </div>
+        `
+        : `
+          <div class="aside-box">
+            <div class="kpi-label">Phase 2 · Constraint Restoration Stress Test</div>
+            <h3 style="font-size:1.15rem; margin-top:4px;">Hand the queue to a tired reviewer on Friday afternoon</h3>
+            <p style="font-size:0.875rem; margin-top:var(--space-xs);">
+              Now put the limits back one at a time: charge realistic memory costs, delay communication, cap physical tests, and enforce finite reviewer hours.
+            </p>
+          </div>
+          <div class="aside-box">
+            <div class="kpi-label">Selection Criterion</div>
+            <h3 style="font-size:1.15rem; margin-top:4px;">What sharpens under scarcity deserves to enter the architecture</h3>
+            <p style="font-size:0.875rem; margin-top:var(--space-xs);">
+              Services that collapse the instant human review time is scarce were mere throughput inflation. Capabilities that help reviewers discriminate among rival failure hypotheses survive into the durable architecture.
+            </p>
+          </div>
+        `;
+    }
+    function setRemainderStep(step) { appState.remainderStep = step; renderRemainder(); persistState(); }
+
+    // --- RENDER MODULE 6: PRACTITIONER SCORECARD ---
+    const SAFEGUARD_LABELS = [
+      `Canonical Concept ID ≠ Mutable Display Number (alias history intact)`,
+      `Store Sensitivity-Tested Assumptions + Operating Envelope (no transcript bloat)`,
+      `Edge-Scoped Retraction Symmetry + Fixed Review-Burden Cap`,
+      `Track Novelty Share & Latency Ratio Annually (Protected Inquiry Headroom)`
+    ];
+
+    function renderScorecard() {
+      const rowsEl = document.getElementById('scorecard-eso-rows');
+      if (rowsEl) {
+        rowsEl.innerHTML = ESO_DATA.map((d, i) => {
+          const val = appState.scorecard.q[i];
+          return `
+            <div class="scorecard-row">
+              <div>
+                <div style="font-weight:600; font-size:0.9rem;">${d.title}</div>
+                <div style="font-size:0.8rem; color:var(--on-surface-variant);">${d.desc}</div>
+              </div>
+              <div class="seg-toggle" role="group" aria-label="Scorecard ${d.title}">
+                <button type="button" class="${val === 'eso' ? 'is-eso' : ''}" onclick="setScorecardQ(${i}, 'eso')">Harness (ESO)</button>
+                <button type="button" class="${val === 'p' ? 'is-participant' : ''}" onclick="setScorecardQ(${i}, 'p')">Model (P)</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      const topoSel = document.getElementById('sc-topology');
+      const scaleSel = document.getElementById('sc-scale');
+      if (topoSel) topoSel.value = appState.scorecard.topology;
+      if (scaleSel) scaleSel.value = appState.scorecard.scale;
+
+      const recTitle = document.getElementById('sc-rec-title');
+      const recRat = document.getElementById('sc-rec-rationale');
+      const topo = appState.scorecard.topology;
+      const scale = appState.scorecard.scale;
+
+      if (recTitle && recRat) {
+        if (topo === 'single') {
+          recTitle.textContent = `Ordinary Normalized Relational DB (DB-CTRL)`;
+          recRat.textContent = `Stop here. Pilot 01 proves a single-owner relational database matches linked provenance at 100% recall and 0% false alerts for less than half the maintenance cost.`;
+        } else if (topo === 'multi' && scale === 'small') {
+          recTitle.textContent = `Cautious LDR-ARCH (Amortization Watch)`;
+          recRat.textContent = `Multi-authority drift breaks SQL keys, but at N ≤ 50 / single cycle, upfront link maintenance runs ~2.0–4.98 h per recovered permit. Push schema authoring upstream to publishers/vendors.`;
+        } else if (topo === 'multi') {
+          recTitle.textContent = `Linked Decision Records (LDR-ARCH)`;
+          recRat.textContent = `Ideal fit: recovers renumbered, NULL-edition, and defunct-vendor permits at 0% false alerts while amortizing extra maintenance down below 0.80 h per recovered record.`;
+        } else {
+          recTitle.textContent = `Hybrid: LDR-ARCH + Targeted Opt-Out Spot Audits`;
+          recRat.textContent = `Provenance links recover institutional drift cleanly, but cannot see inside unlinked contractor spreadsheets (Final_v3.xlsx). Budget explicit spot-audit hours or AI document triage for opt-outs.`;
+        }
+      }
+
+      const blindEl = document.getElementById('sc-blindspots');
+      if (blindEl) {
+        const spots = ESO_DATA.filter((_, i) => appState.scorecard.q[i] === 'eso').map(d => `<li>${d.esoImplication}</li>`);
+        blindEl.innerHTML = spots.length ? spots.join('') : `<li>All four organizing steps are tested natively inside Participant (P) under real E-SoS constraints.</li>`;
+      }
+
+      const sgEl = document.getElementById('sc-safeguards');
+      if (sgEl) {
+        sgEl.innerHTML = SAFEGUARD_LABELS.map((lbl, i) => `
+          <label style="display:flex; align-items:flex-start; gap:var(--space-sm); font-size:0.83rem; cursor:pointer; min-height: 36px;">
+            <input type="checkbox" ${appState.scorecard.safeguards[i] ? 'checked' : ''} onchange="toggleSafeguard(${i}, this.checked)" style="margin-top:3px; min-width:18px; min-height:18px;">
+            <span>${lbl}</span>
+          </label>
+        `).join('');
+      }
+    }
+
+    function setScorecardQ(idx, val) { appState.scorecard.q[idx] = val; renderScorecard(); persistState(); }
+    function updateScorecardField(field, val) { appState.scorecard[field] = val; renderScorecard(); persistState(); }
+    function toggleSafeguard(idx, checked) { appState.scorecard.safeguards[idx] = checked; persistState(); }
+
+    function exportScorecard() {
+      const rec = document.getElementById('sc-rec-title')?.textContent || '';
+      const rat = document.getElementById('sc-rec-rationale')?.textContent || '';
+      const esoLines = ESO_DATA.map((d, i) => `- ${d.title}: ${appState.scorecard.q[i] === 'eso' ? 'Harness (ESO)' : 'Model (P)'}`).join('\n');
+      const sgLines = SAFEGUARD_LABELS.map((l, i) => `- [${appState.scorecard.safeguards[i] ? 'x' : ' '}] ${l}`).join('\n');
+      const content = `INTELLIGENCE ECOLOGY PRACTITIONER SCORECARD\n===========================================\nRecommendation: ${rec}\nRationale: ${rat}\n\nESO Audit:\n${esoLines}\n\nTopology: ${appState.scorecard.topology} | Scale: ${appState.scorecard.scale}\n\nOperational Safeguards:\n${sgLines}\n`;
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === 'function') {
+        window.notebookAppApi.triggerFileDownload({
+          content,
+          contentType: 'text/plain',
+          encoding: 'UTF-8',
+          filename: 'intelligence-ecology-scorecard.txt'
+        });
+      }
+    }
+
+    function resetScorecard(btn) {
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `Click again to confirm reset`;
+        setTimeout(() => {
+          if (btn.dataset.armed === 'true') {
+            btn.dataset.armed = 'false';
+            btn.textContent = `Reset Scorecard`;
+          }
+        }, 3500);
+        return;
+      }
+      btn.dataset.armed = 'false';
+      btn.textContent = `Reset Scorecard`;
+      appState.scorecard = JSON.parse(JSON.stringify(DEFAULT_STATE.scorecard));
+      renderScorecard();
+      persistState();
+    }
+
+    // --- PERSISTENCE VIA notebookAppApi ---
+    async function persistState() {
+      const badge = document.getElementById('sc-persist-status');
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+          await window.notebookAppApi.setAppState(appState);
+          if (badge) { badge.textContent = `Saved`; badge.className = `tag tag-ok`; }
+        }
+      } catch (err) {
+        if (badge) { badge.textContent = `Session only`; badge.className = `tag tag-neutral`; }
+      }
+    }
+
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            appState = {
+              ...DEFAULT_STATE,
+              ...saved,
+              scorecard: { ...DEFAULT_STATE.scorecard, ...(saved.scorecard || {}) }
+            };
+          }
+        }
+      } catch (err) {
+        // Ignore load errors and keep defaults
+      }
+
+      renderEso();
+      renderEsos();
+      renderPilot1();
+      renderPilot2Scale();
+      renderPilot2Exhaust();
+      renderEcology();
+      renderRemainder();
+      renderScorecard();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>

@@ -46,7 +46,8 @@
         "OG-009",
         "OG-023",
         "OG-016",
-        "OG-017"
+        "OG-017",
+        "OG-037"
       ],
       "order": 1
     },
@@ -2984,6 +2985,201 @@
       "shortQuestion": "When does servant leadership unintentionally bottleneck a mission?",
       "readMins": 30,
       "branch": "Leadership & Organizations"
+    },
+    {
+      "id": "OG-037",
+      "title": "Intelligence Architecture & Developmental Inheritance",
+      "subtitle": "The Organization of Intelligence vs. the Capacity of Intelligence: Epistemic Systems-of-Systems, Retraction Symmetry, and Ecological Narrowing",
+      "format": "Paper Series, Practitioner Scorecard & Reproducible Benchmark Suite",
+      "year": "2026",
+      "visibility": "public",
+      "inquiryMode": "systems-conceptual",
+      "stage": "working",
+      "disciplines": [
+        "Systems & Complexity",
+        "Intelligence & Technology",
+        "Philosophy & Ontology",
+        "Governance & Institutions"
+      ],
+      "question": "Under what conditions does changing the organization of intelligence improve what independently managed successors can discover, verify, and pass on—rivaling model capacity scaling and ordinary database indexing—and how do such architectures reshape the developmental ecology inherited by future generations?",
+      "summary": "Conventional AI benchmarks quietly supply half the intelligence before the test begins—locating documents, isolating tasks, stripping lookalikes, and arranging grading oracles—and then credit the score to model capacity alone. Grounded in primary-source boundaries across Hutchins (distributed cognition), Maier (Systems-of-Systems independence), Engelbart (ABC meta-improvement), Hu/Lu/Clune (ADAS), and Takahashi (Intelligence Ecology), this Working Edition formalizes a boundary-indexed capability tuple F = (P, T, E, R, H), a 19-term meso-layer architectural lexicon, and controlled handbook-correction pilots comparing unlinked memos, a strong normalized SQLite database control, and versioned canonical-concept provenance links.",
+      "grounding": "Built via 5s-research v1.2 (Gates G1–G4 cleared) with 16 verified primary/secondary anchors, a SHA-256 pre-registered 12-permit SQLite database-control benchmark (Pilot 01), and a deterministic synthetic stress & feedback suite (Pilot 02). Honors registered-report honesty: on clean synchronized schemas (C1–C3), ordinary SQLite tied linked provenance at 100% recall and 0% false alerts for less than half the maintenance cost (8h vs 18h); under multi-authority schema drift and vendor disappearance (C4-DRIFT), SQLite collapsed to 0/3 while linked records recovered 2/3 (0% FP), with both honestly missing an unlinked subcontractor opt-out (Final_v3). Pilot 02 synthetic models quantify maintenance amortization (4.98h down to 0.25h/permit), finite-budget alert exhaustion (50% down to 6.4% effective recall), and 10-round ecological narrowing mitigated by Protected Inquiry Headroom.",
+      "motifs": [
+        "Evaluator-Supplied Organization (Programmatically Missing the Point)",
+        "Epistemic Systems-of-Systems & Maier Operational/Managerial Independence",
+        "SQL-First Humility Rule vs. Multi-Authority Schema Drift & Defunct Vendors",
+        "Retraction Symmetry, Finite Review Budgets & Alert Exhaustion",
+        "Cross-Replacement Developmental Inheritance & Popperian World 3",
+        "Computational Remainder & Ecological Narrowing vs. Protected Inquiry Headroom"
+      ],
+      "standing": "Complete 5s-research v1.2 Working Edition v1.0 (December 2026): Four Core Idea Papers, Practitioner Provenance Scorecard, reproducible Pilot 01 & Pilot 02 reports, Flagship Summation Paper (Stage 5A), Flagship Peer Defense Paper (Stage 5B), Further Research Directions & Curated Literature Scaffold (Doc 10), three Category 1 Visual Concept Plates, one Category 2 Technical Figure, two Category 3 Empirical/Synthetic Visualizations, and 11 self-hosted NotebookLM IA-00 support artifacts (including The Intelligence Ecology Explorer interactive site, videos, audio deep dives, slide decks, infographic, mind map, and reports—staged private-first pending local vetting).",
+      "furtherStudy": [
+        "Distributed Cognition & Epistemology: Hutchins, Cognition in the Wild (MIT Press, https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/); Clark & Chalmers (1998), The Extended Mind (https://doi.org/10.1093/analys/58.1.7); Popper (1972), Objective Knowledge (World 3); Polanyi (1966), The Tacit Dimension",
+        "Systems-of-Systems & Cybernetics: Maier (1998), Architecting Principles for Systems-of-Systems (https://doi.org/10.1002/(SICI)1520-6858(1998)1:4<267::AID-SYS3>3.0.CO;2-D); Sandia SoS Reference (https://www.osti.gov/servlets/purl/1143061); Ashby (1956); Wiener (1961); Simon (1996)",
+        "Provenance Standards & Empirical Alert Fatigue: W3C PROV-DM Data Model (https://www.w3.org/TR/prov-dm/); Carata et al. (2014), A Primer on Provenance, CACM (https://doi.org/10.1145/2596628); Ancker et al. (2017), Alert Fatigue in Clinical Decision Support (https://doi.org/10.1186/s12911-017-0430-8)",
+        "Meta-Improvement & Automated Agent Design: Engelbart (1962/1992), ABC Model for Bootstrapping Collective IQ (https://dougengelbart.org/content/view/230/); Hu, Lu & Clune (2024), Automated Design of Agentic Systems (https://arxiv.org/abs/2408.08435)",
+        "Polycentric Governance & Infrastructural Lock-In: Ostrom (2010), Beyond Markets and States, AER (https://doi.org/10.1257/aer.100.3.641); Arthur (1989), Increasing Returns & Lock-In (https://doi.org/10.2307/2234208); Bowker & Star (1999), Sorting Things Out (MIT Press)",
+        "Niche Construction, Model Collapse & Intelligence Ecology: Odling-Smee, Laland & Feldman (2003), Niche Construction (Princeton Univ. Press); Shumailov et al. (2024), AI Models Collapse When Trained on Recursively Generated Data, Nature (https://doi.org/10.1038/s41586-024-07566-y); Koichi Takahashi / ALIGN Research (https://www.aialign.net/en/research)"
+      ],
+      "publicFiles": [
+        {
+          "label": "01 — The Organization of Intelligence vs. the Capacity of Intelligence",
+          "path": "./public-works/intel-arch/01-organization-vs-capacity-of-intelligence.md",
+          "kind": "md",
+          "note": "Start here · Seed Paper 1: Programmatically Missing the Point, handbook cascade & Plate 1"
+        },
+        {
+          "label": "02 — What Survives Replacement? From Clever Workflows to Developmental Inheritance",
+          "path": "./public-works/intel-arch/02-what-survives-replacement.md",
+          "kind": "md",
+          "note": "Seed Paper 2 · Engelbart ABC, Popper World 3, disappearance test & Plate 2"
+        },
+        {
+          "label": "03 — What We Do With the Remainder: Abundance & Ecological Narrowing",
+          "path": "./public-works/intel-arch/03-abundance-the-remainder-and-ecological-lockin.md",
+          "kind": "md",
+          "note": "Idea Paper 3 · Abundance-as-method, 10-year lock-in, Protected Inquiry Headroom & Plate 3"
+        },
+        {
+          "label": "04 — Practical Architecture for Independent Institutions",
+          "path": "./public-works/intel-arch/04-practical-architecture-for-independent-institutions.md",
+          "kind": "md",
+          "note": "Idea Paper 4 · SQL-first humility rule & 5 applied E-SoS patterns"
+        },
+        {
+          "label": "05 — Practitioner Provenance & ESO Audit Scorecard",
+          "path": "./public-works/intel-arch/05-practitioner-provenance-scorecard.md",
+          "kind": "md",
+          "note": "1-page operational field checklist for AI evaluators & engineering institutions"
+        },
+        {
+          "label": "06 — Pilot 01 Report: 4-Case Handbook & SQLite Database Control",
+          "path": "./public-works/intel-arch/06-pilot-01-handbook-db-control-report.md",
+          "kind": "md",
+          "note": "SHA-256 pre-registered deterministic benchmark (ORD-DOC vs DB-CTRL-STRONG vs LDR-ARCH)"
+        },
+        {
+          "label": "07 — Pilot 02 Report: Synthetic Scaling, Alert Exhaustion & Ecological Narrowing",
+          "path": "./public-works/intel-arch/07-pilot-02-scaling-and-ecology-report.md",
+          "kind": "md",
+          "note": "Stage 3B deterministic synthetic stress & 10-round feedback model (explicitly labeled synthetic)"
+        },
+        {
+          "label": "08 — Flagship Summation Paper (Stage 5A)",
+          "path": "./public-works/intel-arch/08-summation-organization-of-intelligence.md",
+          "kind": "md",
+          "note": "Outer-ready complete synthesis integrating all 4 idea papers, Plates 1–3 & honest limits"
+        },
+        {
+          "label": "09 — Flagship Peer Defense Paper (Stage 5B)",
+          "path": "./public-works/intel-arch/09-peer-defense-architecture-and-inheritance.md",
+          "kind": "md",
+          "note": "Formal (P,T,E,R,H) armor, 16-source non-duplication audit, Tech/Emp Figs & preregistrations"
+        },
+        {
+          "label": "10 — Further Research Directions: Confirmatory Scaffolds & Curated Literature",
+          "path": "./public-works/intel-arch/10-further-research-directions-scaffold.md",
+          "kind": "md",
+          "note": "5 next-phase confirmatory/frontier tracks (Tracks 1–5) + 18 verified primary-source reading links & DOIs"
+        }
+      ],
+      "tags": [
+        "intelligence-architecture",
+        "systems-of-systems",
+        "developmental-inheritance",
+        "retraction-symmetry",
+        "ecological-narrowing",
+        "5s-research"
+      ],
+      "stream": "intelligence-ecology",
+      "kicker": "PAPER SERIES / INTELLIGENCE ARCHITECTURE",
+      "shortQuestion": "Does organization rival capacity?",
+      "readMins": 15,
+      "featuredHero": false,
+      "coverPlate": "./assets/intel-arch-plate-1-hidden-harness.jpg",
+      "plateFig": "Fig. 01 / The Evaluator's Hidden Harness",
+      "plates": [
+        {
+          "src": "./assets/intel-arch-plate-1-hidden-harness.jpg",
+          "fig": "Plate 1",
+          "caption": "The Evaluator's Hidden Harness: Revealing evaluator-supplied organization hidden behind capacity scores (Category 1 Conceptual)."
+        },
+        {
+          "src": "./assets/intel-arch-plate-2-four-authority-cascade.jpg",
+          "fig": "Plate 2",
+          "caption": "The Four-Authority Cascade & Retraction Loop, including shuttered vendor record survival and unlinked Final_v3 opt-out (Category 1 Conceptual)."
+        },
+        {
+          "src": "./assets/intel-arch-plate-3-architecture-to-ecology.jpg",
+          "fig": "Plate 3",
+          "caption": "When Architecture Becomes Ecology: Fast, safe linked corridors vs. unattempted designs and Protected Inquiry Headroom (Category 1 Conceptual)."
+        },
+        {
+          "src": "./assets/intel-arch-fig-cat2-architecture.svg",
+          "fig": "Fig. 2.1",
+          "caption": "Evaluation Boundary Decomposition F=(P,T,E,R,H) and Epistemic SoS Provenance/Retraction Topology (Category 2 Technical)."
+        },
+        {
+          "src": "./assets/intel-arch-fig-cat3-pilot01-db-control.svg",
+          "fig": "Fig. 3.1",
+          "caption": "Pilot 01 Verified Results: Clean vs. Drift Recall, False Alerts & Effort across ORD-DOC, DB-CTRL-STRONG, and LDR-ARCH (Category 3 Synthetic Pilot)."
+        },
+        {
+          "src": "./assets/intel-arch-fig-cat3-pilot02-stress-ecology.svg",
+          "fig": "Fig. 3.2",
+          "caption": "Pilot 02 Synthetic Models: Finite-Budget Alert Exhaustion & 10-Round Ecological Narrowing (Category 3 Synthetic Stress Model)."
+        }
+      ],
+      "branch": "Academic Research & Systems",
+      "notebookMedia": [
+        {
+          "notebookTitle": "IA-00 — Intelligence Architecture & Developmental Inheritance (Working Edition v1.0)",
+          "isPublicShare": false,
+          "vetted": false,
+          "artifacts": [
+            {
+              "type": "site",
+              "title": "The Intelligence Ecology Explorer (Interactive Site)",
+              "vetted": true,
+              "publicPath": "./public-works/intel-arch/media/intel-arch-the-intelligence-ecology-explorer.html",
+              "sizeBytes": 111233,
+              "vettedNote": "Vetted valid (2026-12-29 · 0.11 MB self-hosted)"
+            },
+            {
+              "type": "infographic",
+              "title": "Beyond Model Capacity Infographic",
+              "vetted": true,
+              "publicPath": "./public-works/intel-arch/media/intel-arch-beyond-model-capacity-infographic.png",
+              "sizeBytes": 3952131,
+              "vettedNote": "Vetted valid (2026-12-29 · 3.77 MB self-hosted)"
+            },
+            {
+              "type": "mind_map",
+              "title": "Intelligence Knowledge Map",
+              "vetted": true,
+              "publicPath": "./public-works/intel-arch/media/intel-arch-intelligence-knowledge-map.json",
+              "sizeBytes": 5840,
+              "vettedNote": "Vetted valid (2026-12-29 · 0.01 MB self-hosted)"
+            },
+            {
+              "type": "report",
+              "title": "Executive Briefing: Organization of Intelligence, Epistemic Systems-of-Systems, and Developmental Inheritance",
+              "vetted": true,
+              "publicPath": "./public-works/intel-arch/media/intel-arch-executive-briefing.md",
+              "sizeBytes": 26058,
+              "vettedNote": "Vetted valid (2026-12-29 · 0.02 MB self-hosted)"
+            },
+            {
+              "type": "report",
+              "title": "Comprehensive Study Guide: The Organization of Intelligence vs. the Capacity of Intelligence",
+              "vetted": true,
+              "publicPath": "./public-works/intel-arch/media/intel-arch-comprehensive-study-guide.md",
+              "sizeBytes": 32106,
+              "vettedNote": "Vetted valid (2026-12-29 · 0.03 MB self-hosted)"
+            }
+          ]
+        }
+      ]
     }
   ],
   "connections": [
@@ -3154,6 +3350,24 @@
       "to": "OG-023",
       "type": "interdisciplinary",
       "note": "Hitchhiker's Guide to Human Actuality voices the cultural/humanist side of The Ethical Machine's dignity-before-intelligence thesis."
+    },
+    {
+      "from": "OG-037",
+      "to": "OG-009",
+      "type": "foundational",
+      "note": "Intelligence Architecture supplies the meso-layer Systems-of-Systems provenance, retraction symmetry, and ecological-narrowing mechanics sitting between IERC's Operational Intelligence and macro Intelligence Ecology."
+    },
+    {
+      "from": "OG-037",
+      "to": "OG-023",
+      "type": "complementary",
+      "note": "Complements The Ethical Machine / MFL Lab's single-system rule-continuity and disappearance-test kernel benchmarks with an architecture-agnostic, multi-authority Epistemic Systems-of-Systems testbed controlled against SQLite."
+    },
+    {
+      "from": "OG-037",
+      "to": "OG-022",
+      "type": "methodological",
+      "note": "Shares registered-report empirical humility (letting a strong conventional baseline tie on clean cases before isolating where architectural intervention separates) and multi-round reflexive feedback testing."
     }
   ]
 }

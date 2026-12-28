@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 510" width="1100" height="510">
+<rect width="1100" height="510" fill="#FAF8F4"/>
+<rect x="14" y="14" width="1072" height="482" fill="none" stroke="#D5CFC3" stroke-width="1.5"/>
+<text x="36" y="48" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#1F2429">Empirical Figure 2 — Pilot 02 Synthetic Stress Models: Alert Exhaustion &amp; Ecological Narrowing</text>
+<text x="36" y="70" font-family="system-ui, sans-serif" font-size="12" fill="#5A626B">Category 3 Synthetic Benchmark Visualization (Deterministic Model, NOT Live Field Data · Source: pilot-02-scaling-and-ecology/RESULTS.json)</text>
+<text x="85" y="112" font-family="system-ui, sans-serif" font-size="13.5" font-weight="bold" fill="#1F2429">A. Effective Verified Recall Under Finite Review Budget (40h)</text>
+<line x1="85" y1="375.0" x2="515" y2="375.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="379.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">0%</text>
+<line x1="85" y1="315.0" x2="515" y2="315.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="319.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">25%</text>
+<line x1="85" y1="255.0" x2="515" y2="255.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="259.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">50%</text>
+<line x1="85" y1="195.0" x2="515" y2="195.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="199.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">75%</text>
+<line x1="85" y1="135.0" x2="515" y2="135.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="139.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">100%</text>
+<line x1="85" y1="375" x2="515" y2="375" stroke="#1F2429" stroke-width="1.5"/>
+<text x="85.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">0.0x</text>
+<text x="171.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">0.25x</text>
+<text x="257.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">0.5x</text>
+<text x="343.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">1.0x</text>
+<text x="429.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">2.0x</text>
+<text x="515.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">4.0x</text>
+<text x="300.0" y="411" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#555">False-Alert Multiplier in Unlinked Broadcast</text>
+<polyline fill="none" stroke="#236E6C" stroke-width="2.6" points="85.0,159.0 171.0,159.0 257.0,159.0 343.0,159.0 429.0,159.0 515.0,159.0"/>
+<circle cx="85.0" cy="159.0" r="4" fill="#236E6C"/>
+<circle cx="171.0" cy="159.0" r="4" fill="#236E6C"/>
+<circle cx="257.0" cy="159.0" r="4" fill="#236E6C"/>
+<circle cx="343.0" cy="159.0" r="4" fill="#236E6C"/>
+<circle cx="429.0" cy="159.0" r="4" fill="#236E6C"/>
+<circle cx="515.0" cy="159.0" r="4" fill="#236E6C"/>
+<polyline fill="none" stroke="#3B5B78" stroke-width="2.6" stroke-dasharray="6,3" points="85.0,255.0 171.0,255.0 257.0,255.0 343.0,255.0 429.0,255.0 515.0,255.0"/>
+<circle cx="85.0" cy="255.0" r="4" fill="#3B5B78"/>
+<circle cx="171.0" cy="255.0" r="4" fill="#3B5B78"/>
+<circle cx="257.0" cy="255.0" r="4" fill="#3B5B78"/>
+<circle cx="343.0" cy="255.0" r="4" fill="#3B5B78"/>
+<circle cx="429.0" cy="255.0" r="4" fill="#3B5B78"/>
+<circle cx="515.0" cy="255.0" r="4" fill="#3B5B78"/>
+<polyline fill="none" stroke="#C4533B" stroke-width="2.6" points="85.0,255.0 171.0,255.0 257.0,255.0 343.0,299.9 429.0,335.6 515.0,359.6"/>
+<circle cx="85.0" cy="255.0" r="4" fill="#C4533B"/>
+<circle cx="171.0" cy="255.0" r="4" fill="#C4533B"/>
+<circle cx="257.0" cy="255.0" r="4" fill="#C4533B"/>
+<circle cx="343.0" cy="299.9" r="4" fill="#C4533B"/>
+<circle cx="429.0" cy="335.6" r="4" fill="#C4533B"/>
+<circle cx="515.0" cy="359.6" r="4" fill="#C4533B"/>
+<line x1="85" y1="428" x2="105" y2="428" stroke="#236E6C" stroke-width="2.6"/><text x="111" y="432" font-family="system-ui, sans-serif" font-size="11" fill="#333">LDR-ARCH (90%)</text>
+<line x1="225" y1="428" x2="245" y2="428" stroke="#3B5B78" stroke-width="2.6" stroke-dasharray="6,3"/><text x="251" y="432" font-family="system-ui, sans-serif" font-size="11" fill="#333">DB-CTRL (50%)</text>
+<line x1="355" y1="428" x2="375" y2="428" stroke="#C4533B" stroke-width="2.6"/><text x="381" y="432" font-family="system-ui, sans-serif" font-size="11" fill="#333">ORD-DOC (Exhaustion)</text>
+<text x="610" y="112" font-family="system-ui, sans-serif" font-size="13.5" font-weight="bold" fill="#1F2429">B. 10-Round Ecological Narrowing (Unconventional Share %)</text>
+<line x1="610" y1="375.0" x2="1040" y2="375.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="600" y="379.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">0%</text>
+<line x1="610" y1="315.0" x2="1040" y2="315.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="600" y="319.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">10%</text>
+<line x1="610" y1="255.0" x2="1040" y2="255.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="600" y="259.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">20%</text>
+<line x1="610" y1="195.0" x2="1040" y2="195.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="600" y="199.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">30%</text>
+<line x1="610" y1="135.0" x2="1040" y2="135.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="600" y="139.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">40%</text>
+<line x1="610" y1="375" x2="1040" y2="375" stroke="#1F2429" stroke-width="1.5"/>
+<text x="610.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">Yr 0</text>
+<text x="696.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">Yr 2</text>
+<text x="782.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">Yr 4</text>
+<text x="868.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">Yr 6</text>
+<text x="954.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">Yr 8</text>
+<text x="1040.0" y="393" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#333">Yr 10</text>
+<text x="825.0" y="411" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#555">Operating Horizon (10 Institutional Rounds)</text>
+<polyline fill="none" stroke="#7A828C" stroke-width="2.6" stroke-dasharray="5,4" points="610.0,195.0 653.0,195.0 696.0,195.0 739.0,195.0 782.0,195.0 825.0,195.0 868.0,195.0 911.0,195.0 954.0,195.0 997.0,195.0 1040.0,195.0"/>
+<circle cx="610.0" cy="195.0" r="4" fill="#7A828C"/>
+<circle cx="825.0" cy="195.0" r="4" fill="#7A828C"/>
+<circle cx="1040.0" cy="195.0" r="4" fill="#7A828C"/>
+<polyline fill="none" stroke="#236E6C" stroke-width="2.6" points="610.0,195.0 653.0,208.2 696.0,218.5 739.0,226.6 782.0,232.8 825.0,237.7 868.0,241.5 911.0,244.4 954.0,246.8 997.0,248.6 1040.0,250.0"/>
+<circle cx="610.0" cy="195.0" r="4" fill="#236E6C"/>
+<circle cx="825.0" cy="237.7" r="4" fill="#236E6C"/>
+<circle cx="1040.0" cy="250.0" r="4" fill="#236E6C"/>
+<polyline fill="none" stroke="#C4533B" stroke-width="2.6" points="610.0,195.0 653.0,232.8 696.0,264.8 739.0,290.9 782.0,311.6 825.0,327.7 868.0,340.0 911.0,349.2 954.0,356.1 997.0,361.2 1040.0,364.9"/>
+<circle cx="610.0" cy="195.0" r="4" fill="#C4533B"/>
+<circle cx="825.0" cy="327.7" r="4" fill="#C4533B"/>
+<circle cx="1040.0" cy="364.9" r="4" fill="#C4533B"/>
+<text x="1036.0" y="356.9" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#C4533B">1.7%</text>
+<text x="1036.0" y="242.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" font-weight="bold" fill="#236E6C">20.8%</text>
+<line x1="610" y1="428" x2="630" y2="428" stroke="#7A828C" stroke-width="2.4" stroke-dasharray="5,4"/><text x="636" y="432" font-family="system-ui, sans-serif" font-size="11" fill="#333">Fixed Evidence (30%)</text>
+<line x1="770" y1="428" x2="790" y2="428" stroke="#236E6C" stroke-width="2.6"/><text x="796" y="432" font-family="system-ui, sans-serif" font-size="11" fill="#333">Protected Lane</text>
+<line x1="900" y1="428" x2="920" y2="428" stroke="#C4533B" stroke-width="2.6"/><text x="926" y="432" font-family="system-ui, sans-serif" font-size="11" fill="#333">Unprotected Fast-Track</text>
+<text x="36" y="468" font-family="system-ui, sans-serif" font-size="11" fill="#5A626B">Synthetic benchmark note: Models directional mechanisms (alert-exhaustion decay &amp; feedback lock-in) to set preregistered thresholds for Papers 2–3.</text>
+</svg>

@@ -1,0 +1,204 @@
+{
+  "name": "Organization vs Capacity of Intelligence",
+  "children": [
+    {
+      "name": "Core Conceptual Framing",
+      "children": [
+        {
+          "name": "Capacity vs Organization",
+          "children": [
+            {
+              "name": "Capacity: reliable accomplishment under specified conditions"
+            },
+            {
+              "name": "Organization: interactions, survivability, and result propagation"
+            },
+            {
+              "name": "Architecture: design decisions making arrangements easy or impossible"
+            }
+          ]
+        },
+        {
+          "name": "Boundary Shifts",
+          "children": [
+            {
+              "name": "Compilation: historical organization becoming tomorrow's capacity"
+            },
+            {
+              "name": "Decomposition: individual capability turning into an inspection protocol"
+            },
+            {
+              "name": "Dual-Reporting Rule: recording both narrow capacity and wide historical maintenance"
+            }
+          ]
+        },
+        {
+          "name": "Distributed Cognition",
+          "children": [
+            {
+              "name": "Edwin Hutchins's study of ship navigation"
+            },
+            {
+              "name": "Representational states passing through people and instruments"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Evaluator-Supplied Organization (ESO)",
+      "children": [
+        {
+          "name": "Core Thesis: benchmarks conflate solver capacity with harness organization"
+        },
+        {
+          "name": "4-Question ESO Audit",
+          "children": [
+            {
+              "name": "Source and edition selection across archives"
+            },
+            {
+              "name": "Lookalike filtering of unaffected records"
+            },
+            {
+              "name": "Cross-authority routing across independent organizations"
+            },
+            {
+              "name": "Verification and retraction of faulty alerts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Epistemic Systems-of-Systems (E-SoS)",
+      "children": [
+        {
+          "name": "Maier Independence Criteria",
+          "children": [
+            {
+              "name": "Operational independence: participants deliver useful service alone"
+            },
+            {
+              "name": "Managerial independence: governed separately with right to decline"
+            }
+          ]
+        },
+        {
+          "name": "Discontinuity Factors",
+          "children": [
+            {
+              "name": "Schema and numbering drift from errata bulletins"
+            },
+            {
+              "name": "Missing municipal metadata and empty columns"
+            },
+            {
+              "name": "Vendor disappearance and defunct software exports"
+            },
+            {
+              "name": "Calibration reversals and faulty sensor warnings"
+            }
+          ]
+        },
+        {
+          "name": "Right to Decline: non-participating actors and opt-out files"
+        }
+      ]
+    },
+    {
+      "name": "Practical Architectural Patterns",
+      "children": [
+        {
+          "name": "Database Control Test",
+          "children": [
+            {
+              "name": "Normalized SQLite database tying linked records on clean schemas"
+            },
+            {
+              "name": "Failure of ordinary SQL under multi-authority discontinuity"
+            }
+          ]
+        },
+        {
+          "name": "Design Patterns",
+          "children": [
+            {
+              "name": "Durable Concept IDs separating canonical IDs from display numbers"
+            },
+            {
+              "name": "Sensitivity-Tested Assumptions storing operating envelopes"
+            },
+            {
+              "name": "Retraction Symmetry with edge-scoped withdrawal"
+            },
+            {
+              "name": "Alert-Exhaustion Control tracking effective verified recall"
+            },
+            {
+              "name": "Hybrid Triage combining provenance with spot audits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Developmental Inheritance",
+      "children": [
+        {
+          "name": "Access vs Inheritance: raw archives as epistemological landfills"
+        },
+        {
+          "name": "World 3 Artifacts: persistent objective knowledge structures"
+        },
+        {
+          "name": "The Disappearance Test: measurable successor gains post-replacement"
+        },
+        {
+          "name": "Engelbart ABC Model",
+          "children": [
+            {
+              "name": "A-Activity: core operational work"
+            },
+            {
+              "name": "B-Activity: improving operational work"
+            },
+            {
+              "name": "C-Activity: improving how we improve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Abundance, Remainder, and Ecology",
+      "children": [
+        {
+          "name": "Computational Abundance as Method",
+          "children": [
+            {
+              "name": "Lifting constraints to surface latent intellectual work"
+            },
+            {
+              "name": "Cross-domain breakdown indexing across unrelated designs"
+            }
+          ]
+        },
+        {
+          "name": "The Ecological Narrowing Paradox",
+          "children": [
+            {
+              "name": "Legibility bias making unconventional engineering harder"
+            },
+            {
+              "name": "Niche construction and historical lock-in effects"
+            },
+            {
+              "name": "Protected Inquiry Headroom using ring-fenced review lanes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

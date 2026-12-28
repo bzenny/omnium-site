@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500">
+<rect width="1100" height="500" fill="#FAF8F4"/>
+<rect x="14" y="14" width="1072" height="472" fill="none" stroke="#D5CFC3" stroke-width="1.5"/>
+<text x="36" y="48" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#1F2429">Empirical Figure 1 — Pilot 01 Verified Results: Clean vs. Drift Recall, False Alerts &amp; Maintenance</text>
+<text x="36" y="70" font-family="system-ui, sans-serif" font-size="12" fill="#5A626B">Category 3 Empirical Visualization (Synthetic Pre-Registered Pilot 01 · SHA-256 Verified · Source: pilot-01-handbook-db-control/RESULTS.json)</text>
+<text x="85" y="112" font-family="system-ui, sans-serif" font-size="13.5" font-weight="bold" fill="#1F2429">A. Clean (C1–C3) vs. Drift (C4) Recall &amp; False Alerts (%)</text>
+<line x1="85" y1="370.0" x2="525" y2="370.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="374.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">0%</text>
+<line x1="85" y1="310.0" x2="525" y2="310.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="314.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">25%</text>
+<line x1="85" y1="250.0" x2="525" y2="250.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="254.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">50%</text>
+<line x1="85" y1="190.0" x2="525" y2="190.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="194.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">75%</text>
+<line x1="85" y1="130.0" x2="525" y2="130.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="75" y="134.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">100%</text>
+<line x1="85" y1="370" x2="525" y2="370" stroke="#1F2429" stroke-width="1.5"/>
+<rect x="85" y="398" width="12" height="12" fill="#3B5B78"/><text x="103" y="408" font-family="system-ui, sans-serif" font-size="11" fill="#333">Clean C1–C3 Recall</text>
+<rect x="230" y="398" width="12" height="12" fill="#236E6C"/><text x="248" y="408" font-family="system-ui, sans-serif" font-size="11" fill="#333">Drift C4 Recall</text>
+<rect x="355" y="398" width="12" height="12" fill="#C4533B"/><text x="373" y="408" font-family="system-ui, sans-serif" font-size="11" fill="#333">False-Alert Rate</text>
+<rect x="107.0" y="130.0" width="28" height="240.0" fill="#3B5B78"/>
+<text x="121.0" y="124.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">100%</text>
+<rect x="141.0" y="370.0" width="28" height="1.5" fill="#236E6C"/>
+<text x="155.0" y="364.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">0%</text>
+<rect x="175.0" y="170.0" width="28" height="200.0" fill="#C4533B"/>
+<text x="189.0" y="164.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">83%</text>
+<text x="155.0" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="bold" fill="#1F2429">ORD-DOC</text>
+<rect x="253.7" y="130.0" width="28" height="240.0" fill="#3B5B78"/>
+<text x="267.7" y="124.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">100%</text>
+<rect x="287.7" y="370.0" width="28" height="1.5" fill="#236E6C"/>
+<text x="301.7" y="364.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">0%</text>
+<rect x="321.7" y="370.0" width="28" height="1.5" fill="#C4533B"/>
+<text x="335.7" y="364.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">0%</text>
+<text x="301.7" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="bold" fill="#1F2429">DB-CTRL-STRONG</text>
+<rect x="400.3" y="130.0" width="28" height="240.0" fill="#3B5B78"/>
+<text x="414.3" y="124.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">100%</text>
+<rect x="434.3" y="210.0" width="28" height="160.0" fill="#236E6C"/>
+<text x="448.3" y="204.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">67%</text>
+<rect x="468.3" y="370.0" width="28" height="1.5" fill="#C4533B"/>
+<text x="482.3" y="364.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">0%</text>
+<text x="448.3" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="bold" fill="#1F2429">LDR-ARCH</text>
+<text x="610" y="112" font-family="system-ui, sans-serif" font-size="13.5" font-weight="bold" fill="#1F2429">B. Review, Wasted False-Alert &amp; Maintenance Hours</text>
+<line x1="610" y1="370.0" x2="1040" y2="370.0" stroke="#E3DDD2" stroke-width="1"/>
+<text x="600" y="374.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">0h</text>
+<line x1="610" y1="301.4" x2="1040" y2="301.4" stroke="#E3DDD2" stroke-width="1"/>
+<text x="600" y="305.4" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">10h</text>
+<line x1="610" y1="232.9" x2="1040" y2="232.9" stroke="#E3DDD2" stroke-width="1"/>
+<text x="600" y="236.9" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">20h</text>
+<line x1="610" y1="164.3" x2="1040" y2="164.3" stroke="#E3DDD2" stroke-width="1"/>
+<text x="600" y="168.3" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" fill="#555">30h</text>
+<line x1="610" y1="370" x2="1040" y2="370" stroke="#1F2429" stroke-width="1.5"/>
+<rect x="610" y="398" width="12" height="12" fill="#C88A2E"/><text x="628" y="408" font-family="system-ui, sans-serif" font-size="11" fill="#333">Total Review Hours</text>
+<rect x="755" y="398" width="12" height="12" fill="#C4533B"/><text x="773" y="408" font-family="system-ui, sans-serif" font-size="11" fill="#333">Wasted FP+Retraction</text>
+<rect x="905" y="398" width="12" height="12" fill="#5E6A75"/><text x="923" y="408" font-family="system-ui, sans-serif" font-size="11" fill="#333">Maintenance Hours</text>
+<rect x="630.0" y="150.6" width="28" height="219.4" fill="#C88A2E"/>
+<text x="644.0" y="144.6" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">32h</text>
+<rect x="664.0" y="171.1" width="28" height="198.9" fill="#C4533B"/>
+<text x="678.0" y="165.1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">29h</text>
+<rect x="698.0" y="356.3" width="28" height="13.7" fill="#5E6A75"/>
+<text x="712.0" y="350.3" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">2h</text>
+<text x="678.0" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="bold" fill="#1F2429">ORD-DOC</text>
+<rect x="773.3" y="287.7" width="28" height="82.3" fill="#C88A2E"/>
+<text x="787.3" y="281.7" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">12h</text>
+<rect x="807.3" y="370.0" width="28" height="1.5" fill="#C4533B"/>
+<text x="821.3" y="364.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">0h</text>
+<rect x="841.3" y="315.1" width="28" height="54.9" fill="#5E6A75"/>
+<text x="855.3" y="309.1" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">8h</text>
+<text x="821.3" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="bold" fill="#1F2429">DB-CTRL-STRONG</text>
+<rect x="916.7" y="232.9" width="28" height="137.1" fill="#C88A2E"/>
+<text x="930.7" y="226.9" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">20h</text>
+<rect x="950.7" y="370.0" width="28" height="1.5" fill="#C4533B"/>
+<text x="964.7" y="364.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">0h</text>
+<rect x="984.7" y="246.6" width="28" height="123.4" fill="#5E6A75"/>
+<text x="998.7" y="240.6" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#222">18h</text>
+<text x="964.7" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="bold" fill="#1F2429">LDR-ARCH</text>
+<text x="36" y="458" font-family="system-ui, sans-serif" font-size="11" fill="#5A626B">Key verified takeaway: DB-CTRL-STRONG ties LDR-ARCH on clean C1–C3 at lower maintenance (8h vs 18h), collapses to 0% on C4-DRIFT; LDR-ARCH recovers 67% of drift (misses opt-out P-12).</text>
+</svg>

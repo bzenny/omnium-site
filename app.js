@@ -2257,6 +2257,56 @@ async function openReader(entry, fileObj, fileIndex = 0) {
       const res = await fetch(fileObj.path);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const obj = await res.json();
+      if (Array.isArray(obj.questions) && obj.questions.length) {
+        const qHtml = obj.questions.map((q, qi) => {
+          const opts = Array.isArray(q.answerOptions) ? q.answerOptions : [];
+          const optsHtml = opts.map((opt, oi) => `
+            <button type="button" class="btn btn-outline" data-quiz-q="${qi}" data-quiz-o="${oi}" style="display:block;width:100%;text-align:left;padding:10px 14px;margin:6px 0;white-space:normal;line-height:1.45;">
+              <strong>${String.fromCharCode(65 + oi)}.</strong> ${escapeHtml(opt.text || "")}
+            </button>
+          `).join("");
+          return `
+            <div class="quiz-card" data-quiz-card="${qi}" style="border:1px solid var(--rule-strong);padding:16px 18px;margin:16px 0;background:var(--paper);">
+              <div style="font-size:12px;text-transform:uppercase;letter-spacing:0.06em;opacity:0.7;margin-bottom:6px;">Question ${qi + 1} of ${obj.questions.length}</div>
+              <p style="margin:0 0 12px;font-weight:600;line-height:1.5;">${escapeHtml(q.question || "")}</p>
+              <div>${optsHtml}</div>
+              ${q.hint ? `<details style="margin-top:8px;font-size:13px;opacity:0.85;"><summary style="cursor:pointer;">Show hint</summary><p style="margin:6px 0 0;">${escapeHtml(q.hint)}</p></details>` : ""}
+              <div data-quiz-feedback="${qi}" style="margin-top:10px;font-size:13.5px;line-height:1.5;"></div>
+            </div>
+          `;
+        }).join("");
+        body.innerHTML = `
+          <div class="reader-prose">
+            <h2>${escapeHtml(obj.title || fileObj.label)}</h2>
+            <p id="quizScoreBar" style="font-size:13.5px;opacity:0.8;">Select an answer for each question to check your understanding and reveal the rationale (0 / ${obj.questions.length} answered).</p>
+            ${qHtml}
+          </div>
+        `;
+        const answered = new Map();
+        body.querySelectorAll("[data-quiz-q]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const qi = Number(btn.dataset.quizQ);
+            const oi = Number(btn.dataset.quizO);
+            const q = obj.questions[qi];
+            const opt = q?.answerOptions?.[oi];
+            if (!opt) return;
+            const card = body.querySelector(`[data-quiz-card="${qi}"]`);
+            card.querySelectorAll("[data-quiz-q]").forEach((b) => {
+              b.style.borderColor = "";
+              b.style.background = "";
+            });
+            btn.style.borderColor = opt.isCorrect ? "#2E6F6D" : "#B85D43";
+            btn.style.background = opt.isCorrect ? "rgba(46,111,109,0.12)" : "rgba(184,93,67,0.12)";
+            answered.set(qi, Boolean(opt.isCorrect));
+            const fb = card.querySelector(`[data-quiz-feedback="${qi}"]`);
+            fb.innerHTML = `<strong style="color:${opt.isCorrect ? "#2E6F6D" : "#B85D43"};">${opt.isCorrect ? "Correct ✓" : "Not quite"}</strong> — ${escapeHtml(opt.rationale || "")}`;
+            const correctCount = [...answered.values()].filter(Boolean).length;
+            const bar = body.querySelector("#quizScoreBar");
+            if (bar) bar.textContent = `Score: ${correctCount} / ${answered.size} correct (${answered.size} / ${obj.questions.length} answered).`;
+          });
+        });
+        return;
+      }
       const renderTree = (node) => {
         if (!node || typeof node !== "object") return `<li>${escapeHtml(String(node))}</li>`;
         const title = node.name || node.title || node.label || node.question || "";
